@@ -6,6 +6,8 @@ This wiki describes Triton under the hood.
 
 * [Installation](https://github.com/JonathanSalwan/Triton/wiki/Installation)
 * [Examples](https://github.com/JonathanSalwan/Triton/wiki/Examples)
+* [Usage for reverse engineering](https://github.com/JonathanSalwan/Triton/wiki/Usage-for-reverse-engineering)
+* [Usage for vulnerabilities hunting](https://github.com/JonathanSalwan/Triton/wiki/Usage-for-vulnerabilities-hunting)
 
 ### Internal documentation
 
