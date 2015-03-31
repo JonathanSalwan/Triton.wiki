@@ -11,5 +11,5 @@ $ cd pin-2.14-71313-gcc.4.4.7-linux/source/tools/
 $ git clone git@github.com:JonathanSalwan/Triton.git
 $ cd Triton
 $ make
-$ ../../../pin -t ./triton.so -script ./examples/test.py -- ./samples/crackmes/crackme_xor elite
+$ ../../../pin -t ./triton.so -script ./examples/dump_symbolic_trace.py -- ./samples/crackmes/crackme_xor elite
 ```
