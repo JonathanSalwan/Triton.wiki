@@ -6,6 +6,7 @@ This wiki describes Triton under the hood.
 ### Quick start
 
 * [Installation](https://github.com/JonathanSalwan/Triton/wiki/Installation)
+* [Examples](https://github.com/JonathanSalwan/Triton/wiki/Examples)
 
 ### Internal documentation
 
