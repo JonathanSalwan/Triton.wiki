@@ -1,4 +1,10 @@
-Below, the install's command line:
+Triton's dependencies:
+
+* Pin
+* Z3
+* Python 2.7
+
+Triton is straightforward to install, download the Pin framework, go to the pintool directory, `git clone` the Triton project and execute `make`.
 
 ```
 $ cd pin-2.14-71313-gcc.4.4.7-linux/source/tools/
