@@ -17,6 +17,7 @@ This wiki describes Triton under the hood.
 * [Multi Threading](https://github.com/JonathanSalwan/Triton/wiki/Multi-Threading)
 * [Runtime Behavior Analysis](https://github.com/JonathanSalwan/Triton/wiki/Runtime-Behavior-Analysis)
 * [SMT Semantics Supported](https://github.com/JonathanSalwan/Triton/wiki/SMT-Semantics-Supported)
+* [Database](https://github.com/JonathanSalwan/Triton/wiki/Database)
 
 ### Extra information
 
