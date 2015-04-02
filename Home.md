@@ -20,6 +20,7 @@ This wiki describes Triton under the hood.
 * [Runtime Behavior Analysis](https://github.com/JonathanSalwan/Triton/wiki/Runtime-Behavior-Analysis)
 * [SMT Semantics Supported](https://github.com/JonathanSalwan/Triton/wiki/SMT-Semantics-Supported)
 * [Database](https://github.com/JonathanSalwan/Triton/wiki/Database)
+* [Python Bindings](https://github.com/JonathanSalwan/Triton/wiki/Python-Bindings)
 
 ### Extra information
 
