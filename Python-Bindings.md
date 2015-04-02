@@ -1,0 +1,19 @@
+Here are all methods exported over the Python bindings.
+
+* **dumpStats(bool)**  
+Enabled, statistics are displayed at the end of the execution.
+
+* **dumpTrace(bool)**  
+Enabled, the symbolic trace is displayed at the end of the execution.
+
+* **runProgram()**  
+Start the binary instrumentation over Pin.
+
+* **startAnalysisFromAddr(integer)**  
+Start the symbolic execution at a specific address.
+
+* **startAnalysisFromSymbol(string)**  
+Start the symbolic execution at a specific symbol.
+
+* **stopAnalysisFromAddr(integer)**  
+Stop the symbolic execution at a specific address.
