@@ -1,5 +1,7 @@
 Here are all methods exported over the Python bindings.
 
+### Methods from the Triton module
+
 * **dumpStats(bool)**  
 Enabled, statistics are displayed at the end of the execution.
 
@@ -23,3 +25,6 @@ Taint registers when an address is executed.
 
 * **untaintRegFromAddr(addr, [reg1, reg2, ...])**  
 Untaint registers when an address is executed.
+
+### Constants from the Triton module
+
