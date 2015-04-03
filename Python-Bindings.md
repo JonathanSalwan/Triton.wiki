@@ -17,3 +17,9 @@ Start the symbolic execution at a specific symbol.
 
 * **stopAnalysisFromAddr(integer)**  
 Stop the symbolic execution at a specific address.
+
+* **taintRegFromAddr(addr, [reg1, reg2, ...])**  
+Taint registers when an address is executed.
+
+* **untaintRegFromAddr(addr, [reg1, reg2, ...])**  
+Untaint registers when an address is executed.
