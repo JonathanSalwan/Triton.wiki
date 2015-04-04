@@ -1,6 +1,8 @@
 Here are all methods/constants exported over the Python bindings.
 
 ### Methods from the Triton module
+* **addCallback(function, CB_BEFORE | CB_AFTER)**  
+Add a callback before or after each instruction executed.
 
 * **dumpStats(bool)**  
 Enabled, statistics are displayed at the end of the execution.
@@ -70,3 +72,5 @@ Untaint registers when an address is executed.
 * **ID_SF**: Reference to the flag SP
 * **ID_TF**: Reference to the flag TF
 * **ID_ZF**: Reference to the flag ZF
+* **CB_BEFORE**: Used as argument on the addCallback() function to specify if the callback must be called before the instruction processing.
+* **CB_AFTER**: Used as argument on the addCallback() function to specify if the callback must be called after the instruction processing.
