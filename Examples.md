@@ -69,3 +69,31 @@ if __name__ == '__main__':
     # Run the instrumentation - Never returns
     runProgram()
 ```
+
+### Add callback before/after instruction processing
+
+We can add a callback which will be called before and/or after each instruction processing. The argument of the callback is a dictionary with the following items:
+
+* Address (integer)
+* Assembly (string)
+* ThreadId (integer)
+* Expressions (List of string)
+
+```
+# A callback must be a function with one argument. This argument is always a dict and contains all information
+def my_callback_before(instruction):
+    print 'TID (%d) %#x %s' %(instruction['threadId'], instruction['address'], instruction['assembly'])
+
+if __name__ == '__main__':
+
+    # Start the symbolic analysis from the 'check' function
+    startAnalysisFromSymbol('check')
+
+    # Add a callback.
+    # CB_BEFORE: Add the callback before the instruction processing
+    # CB_AFTER: Add the callback after the instruction processing
+    addCallback(my_callback_before, CB_BEFORE)
+
+    # Run the instrumentation - Never returns
+    runProgram()
+```
