@@ -1,4 +1,7 @@
-Triton is used via Python bindings. In this section we will post some helpers which show how to use its API.
+Triton can only be used via its Python bindings over Pin. Usage: `pin -t ./triton.so -script your_tool.py -- target_binary.elf64`
+
+
+In this section we will post some helpers which show how to use its API.
 
 ### Start/Stop analysis from a symbol
 
