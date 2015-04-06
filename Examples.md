@@ -72,12 +72,7 @@ if __name__ == '__main__':
 
 ### Add callback before/after instruction processing
 
-We can add a callback which will be called before and/or after each instruction processing. The argument of the callback is the Instruction class with the following attributes/methods:
-
-* Address (integer)
-* Assembly (string)
-* ThreadId (integer)
-* Expressions (List of string)
+We can add a callback which will be called before and/or after each instruction processing. The argument of the callback is the Instruction class.
 
 ```
 # A callback must be a function with one argument. This argument is a class and contains all information
