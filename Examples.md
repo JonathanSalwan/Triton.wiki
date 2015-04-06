@@ -2,8 +2,6 @@ Triton can only be used via its Python bindings over the Pin framework. All "Tri
 
 `$ pin -t ./triton.so -script your_tool.py -- target_binary.elf64`
 
-In this section we will post some helpers which show how to use its API.
-
 ### Start/Stop analysis from a symbol
 
 Start the symbolic analysis from the 'check' function and dump the trace and stats at the end of the execution. The symbolic execution stop when the 'check' function returns.
