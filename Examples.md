@@ -1,7 +1,6 @@
-Triton can only be used via its Python bindings over Pin. Usage:
+Triton can only be used via its Python bindings over the Pin framework. All "Triton" tools must be developed in Python and sent to the Pin binary as argument:
 
-`pin -t ./triton.so -script your_tool.py -- target_binary.elf64`
-
+`$ pin -t ./triton.so -script your_tool.py -- target_binary.elf64`
 
 In this section we will post some helpers which show how to use its API.
 
