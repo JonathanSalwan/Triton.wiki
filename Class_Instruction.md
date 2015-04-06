@@ -1,4 +1,4 @@
-This class contains all information about an instruction.
+This class contains all information about an instruction. When a callback is setup by the triton.addCallback() function, this class will be sent as the first argument of the callback.
 
 ### Attributes
 
