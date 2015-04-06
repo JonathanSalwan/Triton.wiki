@@ -1,4 +1,6 @@
-**Triton** is a dynamic binary analysis framework based on Pin. It provides components like a taint engine, a dynamic symbolic execution engine, a snapshot engine, translation of x64 instruction to SMT2-LIB language and a Z3 interface to solve constraints. Based on these components, Triton provides runtime behavior analysis and concolic execution for vulnerabilities research.
+**Triton** is a dynamic binary analysis framework based on Pin. It provides components like a taint engine, a dynamic symbolic execution engine, a snapshot engine, translation of x64 instruction to SMT2-LIB language and a Z3 interface to solve constraints. 
+
+Based on these components, Triton provides runtime behavior analysis, concolic execution for vulnerabilities research and/or can provide some reverse engineering assistance.
 
 This wiki describes Triton under the hood.
 
