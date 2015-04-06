@@ -1,3 +1,5 @@
+This class represents the symbolic expression of an instruction.
+
 ### Attributes
 
 * source (string)
