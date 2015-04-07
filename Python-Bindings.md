@@ -39,6 +39,10 @@ Untaint registers when an address is executed.
 
 ### Constants from the Triton module
 
+[IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG)
+[IDREF.FLAG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-FLAG)
+[IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE)
+
 * **IDREF.REG.RAX**: Reference to the register RAX
 * **IDREF.REG.RBX**: Reference to the register RBX
 * **IDREF.REG.RCX**: Reference to the register RCX
