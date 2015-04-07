@@ -10,7 +10,13 @@ Enabled, statistics are displayed at the end of the execution.
 * **dumpTrace(bool)**  
 Enabled, the symbolic trace is displayed at the end of the execution.
 
-* **string opcodeToString(integer)**  
+* **bool isMemTainted(integer)**  
+Returns true or false is the memory address is tainted.
+
+* **bool isRegTainted(IDREF.REG)**  
+Returns true or false is the register is tainted.
+
+* **string opcodeToString(IDREF.OPCODE)**  
 Returns a string with the opcode of the instruction.
 
 * **runProgram()**  
