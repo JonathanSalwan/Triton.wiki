@@ -5,10 +5,10 @@ Here are all methods/constants exported over the Python bindings.
 Add a callback before or after each instruction executed. All code executed inside a callback function is executed during the instrumentation.
 
 * **dumpStats(bool)**  
-Enabled, statistics are displayed at the end of the execution.
+Enabled, statistics are displayed at the end of the instrumentation.
 
 * **dumpTrace(bool)**  
-Enabled, the symbolic trace is displayed at the end of the execution.
+Enabled, the symbolic trace is displayed at the end of the instrumentation.
 
 * **bool isMemTainted(integer)**  
 Returns true or false is the memory address is tainted. Mainly used inside a callback function to know if the current register state is tainted. Outside a callback function, this function will always return false.
