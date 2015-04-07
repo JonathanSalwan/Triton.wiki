@@ -10,6 +10,9 @@ Enabled, statistics are displayed at the end of the execution.
 * **dumpTrace(bool)**  
 Enabled, the symbolic trace is displayed at the end of the execution.
 
+* **string opcodeToString(integer)**  
+Returns a string with the opcode of the instruction.
+
 * **runProgram()**  
 Start the binary instrumentation over Pin.
 
