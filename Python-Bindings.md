@@ -13,10 +13,10 @@ Enabled, the symbolic trace is displayed at the end of the execution.
 * **bool isMemTainted(integer)**  
 Returns true or false is the memory address is tainted.
 
-* **bool isRegTainted(IDREF.REG)**  
+* **bool isRegTainted([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG))**  
 Returns true or false is the register is tainted.
 
-* **string opcodeToString(IDREF.OPCODE)**  
+* **string opcodeToString([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE))**  
 Returns a string with the opcode of the instruction.
 
 * **runProgram()**  
@@ -39,17 +39,17 @@ Untaint registers when an address is executed.
 
 ### Constants from the Triton module
 
-* [IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG)
+* **[IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG)**  
 Registers reference
 
-* [IDREF.FLAG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-FLAG)
+* **[IDREF.FLAG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-FLAG)**  
 Flags reference
 
-* [IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE)
+* [IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE)  
 Opcodes references
 
-* **CB_BEFORE**
+* **CB_BEFORE**  
 Used as argument on the addCallback() function to specify if the callback must be called before the instruction processing.
 
-* **CB_AFTER**
+* **CB_AFTER**  
 Used as argument on the addCallback() function to specify if the callback must be called after the instruction processing.
