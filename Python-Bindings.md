@@ -63,7 +63,6 @@ Untaint registers when an address is executed.
 * **IDREF.REG.XMM13**: Reference to the register XMM13
 * **IDREF.REG.XMM14**: Reference to the register XMM14
 * **IDREF.REG.XMM15**: Reference to the register XMM15
-
 * **IDREF.FLAG.AF**: Reference to the flag AF
 * **IDREF.FLAG.CF**: Reference to the flag CF
 * **IDREF.FLAG.DF**: Reference to the flag DF
@@ -73,6 +72,5 @@ Untaint registers when an address is executed.
 * **IDREF.FLAG.SF**: Reference to the flag SP
 * **IDREF.FLAG.TF**: Reference to the flag TF
 * **IDREF.FLAG.ZF**: Reference to the flag ZF
-
 * **CB_BEFORE**: Used as argument on the addCallback() function to specify if the callback must be called before the instruction processing.
 * **CB_AFTER**: Used as argument on the addCallback() function to specify if the callback must be called after the instruction processing.
