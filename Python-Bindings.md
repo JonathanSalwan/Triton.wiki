@@ -2,7 +2,7 @@ Here are all methods/constants exported over the Python bindings.
 
 ### Methods from the Triton module
 * **addCallback(function, CB_BEFORE | CB_AFTER)**  
-Add a callback before or after each instruction executed.
+Add a callback before or after each instruction executed. All code executed inside a callback function is executed during the instrumentation.
 
 * **dumpStats(bool)**  
 Enabled, statistics are displayed at the end of the execution.
