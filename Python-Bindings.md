@@ -45,7 +45,7 @@ Registers reference
 * **[IDREF.FLAG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-FLAG)**  
 Flags reference
 
-* [IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE)  
+* **[IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE)**  
 Opcodes references
 
 * **CB_BEFORE**  
