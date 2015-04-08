@@ -31,8 +31,14 @@ Start the symbolic execution at a specific symbol.
 * **stopAnalysisFromAddr(integer)**  
 Stop the symbolic execution at a specific address.
 
+* **taintReg([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG))**  
+Taint the register.
+
 * **taintRegFromAddr(addr, [[IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG), ...])**  
 Taint registers when an address is executed.
+
+* **untaintReg([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG))**  
+Untaint the register.
 
 * **untaintRegFromAddr(addr, [[IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG), ...])**  
 Untaint registers when an address is executed.
