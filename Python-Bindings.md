@@ -7,6 +7,12 @@ Add a callback before or after each instruction executed. All code executed insi
 * **dumpStats(bool)**  
 Enabled, statistics are displayed at the end of the instrumentation.
 
+* **getMemSymbolicID(integer)**  
+Returns the memory symbolic reference or UNSET if it is not yet set.
+
+* **getRegSymbolicID(integer)**  
+Returns the register symbolic reference or UNSET if it is not yet set.
+
 * **dumpTrace(bool)**  
 Enabled, the symbolic trace is displayed at the end of the instrumentation.
 
