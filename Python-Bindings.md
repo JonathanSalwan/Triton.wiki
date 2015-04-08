@@ -10,13 +10,13 @@ Enabled, statistics are displayed at the end of the instrumentation.
 * **dumpTrace(bool)**  
 Enabled, the symbolic trace is displayed at the end of the instrumentation.
 
-* **bool isMemTainted(integer)**  
+* **isMemTainted(integer)**  
 Returns true or false is the memory address is tainted. Mainly used inside a callback function to know if the current register state is tainted. Outside a callback function, this function will always return false.
 
-* **bool isRegTainted([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG))**  
+* **isRegTainted([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG))**  
 Returns true or false is the register is tainted. Mainly used inside a callback function to know if the current memory state is tainted. Outside a callback function, this function will always return false.
 
-* **string opcodeToString([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE))**  
+* **opcodeToString([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE))**  
 Returns a string with the opcode of the instruction.
 
 * **runProgram()**  
