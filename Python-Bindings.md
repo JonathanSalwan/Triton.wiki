@@ -65,3 +65,6 @@ Used as argument on the addCallback() function to specify if the callback must b
 
 * **CB_AFTER**  
 Used as argument on the addCallback() function to specify if the callback must be called after the instruction processing.
+
+* **UNSET**  
+Used by the taint engine and the symbolic engine to define a register/memory not set.
