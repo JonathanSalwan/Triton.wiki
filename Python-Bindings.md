@@ -57,9 +57,6 @@ Untaint registers when an address is executed.
 
 ### Constants from the Triton module
 
-* **[IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG)**  
-Registers reference.
-
 * **[IDREF.FLAG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-FLAG)**  
 Flags reference.
 
@@ -68,6 +65,9 @@ Opcodes references.
 
 * **[IDREF.OPERAND](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPERAND)**  
 Operand type references.
+
+* **[IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG)**  
+Registers reference.
 
 * **CB_BEFORE**  
 Used as argument on the addCallback() function to specify if the callback must be called before the instruction processing.
