@@ -6,7 +6,7 @@ Triton can only be used via its Python bindings over the Pin framework. All "Tri
 
 Start the symbolic analysis from the 'check' function and dump the trace and stats at the end of the execution. The symbolic execution stop when the 'check' function returns.
 
-```
+```python
 import triton
 
 if __name__ == '__main__':
