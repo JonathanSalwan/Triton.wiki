@@ -28,7 +28,7 @@ if __name__ == '__main__':
 
 Instead of use symbol like the previous one, we can start and stop the symbolic execution at specific addresses. 
 
-```
+```python
 import triton
 
 if __name__ == '__main__':
@@ -51,7 +51,7 @@ if __name__ == '__main__':
 
 With the following tool, when the address 0x40058e is executed, the registers RAX, RBX is taitend and the register RCX is untainted.
 
-```
+```python
 from triton import *
 
 if __name__ == '__main__':
@@ -76,7 +76,7 @@ if __name__ == '__main__':
 
 We can add a callback which will be called before and/or after each instruction processing. The argument of the callback is the [Instruction](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) class.
 
-```
+```python
 # A callback must be a function with one argument. This argument is a class and contains all information
 def my_callback_before(instruction):
     print 'TID (%d) %#x %s' %(instruction.threadId, instruction.address, instruction.assembly)
