@@ -3,8 +3,8 @@ This class contains all information about an instruction. When a callback is set
 ### Attributes
 
 * **address** (integer)
-* **threadId** (integer)
 * **assembly** (string)
 * **opcode** (integer)
 * **opcodeCategory** ([IDREF.OPCODE_CATEGORY](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE_CATEGORY))
 * **symbolicElements** (list of [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement))
+* **threadId** (integer)
