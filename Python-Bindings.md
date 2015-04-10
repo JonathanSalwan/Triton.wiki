@@ -63,6 +63,9 @@ Flags reference.
 * **[IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE)**  
 Opcodes references.
 
+* **[IDREF.OPCODE_CATEGORY](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE_CATEGORY)**  
+Opcodes category references.
+
 * **[IDREF.OPERAND](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPERAND)**  
 Operand type references.
 
