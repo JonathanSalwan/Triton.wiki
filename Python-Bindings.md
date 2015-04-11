@@ -7,14 +7,17 @@ Add a callback before or after each instruction executed. All code executed insi
 * **dumpStats(bool)**  
 Enabled, statistics are displayed at the end of the instrumentation.
 
+* **dumpTrace(bool)**  
+Enabled, the symbolic trace is displayed at the end of the instrumentation.
+
 * **getMemSymbolicID(integer)**  
 Returns the memory symbolic reference or UNSET if it is not yet set.
 
 * **getRegSymbolicID(integer)**  
 Returns the register symbolic reference or UNSET if it is not yet set.
 
-* **dumpTrace(bool)**  
-Enabled, the symbolic trace is displayed at the end of the instrumentation.
+* **getRegValue([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG))**  
+Returns the current value of the register.
 
 * **isMemTainted(integer)**  
 Returns true or false is the memory address is tainted. Mainly used inside a callback function to know if the current register state is tainted. Outside a callback function, this function will always return false.
