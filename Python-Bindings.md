@@ -13,6 +13,9 @@ Enabled, the symbolic trace is displayed at the end of the instrumentation.
 * **getMemSymbolicID(integer)**  
 Returns the memory symbolic reference or UNSET if it is not yet set.
 
+* **getMemValue(integer addr, integer readSize)**  
+Returns the current value of the target memory. The read size must be 8, 4, 2 or 1.
+
 * **getRegSymbolicID(integer)**  
 Returns the register symbolic reference or UNSET if it is not yet set.
 
