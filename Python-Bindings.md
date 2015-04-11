@@ -10,55 +10,55 @@ Enabled, statistics are displayed at the end of the instrumentation.
 * **dumpTrace(bool)**  
 Enabled, the symbolic trace is displayed at the end of the instrumentation.
 
-* **getMemSymbolicID(integer)**  
+* **getMemSymbolicID(integer id)**  
 Returns the memory symbolic reference or UNSET if it is not yet set.
 
 * **getMemValue(integer addr, integer readSize)**  
 Returns the current value of the target memory. The read size must be 8, 4, 2 or 1.
 
-* **getRegSymbolicID(integer)**  
+* **getRegSymbolicID(integer id)**  
 Returns the register symbolic reference or UNSET if it is not yet set.
 
-* **getRegValue([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG))**  
+* **getRegValue([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
 Returns the current value of the register.
 
-* **isMemTainted(integer)**  
+* **isMemTainted(integer addr)**  
 Returns true or false is the memory address is tainted. Mainly used inside a callback function to know if the current register state is tainted. Outside a callback function, this function will always return false.
 
-* **isRegTainted([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG))**  
+* **isRegTainted([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
 Returns true or false is the register is tainted. Mainly used inside a callback function to know if the current memory state is tainted. Outside a callback function, this function will always return false.
 
-* **opcodeToString([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE))**  
+* **opcodeToString([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE) opcode)**  
 Returns a string with the opcode of the instruction.
 
 * **runProgram()**  
 Start the binary instrumentation over Pin.
 
-* **startAnalysisFromAddr(integer)**  
+* **startAnalysisFromAddr(integer addr)**  
 Start the symbolic execution at a specific address.
 
-* **startAnalysisFromSymbol(string)**  
+* **startAnalysisFromSymbol(string symbol)**  
 Start the symbolic execution at a specific symbol.
 
-* **stopAnalysisFromAddr(integer)**  
+* **stopAnalysisFromAddr(integer addr)**  
 Stop the symbolic execution at a specific address.
 
-* **taintMem(integer)**  
+* **taintMem(integer addr)**  
 Taint the memory address.
 
-* **taintReg([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG))**  
+* **taintReg([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
 Taint the register.
 
-* **taintRegFromAddr(addr, [[IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG), ...])**  
+* **taintRegFromAddr(integer addr, [[IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg, ...])**  
 Taint registers when an address is executed.
 
-* **untaintMem(integer)**  
+* **untaintMem(integer addr)**  
 Untaint the memory address.
 
-* **untaintReg([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG))**  
+* **untaintReg([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
 Untaint the register.
 
-* **untaintRegFromAddr(addr, [[IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG), ...])**  
+* **untaintRegFromAddr(integer addr, [[IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg, ...])**  
 Untaint registers when an address is executed.
 
 ### Constants from the Triton module
