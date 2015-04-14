@@ -34,7 +34,7 @@ Returns a string with the opcode of the instruction.
 * **runProgram()**  
 Start the binary instrumentation over Pin.
 
-* **setMemValue(addr, writeSize, value)**  
+* **setMemValue(integer addr, integer writeSize, integer value)**  
 Inject value directly in memory. The address must be a page with the WRITE flag and the writeSize must be a 8, 4, 2 or 1.
 
 * **startAnalysisFromAddr(integer addr)**  
