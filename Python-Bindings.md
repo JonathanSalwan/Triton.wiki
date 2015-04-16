@@ -22,6 +22,9 @@ Returns the register symbolic reference or UNSET if it is not yet set.
 * **getRegValue([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
 Returns the current value of the register.
 
+* **geSymExprFromID(integer expression_id)**  
+Returns the [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement from its id.
+
 * **isMemTainted(integer addr)**  
 Returns true or false is the memory address is tainted. Mainly used inside a callback function to know if the current register state is tainted. Outside a callback function, this function will always return false.
 
