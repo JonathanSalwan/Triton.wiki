@@ -33,7 +33,7 @@ The full expression.
 e.g: `#41 = (bvadd ((_ extract 63 0) #40) ((_ extract 63 0) #39))`
 
 * **id** (integer)  
-The id of the full expression.  
+The id of the expression.  
 e.g: `41`
 
 * **isTainted** (bool)  
