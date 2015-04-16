@@ -10,7 +10,7 @@ Enabled, statistics are displayed at the end of the instrumentation.
 * **dumpTrace(bool)**  
 Enabled, the symbolic trace is displayed at the end of the instrumentation.
 
-* **getMemSymbolicID(integer id)**  
+* **getMemSymbolicID(integer addr)**  
 Returns the memory symbolic reference or UNSET if it is not yet set.
 
 * **getMemValue(integer addr, integer readSize)**  
