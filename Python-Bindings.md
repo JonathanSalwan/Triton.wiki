@@ -22,7 +22,7 @@ Returns the register symbolic reference or UNSET if it is not yet set.
 * **getRegValue([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
 Returns the current value of the register.
 
-* **geSymExprFromID(integer expression_id)**  
+* **geSymExprFromID(integer SEId)**  
 Returns a [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement) class corresponding to the symbolic element ID.
 
 * **isMemTainted(integer addr)**  
