@@ -1,3 +1,5 @@
+### Description of the SymbolicElement class
+
 This class represents the symbolic expression of an instruction. An expression is structured as `<destination> = <source>`. For example, a symbolic expression of an **ADD** instruction look like this:
 
 ```
