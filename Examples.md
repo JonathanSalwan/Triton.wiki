@@ -100,8 +100,9 @@ if __name__ == '__main__':
 
 ### Taint runtime memory
 
-```python
+Taint memory at runtime.
 
+```python
 # 0x40058b: movzx eax, byte ptr [rax]
 #
 # When the instruction located in 0x40058b is executed, 
@@ -116,6 +117,7 @@ if __name__ == '__main__':
     # Start the symbolic analysis from the 'check' function
     startAnalysisFromSymbol('check')
 
+    # Add the callback before instruction processing.
     addCallback(cbefore, CB_BEFORE)
 
     # Run the instrumentation - Never returns
