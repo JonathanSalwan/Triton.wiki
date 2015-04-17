@@ -11,7 +11,7 @@ Enabled, statistics are displayed at the end of the instrumentation.
 Enabled, the symbolic trace is displayed at the end of the instrumentation.
 
 * **getBacktrackedSymExpr(integer SEId)**  
-Returns the backtracked symbolic expression as string from a symbolic expression id.
+Returns the backtracked symbolic expression string from a symbolic expression id.
 
 * **getMemSymbolicID(integer addr)**  
 Returns the memory symbolic reference or UNSET if it is not yet set.
