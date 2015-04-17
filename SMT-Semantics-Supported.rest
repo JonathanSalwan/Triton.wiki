@@ -6,7 +6,7 @@ This is the instruction list of what Triton can converts into the SMT2 represent
 * 17,871 LEA
 * 16,520 CMP
 
-The full list can be found here.
+The full list can be found [here](http://shell-storm.org/repo/Notepad/libc_number_of_instructions.txt).
 
 +--------------+----------------------------------------------------------+
 | **Mnemonic** | **Description**                                          |
