@@ -77,7 +77,8 @@ if __name__ == '__main__':
 We can add a callback which will be called before and/or after each instruction processing. The argument of the callback is the [Instruction](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) class.
 
 ```python
-# A callback must be a function with one argument. This argument is a class and contains all information
+# A callback must be a function with one argument. 
+# This argument is a class and contains all information
 def my_callback_before(instruction):
     print 'TID (%d) %#x %s' %(instruction.threadId, 
                               instruction.address, 
