@@ -10,6 +10,11 @@ Enabled, statistics are displayed at the end of the instrumentation.
 * **dumpTrace(bool)**  
 Enabled, the symbolic trace is displayed at the end of the instrumentation.
 
+* **getBacktrackedSymExpr(integer SEId)**  
+Returns the backtracked symbolic expression as string from a symbolic expression id.  
+e.g: `(assert (= (bvsub ((_ extract 31 0) ((_ extract 31 0) (bvxor ((_ extract 31 0) (bvsub ((_ extract 31 0) ((_ sign_extend 24) ((_ extract 7 0) SymVar_0))) (_ bv1 32))) (_ bv85 32)))) ((_ extract 31 0) ((_ sign_extend 24) ((_ extract 7 0) ((_ zero_extend 24) (_ bv49 8)))))) (_ bv0 32)))
+`
+
 * **getMemSymbolicID(integer addr)**  
 Returns the memory symbolic reference or UNSET if it is not yet set.
 
@@ -22,7 +27,7 @@ Returns the register symbolic reference or UNSET if it is not yet set.
 * **getRegValue([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
 Returns the current value of the register.
 
-* **geSymExpr(integer SEId)**  
+* **getSymExpr(integer SEId)**  
 Returns a [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement) class corresponding to the symbolic element ID.
 
 * **isMemTainted(integer addr)**  
