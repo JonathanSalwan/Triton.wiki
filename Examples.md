@@ -124,7 +124,9 @@ if __name__ == '__main__':
     runProgram()
 ```
 
-### Display the symbolic expression trace with callback
+### Display the symbolic expression trace inside a callback
+
+At each instruction executed, display its symbolic expressions.
 
 ```python
 def my_callback_after(instruction):
@@ -137,4 +139,21 @@ if __name__ == '__main__':
     startAnalysisFromSymbol('check')
     addCallback(my_callback_after, CB_AFTER)
     runProgram()
+```
+
+The result of this trace look like this:
+
+```
+ [...]
+ 0x4005ab: movsx eax, al
+          ->  #49 = ((_ sign_extend 24) ((_ extract 7 0) #48))
+ 0x4005ae: cmp ecx, eax
+          ->  #50 = (bvsub #38 ((_ extract 31 0) #49))
+          ->  #51 = (assert (= (_ bv16 32) (bvand (_ bv16 32) (bvxor #50 (bvxor #38 ((_ extract 31 0) 49))))))
+          ->  #52 = (assert (bvult #50 #38))
+          ->  #53 = (assert (= ((_ extract 31 31) (bvand (bvxor #38 (bvnot ((_ extract 31 0) #49))) (bvxor #38 50))) (_ bv1 1)))
+          ->  #54 = (assert (= (parity_flag ((_ extract 7 0) #50)) (_ bv0 1)))
+          ->  #55 = (assert (= ((_ extract 31 31) #50) (_ bv1 1)))
+          ->  #56 = (assert (= #50 (_ bv0 32)))
+[...]
 ```
