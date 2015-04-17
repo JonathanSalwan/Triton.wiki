@@ -1,4 +1,4 @@
-This is the instruction list of what Triton can converts into the SMT2-LIB representation.
+This is the instruction list of what Triton can converts into the SMT2 representation. As the SMT2 translation is the most important part and the most boring one, we have made some statistics on which instructions is most executed. For example, into the libc-2.20.so library, there is 294,625 instructions, 233 unique instructions, 82,738 MOV, 17,871 LEA, 16,520 CMP, ... The full list can be found here.
 
 +--------------+----------------------------------------------------------+
 | **Mnemonic** | **Description**                                          |
