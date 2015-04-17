@@ -1,14 +1,47 @@
 ### Description of the Instruction class
 
-This class contains all information about an instruction. When a callback is setup by the triton.addCallback() function, this class will be sent as the first argument of the callback.
+This class contains all information about an instruction. When a callback is setup by the `triton.addCallback()` function, this class will be sent as the first argument of the callback.
+
+```python
+def my_callback(instruction):
+    print instruction.address
+    print instruction.assembly
+    print instruction.routine
+
+    for se in instruction.symbolicElements:
+        print se.expression
+
+if __name__ == '__main__':
+    addCallback(my_callback, CB_AFTER)
+    runProgram()
+```
 
 ### Attributes of the Instruction class
 
-* **address** (integer)
-* **assembly** (string)
-* **isBranch** (bool)
-* **opcode** ([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE))
-* **opcodeCategory** ([IDREF.OPCODE_CATEGORY](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE_CATEGORY))
-* **symbolicElements** (list of [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement))
-* **routineName** (string)
-* **threadId** (integer)
+* **address** (integer)  
+Address of the instruction in memory.  
+e.g: `0x4005ab`
+
+* **assembly** (string)  
+The assembly of the instruction.  
+e.g: `movsx eax, al`
+
+* **isBranch** (bool)  
+Returns trus or false if the instruction is a branch.  
+This is an alias of `opcodeCategory == IDREF.OPCODE_CATEGORY.COND_BR`
+
+* **opcode** ([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE))  
+Opcode of the instruction.
+
+* **opcodeCategory** ([IDREF.OPCODE_CATEGORY](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE_CATEGORY))  
+Opcode category of the instruction.
+
+* **symbolicElements** (list of [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement))  
+The list of the symbolic expression. This list represents the semantics of the instruction.
+
+* **routineName** (string)  
+The routine of the instruction.  
+e.g: `main`
+
+* **threadId** (integer)  
+The thread id of the instruction.
