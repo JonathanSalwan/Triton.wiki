@@ -123,3 +123,18 @@ if __name__ == '__main__':
     # Run the instrumentation - Never returns
     runProgram()
 ```
+
+### Display the symbolic expression trace with callback
+
+```python
+def my_callback_after(instruction):
+    print '%#x: %s' %(instruction.address, instruction.assembly)
+    for se in instruction.symbolicElements:
+        print '\t -> ', se.expression
+    print
+
+if __name__ == '__main__':
+    startAnalysisFromSymbol('check')
+    addCallback(my_callback_after, CB_AFTER)
+    runProgram()
+```
