@@ -79,7 +79,9 @@ We can add a callback which will be called before and/or after each instruction 
 ```python
 # A callback must be a function with one argument. This argument is a class and contains all information
 def my_callback_before(instruction):
-    print 'TID (%d) %#x %s' %(instruction.threadId, instruction.address, instruction.assembly)
+    print 'TID (%d) %#x %s' %(instruction.threadId, 
+                              instruction.address, 
+                              instruction.assembly)
 
 if __name__ == '__main__':
 
