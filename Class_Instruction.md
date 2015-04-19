@@ -12,7 +12,7 @@ def my_callback(instruction):
         print se.expression
 
 if __name__ == '__main__':
-    addCallback(my_callback, CB_AFTER)
+    addCallback(my_callback, IDREF.CALLBACK.AFTER)
     runProgram()
 ```
 
