@@ -75,6 +75,9 @@ Untaint registers when an address is executed.
 
 ### Constants from the Triton module
 
+* **[IDREF.CALLBACK](https://github.com/JonathanSalwan/Triton/wiki/IDREF-CALLBACK)**  
+Callback reference.
+
 * **[IDREF.FLAG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-FLAG)**  
 Flags reference.
 
@@ -89,15 +92,6 @@ Operand type references.
 
 * **[IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG)**  
 Registers reference.
-
-* **CB_BEFORE**  
-Used as argument on the addCallback() function to specify if the callback must be called before the instruction processing.
-
-* **CB_AFTER**  
-Used as argument on the addCallback() function to specify if the callback must be called after the instruction processing.
-
-* **CB_FINI**  
-Used as argument on the addCallback() function to specify if the callback must be called at the end of the execution.
 
 * **UNSET**  
 Used by the taint engine and the symbolic engine to define a register/memory not set.
