@@ -8,7 +8,7 @@ Add a callback before or after each instruction executed. All code executed insi
 Assigns a symbolic variable to an expression. Unlike convertExprToSymVar(), this function does not create a new symbolic variable. Returns true if the symbolic variable is assigned otherwise returns false.
 
 * **convertExprToSymVar(integer exprId, integer symVarSize)**  
-Converts an expression to a new symbolic variable. SymVarSize must be 8, 4, 2 or 1. Returns true if the symbolic variable is created otherwise returns false.
+Converts an expression to a new symbolic variable. SymVarSize must be 8, 4, 2 or 1. Unlike assignExprToSymVar(), this function create a new symbolic variable. Returns true if the symbolic variable is created otherwise returns false.
 
 * **getBacktrackedSymExpr(integer SEId)**  
 Returns the backtracked symbolic expression string from a symbolic expression id.
