@@ -4,6 +4,9 @@ Here are all methods/constants exported over the Python bindings.
 * **addCallback(function, [IDREF.CALLBACK](https://github.com/JonathanSalwan/Triton/wiki/IDREF-CALLBACK) type)**  
 Add a callback before or after each instruction executed. All code executed inside a callback function is executed during the instrumentation. The FINI flag add a callback at the end of the execution. The AFTER and BEFORE callbacks take an [Instruction](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) class as argument. The FINI callback takes any argument.
 
+* **assignExprToSymVar(integer exprId, integer symVarId)**  
+Assigns a symbolic variable to an expression. Unlike convertExprToSymVar(), this function does not create a new symbolic variable. Returns true if the symbolic variable is assigned otherwise returns false.
+
 * **convertExprToSymVar(integer exprId, integer symVarSize)**  
 Converts an expression to a new symbolic variable. SymVarSize must be 8, 4, 2 or 1. Returns true if the symbolic variable is created otherwise returns false.
 
