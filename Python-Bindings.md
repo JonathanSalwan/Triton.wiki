@@ -5,7 +5,7 @@ Here are all methods/constants exported over the Python bindings.
 Add a callback before or after each instruction executed. All code executed inside a callback function is executed during the instrumentation. The FINI flag add a callback at the end of the execution. The AFTER and BEFORE callbacks take an [Instruction](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) class as argument. The FINI callback takes any argument.
 
 * **convertExprToSymVar(integer exprId, integer symVarSize)**  
-Converts an expression to a new symbolic variable. SymVarSize must be 8, 4, 2 or 1.
+Converts an expression to a new symbolic variable. SymVarSize must be 8, 4, 2 or 1. Returns true if the symbolic variable is created otherwise returns false.
 
 * **getBacktrackedSymExpr(integer SEId)**  
 Returns the backtracked symbolic expression string from a symbolic expression id.
