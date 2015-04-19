@@ -9,17 +9,19 @@ Start the symbolic analysis from the 'check' function and dump the trace and sta
 ```python
 import triton
 
+
+def fini():
+    triton.saveTrace('trace.log')
+
+
 if __name__ == '__main__':
 
     # Start the symbolic analysis from the 'check' function
-    triton.startAnalysis('check')
+    triton.startAnalysisFromSymbol('check')
 
-    # Dump the symbolic trace at the end of the execution
-    triton.dumpTrace(True)
-
-    # Dump some statistics at the end of the execution
-    triton.dumpStats(True)
-
+    # When the instruction is over, call the fini function
+    triton.addCallback(fini, triton.CB_FINI)
+    
     # Run the instrumentation - Never returns
     triton.runProgram()
 ```
@@ -31,17 +33,19 @@ Instead of use symbol like the previous one, we can start and stop the symbolic 
 ```python
 import triton
 
+
+def fini():
+    triton.saveTrace('trace.log')
+
+
 if __name__ == '__main__':
 
     # Start the symbolic analysis from the 0x40056d to 0x4005c9
     triton.startAnalysisFromAddr(0x40056d)
     triton.stopAnalysisFromAddr(0x4005c9)
 
-    # Dump the symbolic trace at the end of the execution
-    triton.dumpTrace(True)
-
-    # Dump some statistics at the end of the execution
-    triton.dumpStats(True)
+    # When the instruction is over, call the fini function
+    triton.addCallback(fini, triton.CB_FINI)
 
     # Run the instrumentation - Never returns
     triton.runProgram()
@@ -54,6 +58,11 @@ With the following tool, when the address 0x40058e is executed, the registers RA
 ```python
 from triton import *
 
+
+def fini():
+    triton.saveTrace('trace.log')
+
+
 if __name__ == '__main__':
 
     # Start the symbolic analysis from the 'check' function
@@ -65,8 +74,8 @@ if __name__ == '__main__':
     # Untaint the RCX register when the address 0x40058e is executed
     untaintRegFromAddr(0x40058e, [IDREF.REG.RCX])
 
-    # Dump the symbolic trace at the end of the execution
-    dumpTrace(True)
+    # When the instruction is over, call the fini function
+    addCallback(fini, CB_FINI)
 
     # Run the instrumentation - Never returns
     runProgram()
@@ -156,4 +165,76 @@ The result of this trace look like this:
           ->  #55 = (assert (= ((_ extract 31 31) #50) (_ bv1 1)))
           ->  #56 = (assert (= #50 (_ bv0 32)))
 [...]
+```
+
+### Display statistics at the end of the execution
+
+```python
+from triton import *
+
+
+def fini():
+    stats = getStats()
+    print 'Number of branches:              %d' %(stats['branches'])
+    print 'Number of expressions:           %d' %(stats['expressions'])
+    print 'Number of unknown expression:    %d' %(stats['unknownExpr'])
+    print 'Time of the execution:           %d' %(stats['time'])
+
+
+if __name__ == '__main__':
+
+    # Start the symbolic analysis from the 'main' function
+    startAnalysisFromSymbol('main')
+
+    # Dump stats at the end of the execution
+    addCallback(fini, CB_FINI)
+
+    # Run the instrumentation - Never returns
+    runProgram()
+```
+
+### Get a model of a symbolic expression
+
+```python
+from triton import *
+
+# $ ../../../pin -t ./triton.so -script ./examples/get_model.py -- ./samples/crackmes/crackme_xor elite
+# {'SymVar_0': 101}
+# {'SymVar_1': 108}
+# {'SymVar_2': 105}
+# {'SymVar_3': 116}
+# {'SymVar_4': 101}
+# Win
+# $
+
+# 0x40058b: movzx eax, byte ptr [rax]
+#
+# When the instruction located in 0x40058b is executed, 
+# we taint the memory that RAX holds.
+def cbefore(instruction):
+
+    if instruction.address == 0x40058b:
+        rax = getRegValue(IDREF.REG.RAX)
+        taintMem(rax)
+
+
+# 0x4005ae: cmp ecx, eax
+def cafter(instruction):
+
+    if instruction.address == 0x4005ae:
+        zfId = getRegSymbolicID(IDREF.FLAG.ZF)
+        expr = getBacktrackedSymExpr(zfId)
+        print getModel(expr)
+
+
+if __name__ == '__main__':
+
+    # Start the symbolic analysis from the 'check' function
+    startAnalysisFromSymbol('check')
+
+    addCallback(cbefore, CB_BEFORE)
+    addCallback(cafter, CB_AFTER)
+
+    # Run the instrumentation - Never returns
+    runProgram()
 ```
