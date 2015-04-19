@@ -1,14 +1,8 @@
 Here are all methods/constants exported over the Python bindings.
 
 ### Methods from the Triton module
-* **addCallback(function, CB_BEFORE | CB_AFTER)**  
+* **addCallback(function, CB_BEFORE | CB_AFTER | CB_FINI)**  
 Add a callback before or after each instruction executed. All code executed inside a callback function is executed during the instrumentation. A callback takes an [Instruction](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) class as argument.
-
-* **dumpStats(bool)**  
-Enabled, statistics are displayed at the end of the instrumentation.
-
-* **dumpTrace(bool)**  
-Enabled, the symbolic trace is displayed at the end of the instrumentation.
 
 * **getBacktrackedSymExpr(integer SEId)**  
 Returns the backtracked symbolic expression string from a symbolic expression id.
@@ -28,6 +22,9 @@ Returns the register symbolic reference or UNSET if it is not yet set.
 * **getRegValue([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
 Returns the current value of the register.
 
+* **getStats()**  
+Returns statistics of the execution.
+
 * **getSymExpr(integer SEId)**  
 Returns a [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement) class corresponding to the symbolic element ID.
 
@@ -42,6 +39,9 @@ Returns a string with the opcode of the instruction.
 
 * **runProgram()**  
 Start the binary instrumentation over Pin.
+
+* **saveTrace(string file)**  
+Save the symbolic trace in the specified file.
 
 * **setMemValue(integer addr, integer writeSize, integer value)**  
 Inject value directly in memory. The address must be a page with the WRITE flag and the writeSize must be a 8, 4, 2 or 1.
@@ -95,6 +95,9 @@ Used as argument on the addCallback() function to specify if the callback must b
 
 * **CB_AFTER**  
 Used as argument on the addCallback() function to specify if the callback must be called after the instruction processing.
+
+* **CB_FINI**  
+Used as argument on the addCallback() function to specify if the callback must be called at the end of the execution.
 
 * **UNSET**  
 Used by the taint engine and the symbolic engine to define a register/memory not set.
