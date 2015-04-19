@@ -2,7 +2,7 @@ Here are all methods/constants exported over the Python bindings.
 
 ### Methods from the Triton module
 * **addCallback(function, [IDREF.CALLBACK](https://github.com/JonathanSalwan/Triton/wiki/IDREF-CALLBACK) type)**  
-Add a callback before or after each instruction executed. All code executed inside a callback function is executed during the instrumentation. A callback takes an [Instruction](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) class as argument.
+Add a callback before or after each instruction executed. All code executed inside a callback function is executed during the instrumentation. The FINI flag add a callback at the end of the execution. The AFTER and BEFORE callbacks take an [Instruction](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) class as argument. The FINI callback takes any argument.
 
 * **getBacktrackedSymExpr(integer SEId)**  
 Returns the backtracked symbolic expression string from a symbolic expression id.
