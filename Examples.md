@@ -20,7 +20,7 @@ if __name__ == '__main__':
     triton.startAnalysisFromSymbol('check')
 
     # When the instruction is over, call the fini function
-    triton.addCallback(fini, triton.CB_FINI)
+    triton.addCallback(fini, triton.IDREF.CALLBACK.FINI)
     
     # Run the instrumentation - Never returns
     triton.runProgram()
@@ -45,7 +45,7 @@ if __name__ == '__main__':
     triton.stopAnalysisFromAddr(0x4005c9)
 
     # When the instruction is over, call the fini function
-    triton.addCallback(fini, triton.CB_FINI)
+    triton.addCallback(fini, triton.IDREF.CALLBACK.FINI)
 
     # Run the instrumentation - Never returns
     triton.runProgram()
@@ -75,7 +75,7 @@ if __name__ == '__main__':
     untaintRegFromAddr(0x40058e, [IDREF.REG.RCX])
 
     # When the instruction is over, call the fini function
-    addCallback(fini, CB_FINI)
+    addCallback(fini, IDREF.CALLBACK.FINI)
 
     # Run the instrumentation - Never returns
     runProgram()
@@ -101,7 +101,7 @@ if __name__ == '__main__':
     # Add a callback.
     # CB_BEFORE: Add the callback before the instruction processing
     # CB_AFTER: Add the callback after the instruction processing
-    addCallback(my_callback_before, CB_BEFORE)
+    addCallback(my_callback_before, IDREF.CALLBACK.BEFORE)
 
     # Run the instrumentation - Never returns
     runProgram()
@@ -127,7 +127,7 @@ if __name__ == '__main__':
     startAnalysisFromSymbol('check')
 
     # Add the callback before instruction processing.
-    addCallback(cbefore, CB_BEFORE)
+    addCallback(cbefore, IDREF.CALLBACK.BEFORE)
 
     # Run the instrumentation - Never returns
     runProgram()
@@ -146,7 +146,7 @@ def my_callback_after(instruction):
 
 if __name__ == '__main__':
     startAnalysisFromSymbol('check')
-    addCallback(my_callback_after, CB_AFTER)
+    addCallback(my_callback_after, IDREF.CALLBACK.AFTER)
     runProgram()
 ```
 
@@ -187,7 +187,7 @@ if __name__ == '__main__':
     startAnalysisFromSymbol('main')
 
     # Dump stats at the end of the execution
-    addCallback(fini, CB_FINI)
+    addCallback(fini, IDREF.CALLBACK.FINI)
 
     # Run the instrumentation - Never returns
     runProgram()
@@ -232,8 +232,8 @@ if __name__ == '__main__':
     # Start the symbolic analysis from the 'check' function
     startAnalysisFromSymbol('check')
 
-    addCallback(cbefore, CB_BEFORE)
-    addCallback(cafter, CB_AFTER)
+    addCallback(cbefore, IDREF.CALLBACK.BEFORE)
+    addCallback(cafter, IDREF.CALLBACK.AFTER)
 
     # Run the instrumentation - Never returns
     runProgram()
