@@ -1,8 +1,8 @@
 * **IDREF.CALLBACK.BEFORE**  
-Used as argument on the addCallback() function to specify if the callback must be called before the instruction processing.
+Defines a callback before the instruction processing. This callback takes the [instruction class](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) as argument.
 
 * **IDREF.CALLBACK.AFTER**  
-Used as argument on the addCallback() function to specify if the callback must be called after the instruction processing.
+Defines a callback after the instruction processing. This callback takes the [instruction class](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) as argument.
 
 * **IDREF.CALLBACK.FINI**  
-Used as argument on the addCallback() function to specify if the callback must be called at the end of the execution.
+Define a callback at the end of the execution. This callback takes any argument.
