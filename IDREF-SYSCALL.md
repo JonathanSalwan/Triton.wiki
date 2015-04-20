@@ -1,4 +1,4 @@
-Syscall standard convention:
+Standard syscalls convention:
 
 * **IDREF.SYSCALL.STANDARD_INVALID**
 * **IDREF.SYSCALL.STANDARD_IA32_LINUX**
