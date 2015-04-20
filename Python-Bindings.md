@@ -99,5 +99,8 @@ Operand type references.
 * **[IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG)**  
 Registers reference.
 
+* **[IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL)**  
+Syscall reference.
+
 * **UNSET**  
 Used by the taint engine and the symbolic engine to define a register/memory not set.
