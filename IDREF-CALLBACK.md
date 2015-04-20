@@ -10,5 +10,5 @@ Define a callback at the end of the execution. This callback takes any argument.
 * **IDREF.CALLBACK.SYSCALL_ENTRY**  
 Define a callback before each syscall processing.
 
-* **IDREF.CALLBACK.SYSCALL_EXIT**
+* **IDREF.CALLBACK.SYSCALL_EXIT**  
 Define a callback after each syscall processing.
