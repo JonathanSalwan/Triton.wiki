@@ -107,7 +107,7 @@ if __name__ == '__main__':
     runProgram()
 ```
 
-### Taint runtime memory
+# Taint runtime memory
 
 Taint memory at runtime.
 
