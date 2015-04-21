@@ -7,6 +7,12 @@ Add a callback before or after each instruction executed. All code executed insi
 * **assignExprToSymVar(integer exprId, integer symVarId)**  
 Assigns a symbolic variable to an expression. Unlike convertExprToSymVar(), this function does not create a new symbolic variable. Returns true if the symbolic variable is assigned otherwise returns false.
 
+* **checkReadAccess(integer addr)**  
+Checks whether the memory page which contains this address has a read access protection. Returns true or false.
+
+* **checkWriteAccess(integer addr)**  
+Checks whether the memory page which contains this address has a write access protection. Returns true or false.
+
 * **convertExprToSymVar(integer exprId, integer symVarSize)**  
 Converts an expression to a new symbolic variable. SymVarSize must be 8, 4, 2 or 1. Unlike assignExprToSymVar(), this function create a new symbolic variable. Returns true if the symbolic variable is created otherwise returns false.
 
