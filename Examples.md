@@ -2,7 +2,7 @@ Triton can only be used via its Python bindings over the Pin framework. All "Tri
 
 `$ pin -t ./triton.so -script your_tool.py -- target_binary.elf64`
 
-### Start/Stop analysis from a symbol
+# Start/Stop analysis from a symbol
 
 Start the symbolic analysis from the 'check' function and dump the trace and stats at the end of the execution. The symbolic execution stop when the 'check' function returns.
 
@@ -26,7 +26,7 @@ if __name__ == '__main__':
     triton.runProgram()
 ```
 
-### Start/Stop analysis from addresses
+# Start/Stop analysis from addresses
 
 Instead of use symbol like the previous one, we can start and stop the symbolic execution at specific addresses. 
 
@@ -51,7 +51,7 @@ if __name__ == '__main__':
     triton.runProgram()
 ```
 
-### Taint/Untaint registers when an address is executed
+# Taint/Untaint registers when an address is executed
 
 With the following tool, when the address 0x40058e is executed, the registers RAX, RBX is taitend and the register RCX is untainted.
 
@@ -81,7 +81,7 @@ if __name__ == '__main__':
     runProgram()
 ```
 
-### Add callback before/after instruction processing
+# Add callback before/after instruction processing
 
 We can add a callback which will be called before and/or after each instruction processing. The argument of the callback is the [Instruction](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) class.
 
@@ -133,7 +133,7 @@ if __name__ == '__main__':
     runProgram()
 ```
 
-### Display the symbolic expression trace inside a callback
+# Display the symbolic expression trace inside a callback
 
 At each instruction executed, display its symbolic expressions.
 
@@ -167,7 +167,7 @@ The result of this trace look like this:
 [...]
 ```
 
-### Display statistics at the end of the execution
+# Display statistics at the end of the execution
 
 ```python
 from triton import *
@@ -193,7 +193,7 @@ if __name__ == '__main__':
     runProgram()
 ```
 
-### Get a model of a symbolic expression
+# Get a model of a symbolic expression
 
 ```python
 from triton import *
@@ -239,7 +239,7 @@ if __name__ == '__main__':
     runProgram()
 ```
 
-### Syscall callback
+# Syscall callback
 
 Catch all syscalls and display the arguments of sys_write.
 
