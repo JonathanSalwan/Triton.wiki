@@ -35,16 +35,16 @@ Returns a dictionary of statistics of the execution.
 Returns a [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement) class corresponding to the symbolic element ID.
 
 * **getSyscallArgument([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement) std, integer argNum)**  
-Get the value of the argument of the system call to be executed in the specified context.
-It is a user's responsibility to make sure that the specified context and the current memory content represent the state of a system call before execution.
+Get the value of the argument of the system call to be executed in the current context.
+It is a user's responsibility to make sure that the current context and the current memory content represent the state of a system call before execution.
 
 * **getSyscallNumber([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement) std)**  
-Get the number (ID) of the system call to be executed in the specified context.
-It is a user's responsibility to make sure that the specified context represents the state of a system call before execution.
+Get the number (ID) of the system call to be executed in the current context.
+It is a user's responsibility to make sure that the current context represents the state of a system call before execution.
 
 * **getSyscallReturn([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement) std)**  
-Get the return value of the system call which has just returned with the specified context.
-It is a user's responsibility to make sure that the specified context represents the state of a system call after execution.
+Get the return value of the system call which has just returned with the current context.
+It is a user's responsibility to make sure that the current context represents the state of a system call after execution.
 
 * **isMemTainted(integer addr)**  
 Returns true or false is the memory address is tainted. Mainly used inside a callback function to know if the current register state is tainted. Outside a callback function, this function will always return false.
