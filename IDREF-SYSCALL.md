@@ -10,3 +10,8 @@ Standard syscalls convention:
 * **IDREF.SYSCALL.STANDARD_IA32_WINDOWS_ALT**
 * **IDREF.SYSCALL.STANDARD_WOW64**
 * **IDREF.SYSCALL.STANDARD_WINDOWS_INT**
+
+Syscall numbers
+
+* **[IDREF.SYSCALL.LINUX_64](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL-LINUX-64)**  
+Linux x64 syscall number reference.
