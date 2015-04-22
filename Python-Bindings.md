@@ -70,6 +70,9 @@ Save the symbolic trace in the specified file.
 * **setMemValue(integer addr, integer writeSize, integer value)**  
 Inject value directly in memory. The address must be a page with the WRITE flag and the writeSize must be a 8, 4, 2 or 1.
 
+* **setRegValue([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg, integer value)**  
+Inject value directly in the current context register.
+
 * **startAnalysisFromAddr(integer addr)**  
 Start the symbolic execution at a specific address.
 
