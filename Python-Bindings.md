@@ -40,15 +40,15 @@ Returns a dictionary of statistics of the execution.
 * **getSymExpr(integer SEId)**  
 Returns a [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement) class corresponding to the symbolic element ID.
 
-* **getSyscallArgument([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement) std, integer argNum)**  
+* **getSyscallArgument([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) std, integer argNum)**  
 Get the value of the argument of the system call to be executed in the current context.
 It is a user's responsibility to make sure that the current context and the current memory content represent the state of a system call before execution.
 
-* **getSyscallNumber([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement) std)**  
+* **getSyscallNumber([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) std)**  
 Get the number (ID) of the system call to be executed in the current context.
 It is a user's responsibility to make sure that the current context represents the state of a system call before execution.
 
-* **getSyscallReturn([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement) std)**  
+* **getSyscallReturn([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) std)**  
 Get the return value of the system call which has just returned with the current context.
 It is a user's responsibility to make sure that the current context represents the state of a system call after execution.
 
