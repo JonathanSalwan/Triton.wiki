@@ -1,8 +1,8 @@
 * **IDREF.CALLBACK.BEFORE**  
 Defines a callback before the instruction processing. At this point, the IR and data flow were been setup. This callback takes the [instruction class](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) as argument.
 
-* **IDREF.CALLBACK.BEFORE_IRPROC**  
-Defines a callback before the IR processing. Mainly used to setup and control the data flow. This callback takes the [instruction class](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) as argument.
+* **IDREF.CALLBACK.BEFORE_SYMPROC**  
+Defines a callback before the symbolic processing. Mainly used to setup and control the data flow. This callback takes the [instruction class](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) as argument.
 
 * **IDREF.CALLBACK.AFTER**  
 Defines a callback after the instruction processing. At this point the instruction has been executed. This callback takes the [instruction class](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) as argument.
