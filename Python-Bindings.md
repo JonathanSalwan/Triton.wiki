@@ -82,7 +82,7 @@ Start the symbolic execution at a specific symbol.
 * **stopAnalysisFromAddr(integer addr)**  
 Stop the symbolic execution at a specific address.
 
-* **syscallToString([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) standard, [IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) sysNumber)**  
+* **syscallToString([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) std, [IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) sysNumber)**  
 Returns the syscall name as string from the syscall number.
 
 * **taintMem(integer addr)**  
