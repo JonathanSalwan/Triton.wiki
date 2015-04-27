@@ -14,6 +14,7 @@ Triton can only be used via its Python bindings over the Pin framework. All "Tri
 * [Display statistics at the end of the execution](https://github.com/JonathanSalwan/Triton/wiki/Examples#display-statistics-at-the-end-of-the-execution)
 * [Get a model of a symbolic expression](https://github.com/JonathanSalwan/Triton/wiki/Examples#get-a-model-of-a-symbolic-expression)
 * [Syscall callback](https://github.com/JonathanSalwan/Triton/wiki/Examples#syscall-callback)
+* [Routine callback](https://github.com/JonathanSalwan/Triton/wiki/Examples#routine-callback)
 
 # Start/Stop analysis from a symbol
 
@@ -296,4 +297,42 @@ $ ../../../pin -t ./triton.so -script examples/callback_syscall.py  -- ./samples
    sys_write(1, 7fb7f06e1000, 6)
 loose
 <- Syscall return 6
+```
+
+# Routine callback
+
+```python
+from triton import *
+
+def mallocEntry(threadId):
+    sizeAllocated = getRegValue(IDREF.REG.RDI)
+    print '-> malloc(%#x)' %(sizeAllocated)
+
+
+def mallocExit(threadId):
+    ptrAllocated = getRegValue(IDREF.REG.RAX)
+    print '<- %#x' %(ptrAllocated)
+
+
+if __name__ == '__main__':
+
+    # Start the symbolic analysis from the 'check' function
+    startAnalysisFromSymbol('main')
+
+    # Add a callback.
+    addCallback(mallocEntry, IDREF.CALLBACK.ROUTINE_ENTRY, "malloc")
+    addCallback(mallocExit, IDREF.CALLBACK.ROUTINE_EXIT, "malloc")
+
+    # Run the instrumentation - Never returns
+    runProgram()
+```
+
+```
+$ ../../../pin -t ./triton.so -script examples/callback_routine.py  -- ./samples/vulns/testSuite
+-> malloc(0x20)
+<- 0x8fc010
+-> malloc(0x20)
+<- 0x8fc040
+-> malloc(0x20)
+<- 0x8fc010
 ```
