@@ -14,12 +14,12 @@ An [Instruction](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction
 ```
 Instruction: add rax, rdx
 Expressions: #41 = (bvadd ((_ extract 63 0) #40) ((_ extract 63 0) #39))
-             #42 = (assert (= (_ bv16 64) (bvand (_ bv16 64) (bvxor #41 (bvxor ((_ extract 63 0) #40) ((_ extract 63 0) #39))))))
-             #43 = (assert (bvult #41 ((_ extract 63 0) #40)))
-             #44 = (assert (= ((_ extract 63 63) (bvand (bvxor ((_ extract 63 0) #40) (bvnot ((_ extract 63 0) #39))) (bvxor ((_ extract 63 0) #40) #41))) (_ bv1 1)))
-             #45 = (assert (= (parity_flag ((_ extract 7 0) #41)) (_ bv0 1)))
-             #46 = (assert (= ((_ extract 63 63) #41) (_ bv1 1)))
-             #47 = (assert (= #41 (_ bv0 64)))
+             #42 = (ite (= (_ bv16 64) (bvand (_ bv16 64) (bvxor #41 (bvxor ((_ extract 63 0) #40) ((_ extract 63 0) #39))))) (_ bv1 1) (_ bv0 1))
+             #43 = (ite (bvult #41 ((_ extract 63 0) #40)) (_ bv1 1) (_ bv0 1))
+             #44 = (ite (= ((_ extract 63 63) (bvand (bvxor ((_ extract 63 0) #40) (bvnot ((_ extract 63 0) #39))) (bvxor ((_ extract 63 0) #40) #41))) (_ bv1 1)) (_ bv1 1) (_ bv0 1))
+             #45 = (ite (= (parity_flag ((_ extract 7 0) #41)) (_ bv0 1)) (_ bv1 1) (_ bv0 1))
+             #46 = (ite (= ((_ extract 63 63) #41) (_ bv1 1)) (_ bv1 1) (_ bv0 1))
+             #47 = (ite (= #41 (_ bv0 64)) (_ bv1 1) (_ bv0 1))
 ```
 
 ### Attributes of the SymbolicElement class
