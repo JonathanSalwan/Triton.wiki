@@ -210,14 +210,15 @@ if __name__ == '__main__':
 # Get a model of a symbolic expression
 
 ```python
-from triton import *
+import smt2lib
+from   triton import *
 
 # $ ../../../pin -t ./triton.so -script ./examples/get_model.py -- ./samples/crackmes/crackme_xor elite
-# {'SymVar_0': 101}
-# {'SymVar_1': 108}
-# {'SymVar_2': 105}
-# {'SymVar_3': 116}
-# {'SymVar_4': 101}
+# {'SymVar_0': "0x65, 'e'"}
+# {'SymVar_1': "0x6c, 'l'"}
+# {'SymVar_2': "0x69, 'i'"}
+# {'SymVar_3': "0x74, 't'"}
+# {'SymVar_4': "0x65, 'e'"}
 # Win
 # $
 
@@ -237,8 +238,9 @@ def cafter(instruction):
 
     if instruction.address == 0x4005ae:
         zfId = getRegSymbolicID(IDREF.FLAG.ZF)
-        expr = getBacktrackedSymExpr(zfId)
-        print getModel(expr)
+        zfExpr = getBacktrackedSymExpr(zfId)
+        expr = smt2lib.smtAssert(smt2lib.equal(zfExpr, smt2lib.bv(1, 1)))
+        print {k: "0x%x, '%c'" % (v, v) for k, v in getModel(expr).items()}
 
 
 if __name__ == '__main__':
