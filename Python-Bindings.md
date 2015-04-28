@@ -1,6 +1,11 @@
 Here are all methods/constants exported over the Python bindings.
 
-### Methods from the Triton module
+# Table of contents
+
+* [Methods from the Triton module](https://github.com/JonathanSalwan/Triton/wiki/Python-Bindings#methods-from-the-triton-module)
+* [Constants from the Triton module](https://github.com/JonathanSalwan/Triton/wiki/Python-Bindings#constants-from-the-triton-module)
+
+# Methods from the Triton module
 * **addCallback(function, [IDREF.CALLBACK](https://github.com/JonathanSalwan/Triton/wiki/IDREF-CALLBACK) type)**  
 Add a callback before or after each instruction executed. All code executed inside a callback function is executed during the instrumentation. The FINI flag add a callback at the end of the execution. The AFTER, BEFORE and BEFORE_IRPROC callbacks take an [Instruction](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) class as argument. The FINI callback takes any argument.
 
@@ -103,7 +108,7 @@ Untaint the register.
 * **untaintRegFromAddr(integer addr, [[IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg, ...])**  
 Untaint registers when an address is executed.
 
-### Constants from the Triton module
+# Constants from the Triton module
 
 * **[IDREF.CALLBACK](https://github.com/JonathanSalwan/Triton/wiki/IDREF-CALLBACK)**  
 Callback reference.
