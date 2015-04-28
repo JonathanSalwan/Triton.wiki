@@ -168,16 +168,16 @@ The result of this trace look like this:
 
 ```
  [...]
- 0x4005ab: movsx eax, al
-          ->  #49 = ((_ sign_extend 24) ((_ extract 7 0) #48))
- 0x4005ae: cmp ecx, eax
-          ->  #50 = (bvsub #38 ((_ extract 31 0) #49))
-          ->  #51 = (assert (= (_ bv16 32) (bvand (_ bv16 32) (bvxor #50 (bvxor #38 ((_ extract 31 0) 49))))))
-          ->  #52 = (assert (bvult #50 #38))
-          ->  #53 = (assert (= ((_ extract 31 31) (bvand (bvxor #38 (bvnot ((_ extract 31 0) #49))) (bvxor #38 50))) (_ bv1 1)))
-          ->  #54 = (assert (= (parity_flag ((_ extract 7 0) #50)) (_ bv0 1)))
-          ->  #55 = (assert (= ((_ extract 31 31) #50) (_ bv1 1)))
-          ->  #56 = (assert (= #50 (_ bv0 32)))
+0x4005ab: movsx eax, al
+         ->  #49 = ((_ sign_extend 24) ((_ extract 7 0) #48))
+0x4005ae: cmp ecx, eax
+         ->  #50 = (bvsub ((_ extract 31 0) #38) ((_ extract 31 0) #49))
+         ->  #51 = (ite (= (_ bv16 32) (bvand (_ bv16 32) (bvxor #50 (bvxor ((_ extract 31 0) #38) ((_ extract 31 0) #49))))) (_ bv1 1) (_ bv0 1))
+         ->  #52 = (ite (bvult #50 ((_ extract 31 0) #38)) (_ bv1 1) (_ bv0 1))
+         ->  #53 = (ite (= ((_ extract 31 31) (bvand (bvxor ((_ extract 31 0) #38) (bvnot ((_ extract 31 0) #49))) (bvxor ((_ extract 31 0) #38) #50))) (_ bv1 1)) (_ bv1 1) (_ bv0 1))
+         ->  #54 = (ite (= (parity_flag ((_ extract 7 0) #50)) (_ bv0 1)) (_ bv1 1) (_ bv0 1))
+         ->  #55 = (ite (= ((_ extract 31 31) #50) (_ bv1 1)) (_ bv1 1) (_ bv0 1))
+         ->  #56 = (ite (= #50 (_ bv0 32)) (_ bv1 1) (_ bv0 1))
 [...]
 ```
 
