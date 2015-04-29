@@ -147,6 +147,26 @@ if __name__ == '__main__':
     runProgram()
 ```
 
+# Taint the argv arguments at the main function
+
+```python
+def mainAnalysis(threadId):
+
+    rdi = getRegValue(IDREF.REG.RDI) # argc
+    rsi = getRegValue(IDREF.REG.RSI) # argv
+
+    while rdi != 0:
+        argv = getMemValue(rsi + ((rdi-1) * 8), 8)
+        offset = 0
+        while getMemValue(argv + offset, 1) != 0x00:
+            taintMem(argv + offset)
+            offset += 1
+        print '[+] %03d bytes tainted from the argv[%d] (%#x) pointer' %(offset, rdi-1, argv)
+        rdi -= 1
+
+    return
+```
+
 # Display the symbolic expression trace inside a callback
 
 At each instruction executed, display its symbolic expressions.
