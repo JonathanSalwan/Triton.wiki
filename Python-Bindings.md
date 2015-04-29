@@ -169,3 +169,24 @@ Returns the smt2-lib 'equal' syntax as string. (= expr1 epxr2).
 
 * **extract(integer regSize)**  
 Returns the smt2-lib 'extract' syntax as string. regSize must be 1, 2, 4 or 8. i.e with regSize = 1 -> (_ extract 7 0).
+
+* **extract(integer regSize, string expr1)**  
+Returns the smt2-lib 'extract' syntax as string. regSize must be 1, 2, 4 or 8. i.e with regSize = 1 -> ((_ extract 7 0) expr1).
+
+* **extract(integer high, integer low)**  
+Returns the smt2-lib 'extract' syntax as string. (_ extract high low).
+
+* **extract(integer high, integer low, string expr1)**  
+Returns the smt2-lib 'extract' syntax as string. ((_ extract high low) expr1).
+
+* **ite(string expr1, string thenExpr, string elseExpr)**  
+Returns the smt2-lib 'ite' syntax as string. (ite expr1 thenExpr elseExpr).
+
+* **smtAssert(string expr1)**  
+Returns the smt2-lib 'assert' syntax as string. (assert expr1).
+
+* **sz(string expr1, integer sizeExt)**  
+Returns the smt2-lib 'sz' syntax as string. ((_ sign_extend sizeExt) expr1).
+
+* **zx(string expr1, integer sizeExt)**  
+Returns the smt2-lib 'zx' syntax as string. ((_ zero_extend sizeExt) expr1).
