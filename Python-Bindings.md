@@ -4,7 +4,7 @@ Here are all methods/constants exported over the Python bindings.
 
 * [Methods from the Triton module](https://github.com/JonathanSalwan/Triton/wiki/Python-Bindings#methods-from-the-triton-module)
 * [Constants from the Triton module](https://github.com/JonathanSalwan/Triton/wiki/Python-Bindings#constants-from-the-triton-module)
-* [Methods from the smt2lib module](https://github.com/JonathanSalwan/Triton/wiki/Python-Bindings#constants-from-the-triton-module)
+* [Methods from the smt2lib module](https://github.com/JonathanSalwan/Triton/wiki/Python-Bindings#methods-from-the-smt2lib-module)
 
 # Methods from the Triton module
 * **addCallback(function, [IDREF.CALLBACK](https://github.com/JonathanSalwan/Triton/wiki/IDREF-CALLBACK) type)**  
