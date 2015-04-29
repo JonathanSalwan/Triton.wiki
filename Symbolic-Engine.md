@@ -14,8 +14,8 @@ Example:
 ```
  Step |   Register   |  Instruction |            Symbolic set
 ------+--------------+--------------+------------------------------------
-1     | eax = UNSET  |  None        | Empty set
-2     | eax = φ1     |  mov eax, 0  | {φ1 = 0}
-3     | eax = φ2     |  inc eax     | {φ1 = 0, φ2 = φ1 + 1}
-4     | eax = φ3     |  add eax, 5  | {φ1 = 0, φ2 = φ1 + 1, φ3 = φ2 + 5}
+ 1    | eax = UNSET  |  None        | Empty set
+ 2    | eax = φ1     |  mov eax, 0  | {φ1 = 0}
+ 3    | eax = φ2     |  inc eax     | {φ1 = 0, φ2 = φ1 + 1}
+ 4    | eax = φ3     |  add eax, 5  | {φ1 = 0, φ2 = φ1 + 1, φ3 = φ2 + 5}
 ```
