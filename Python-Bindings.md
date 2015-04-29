@@ -164,6 +164,9 @@ Returns the smt2-lib 'bvult' syntax as string. bvult means unsigned less than. (
 * **bvxor(string expr1, string expr2)**  
 Returns the smt2-lib 'bvxor' syntax as string. (bvxor expr1 epxr2).
 
+* **display(string expr1)**  
+Returns the smt2-lib 'display' syntax as string. (display expr1).
+
 * **equal(string expr1, string expr2)**  
 Returns the smt2-lib 'equal' syntax as string. (= expr1 epxr2).
 
@@ -181,6 +184,9 @@ Returns the smt2-lib 'extract' syntax as string. ((_ extract high low) expr1).
 
 * **ite(string expr1, string thenExpr, string elseExpr)**  
 Returns the smt2-lib 'ite' syntax as string. (ite expr1 thenExpr elseExpr).
+
+* **simplify(string expr1)**  
+Returns the smt2-lib 'simplify' syntax as string. `(simplify expr1)`.
 
 * **smtAssert(string expr1)**  
 Returns the smt2-lib 'assert' syntax as string. (assert expr1).
