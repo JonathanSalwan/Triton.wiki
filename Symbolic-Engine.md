@@ -12,7 +12,7 @@ During the execution, according to the instruction semantics, the table of symbo
 
 Example:
 ```
- Step |   Register   |  Instruction |            Symbolic set
+ Step |   Register   |  Instruction |    Set of symbolic expressions
 ------+--------------+--------------+------------------------------------
  1    | eax = UNSET  |  None        | Empty set
  2    | eax = φ1     |  mov eax, 0  | {φ1 = 0}
