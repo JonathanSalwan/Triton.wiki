@@ -136,3 +136,6 @@ Syscall reference.
 Used by the taint engine and the symbolic engine to define a register/memory not set.
 
 # Methods from the smt2lib module
+
+* **bv(integer value, integer size)**  
+Returns the smt 'bv' syntax as string.
