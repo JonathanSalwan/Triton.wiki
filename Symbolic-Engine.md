@@ -8,4 +8,14 @@ The symbolic engine maintains:
 * a map of symbolic memory states
 * a global set of all symbolic references
 
-During the execution, according to the instruction semantics, the table of symbolic registers states is updated at each instruction executed. This table is modeled by a tuple of **⟨rid, φ<sub>x</sub>⟩** for each register where **rid ∈ ℕ** represents the unique register reference and **φ<sub>x ∈ ℕ</sub>** represent the unique symbolic expression reference. In other words, at each program point, all registers points on its symbolic expression which represent the last semantics of the assignation.
+During the execution, according to the instruction semantics, the table of symbolic registers states is updated at each instruction executed. This table is modeled by a tuple of **⟨rid, φ<sub>x</sub>⟩** for each register where **rid ∈ ℕ** represents the unique register reference and **φ<sub>x ∈ ℕ</sub>** represent the unique symbolic expression reference. In other words, at each program point, all registers points on its symbolic expression which represent the last semantics of the assignation. 
+
+Example:
+```
+ Step |   Register   |  Instruction |            Symbolic set
+------+--------------+--------------+------------------------------------
+1     | eax = UNSET  |  None        | Empty set
+2     | eax = φ1     |  mov eax, 0  | {φ1 = 0}
+3     | eax = φ2     |  inc eax     | {φ1 = 0, φ2 = φ1 + 1}
+4     | eax = φ3     |  add eax, 5  | {φ1 = 0, φ2 = φ1 + 1, φ3 = φ2 + 5}
+```
