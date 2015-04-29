@@ -138,25 +138,34 @@ Used by the taint engine and the symbolic engine to define a register/memory not
 # Methods from the smt2lib module
 
 * **bv(integer value, integer size)**  
-Returns the smt2-lib 'bv' syntax as string.
+Returns the smt2-lib 'bv' syntax as string. (_ bvValue size).
 
 * **bvadd(string expr1, string expr2)**  
-Returns the smt2-lib 'bvadd' syntax as string.
+Returns the smt2-lib 'bvadd' syntax as string. (bvadd expr1 epxr2).
 
 * **bvand(string expr1, string expr2)**  
-Returns the smt2-lib 'bvand' syntax as string.
+Returns the smt2-lib 'bvand' syntax as string. (bvand expr1 epxr2).
 
 * **bvfalse()**  
 This is an alias on the (_ bv0 1) smt2-lib expression.
 
 * **bvnot(string expr1)**  
-Returns the smt2-lib 'bvnot' syntax as string.
+Returns the smt2-lib 'bvnot' syntax as string. (bvnot expr1).
 
 * **bvsub(string expr1, string expr2)**  
-Returns the smt2-lib 'bvsub' syntax as string.
+Returns the smt2-lib 'bvsub' syntax as string. (bvsub expr1 epxr2).
 
 * **bvtrue()**  
 This is an alias on the (_ bv1 1) smt2-lib expression.
 
 * **bvult(string expr1, string expr2)**  
-Returns the smt2-lib 'bvult' syntax as string. bvult means unsigned less than.
+Returns the smt2-lib 'bvult' syntax as string. bvult means unsigned less than. (bvult expr1 epxr2).
+
+* **bvxor(string expr1, string expr2)**  
+Returns the smt2-lib 'bvxor' syntax as string. (bvxor expr1 epxr2).
+
+* **equal(string expr1, string expr2)**  
+Returns the smt2-lib 'equal' syntax as string. (= expr1 epxr2).
+
+* **extract(integer regSize)**  
+Returns the smt2-lib 'extract' syntax as string. regSize must be 1, 2, 4 or 8. i.e with regSize = 1 -> (_ extract 7 0).
