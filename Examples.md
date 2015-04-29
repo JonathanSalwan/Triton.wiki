@@ -10,6 +10,7 @@ Triton can only be used via its Python bindings over the Pin framework. All "Tri
 * [Add callback before/after instruction processing]
 (https://github.com/JonathanSalwan/Triton/wiki/Examples#add-callback-beforeafter-instruction-processing)
 * [Taint runtime memory](https://github.com/JonathanSalwan/Triton/wiki/Examples#taint-runtime-memory)
+* [Taint the argv arguments at the main function](https://github.com/JonathanSalwan/Triton/wiki/Examples#taint-the-argv-arguments-at-the-main-function)
 * [Display the symbolic expression trace inside a callback](https://github.com/JonathanSalwan/Triton/wiki/Examples#display-the-symbolic-expression-trace-inside-a-callback)
 * [Display statistics at the end of the execution](https://github.com/JonathanSalwan/Triton/wiki/Examples#display-statistics-at-the-end-of-the-execution)
 * [Get a model of a symbolic expression](https://github.com/JonathanSalwan/Triton/wiki/Examples#get-a-model-of-a-symbolic-expression)
