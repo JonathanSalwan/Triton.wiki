@@ -138,61 +138,61 @@ Used by the taint engine and the symbolic engine to define a register/memory not
 # Methods from the smt2lib module
 
 * **bv(integer value, integer size)**  
-Returns the smt2-lib 'bv' syntax as string. (_ bvValue size).
+Returns the smt2-lib 'bv' syntax as string. `(_ bvValue size)`.
 
 * **bvadd(string expr1, string expr2)**  
-Returns the smt2-lib 'bvadd' syntax as string. (bvadd expr1 epxr2).
+Returns the smt2-lib 'bvadd' syntax as string. `(bvadd expr1 epxr2)`.
 
 * **bvand(string expr1, string expr2)**  
-Returns the smt2-lib 'bvand' syntax as string. (bvand expr1 epxr2).
+Returns the smt2-lib 'bvand' syntax as string. `(bvand expr1 epxr2)`.
 
 * **bvfalse()**  
-This is an alias on the (_ bv0 1) smt2-lib expression.
+This is an alias on the `(_ bv0 1)` smt2-lib expression.
 
 * **bvnot(string expr1)**  
-Returns the smt2-lib 'bvnot' syntax as string. (bvnot expr1).
+Returns the smt2-lib 'bvnot' syntax as string. `(bvnot expr1)`.
 
 * **bvsub(string expr1, string expr2)**  
-Returns the smt2-lib 'bvsub' syntax as string. (bvsub expr1 epxr2).
+Returns the smt2-lib 'bvsub' syntax as string. `(bvsub expr1 epxr2)`.
 
 * **bvtrue()**  
-This is an alias on the (_ bv1 1) smt2-lib expression.
+This is an alias on the `(_ bv1 1)` smt2-lib expression.
 
 * **bvult(string expr1, string expr2)**  
-Returns the smt2-lib 'bvult' syntax as string. bvult means unsigned less than. (bvult expr1 epxr2).
+Returns the smt2-lib 'bvult' syntax as string. bvult means unsigned less than. `(bvult expr1 epxr2)`.
 
 * **bvxor(string expr1, string expr2)**  
-Returns the smt2-lib 'bvxor' syntax as string. (bvxor expr1 epxr2).
+Returns the smt2-lib 'bvxor' syntax as string. `(bvxor expr1 epxr2)`.
 
 * **display(string expr1)**  
-Returns the smt2-lib 'display' syntax as string. (display expr1).
+Returns the smt2-lib 'display' syntax as string. `(display expr1)`.
 
 * **equal(string expr1, string expr2)**  
-Returns the smt2-lib 'equal' syntax as string. (= expr1 epxr2).
+Returns the smt2-lib 'equal' syntax as string. `(= expr1 epxr2)`.
 
 * **extract(integer regSize)**  
-Returns the smt2-lib 'extract' syntax as string. regSize must be 1, 2, 4 or 8. i.e with regSize = 1 -> (_ extract 7 0).
+Returns the smt2-lib 'extract' syntax as string. regSize must be 1, 2, 4 or 8. i.e with regSize = 1 -> `(_ extract 7 0)`.
 
 * **extract(integer regSize, string expr1)**  
-Returns the smt2-lib 'extract' syntax as string. regSize must be 1, 2, 4 or 8. i.e with regSize = 1 -> ((_ extract 7 0) expr1).
+Returns the smt2-lib 'extract' syntax as string. regSize must be 1, 2, 4 or 8. i.e with regSize = 1 -> `((_ extract 7 0) expr1)`.
 
 * **extract(integer high, integer low)**  
-Returns the smt2-lib 'extract' syntax as string. (_ extract high low).
+Returns the smt2-lib 'extract' syntax as string. `(_ extract high low)`.
 
 * **extract(integer high, integer low, string expr1)**  
-Returns the smt2-lib 'extract' syntax as string. ((_ extract high low) expr1).
+Returns the smt2-lib 'extract' syntax as string. `((_ extract high low) expr1)`.
 
 * **ite(string expr1, string thenExpr, string elseExpr)**  
-Returns the smt2-lib 'ite' syntax as string. (ite expr1 thenExpr elseExpr).
+Returns the smt2-lib 'ite' syntax as string. `(ite expr1 thenExpr elseExpr)`.
 
 * **simplify(string expr1)**  
 Returns the smt2-lib 'simplify' syntax as string. `(simplify expr1)`.
 
 * **smtAssert(string expr1)**  
-Returns the smt2-lib 'assert' syntax as string. (assert expr1).
+Returns the smt2-lib 'assert' syntax as string. `(assert expr1)`.
 
 * **sz(string expr1, integer sizeExt)**  
-Returns the smt2-lib 'sz' syntax as string. ((_ sign_extend sizeExt) expr1).
+Returns the smt2-lib 'sz' syntax as string. `((_ sign_extend sizeExt) expr1)`.
 
 * **zx(string expr1, integer sizeExt)**  
-Returns the smt2-lib 'zx' syntax as string. ((_ zero_extend sizeExt) expr1).
+Returns the smt2-lib 'zx' syntax as string. `((_ zero_extend sizeExt) expr1)`.
