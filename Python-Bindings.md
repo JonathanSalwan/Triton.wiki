@@ -138,4 +138,25 @@ Used by the taint engine and the symbolic engine to define a register/memory not
 # Methods from the smt2lib module
 
 * **bv(integer value, integer size)**  
-Returns the smt 'bv' syntax as string.
+Returns the smt2-lib 'bv' syntax as string.
+
+* **bvadd(string expr1, string expr2)**  
+Returns the smt2-lib 'bvadd' syntax as string.
+
+* **bvand(string expr1, string expr2)**  
+Returns the smt2-lib 'bvand' syntax as string.
+
+* **bvfalse()**  
+This is an alias on the (_ bv0 1) smt2-lib expression.
+
+* **bvnot(string expr1)**  
+Returns the smt2-lib 'bvnot' syntax as string.
+
+* **bvsub(string expr1, string expr2)**  
+Returns the smt2-lib 'bvsub' syntax as string.
+
+* **bvtrue()**  
+This is an alias on the (_ bv1 1) smt2-lib expression.
+
+* **bvult(string expr1, string expr2)**  
+Returns the smt2-lib 'bvult' syntax as string. bvult means unsigned less than.
