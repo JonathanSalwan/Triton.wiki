@@ -158,6 +158,27 @@ Returns the smt2-lib 'bvsub' syntax as string. `(bvsub expr1 epxr2)`.
 * **bvtrue()**  
 This is an alias on the `(_ bv1 1)` smt2-lib expression.
 
+* **bvsge(string expr1, string expr2)**  
+Returns the smt2-lib 'bvsge' syntax as string. bvsge means signed greater or equal. `(bvsge expr1 epxr2)`.
+
+* **bvsgt(string expr1, string expr2)**  
+Returns the smt2-lib 'bvsgt' syntax as string. bvsgt means signed greater than. `(bvsgt expr1 epxr2)`.
+
+* **bvsle(string expr1, string expr2)**  
+Returns the smt2-lib 'bvsle' syntax as string. bvsle means signed less or equal. `(bvsle expr1 epxr2)`.
+
+* **bvslt(string expr1, string expr2)**  
+Returns the smt2-lib 'bvslt' syntax as string. bvslt means signed less than. `(bvslt expr1 epxr2)`.
+
+* **bvuge(string expr1, string expr2)**  
+Returns the smt2-lib 'bvuge' syntax as string. bvuge means unsigned greater or equal. `(bvuge expr1 epxr2)`.
+
+* **bvugt(string expr1, string expr2)**  
+Returns the smt2-lib 'bvugt' syntax as string. bvugt means unsigned greater than. `(bvugt expr1 epxr2)`.
+
+* **bvule(string expr1, string expr2)**  
+Returns the smt2-lib 'bvule' syntax as string. bvule means unsigned less or equal. `(bvule expr1 epxr2)`.
+
 * **bvult(string expr1, string expr2)**  
 Returns the smt2-lib 'bvult' syntax as string. bvult means unsigned less than. `(bvult expr1 epxr2)`.
 
