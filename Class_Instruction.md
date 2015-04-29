@@ -26,6 +26,10 @@ e.g: `0x4005ab`
 The assembly of the instruction.  
 e.g: `movsx eax, al`
 
+* **imageName** (string)  
+The image name of the instruction.  
+e.g: `libc.so`
+
 * **isBranch** (bool)  
 Returns trus or false if the instruction is a branch.  
 This is an alias of `opcodeCategory == IDREF.OPCODE_CATEGORY.COND_BR`
@@ -40,8 +44,12 @@ Opcode category of the instruction.
 The list of the symbolic expression. This list represents the semantics of the instruction.
 
 * **routineName** (string)  
-The routine of the instruction.  
+The routine name of the instruction.  
 e.g: `main`
+
+* **sectionName** (string)  
+The section name of the instruction.  
+e.g: `.text`
 
 * **threadId** (integer)  
 The thread id of the instruction.
