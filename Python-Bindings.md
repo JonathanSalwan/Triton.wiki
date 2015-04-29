@@ -1,4 +1,4 @@
-Here are all methods/constants exported over the Python bindings.
+Here are all methods and constants exported over the Python bindings.
 
 # Table of contents
 
