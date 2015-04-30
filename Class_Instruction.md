@@ -40,6 +40,9 @@ Opcode of the instruction.
 * **opcodeCategory** ([IDREF.OPCODE_CATEGORY](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE_CATEGORY))  
 Opcode category of the instruction.
 
+* **operands** (list of [Operand](https://github.com/JonathanSalwan/Triton/wiki/Class_Operand))  
+The list of operands.
+
 * **symbolicElements** (list of [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement))  
 The list of the symbolic expression. This list represents the semantics of the instruction.
 
