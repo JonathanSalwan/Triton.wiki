@@ -38,7 +38,7 @@ $
 
 ## Use after free bug and memory leak analysis
 
-**File: Triton/tools/use_after_free_bug_and_memory_leak_analysis.py](https://github.com/JonathanSalwan/Triton/blob/master/tools/use_after_free_bug_and_memory_leak_analysis.py)**  
+**File: [Triton/tools/use_after_free_bug_and_memory_leak_analysis.py](https://github.com/JonathanSalwan/Triton/blob/master/tools/use_after_free_bug_and_memory_leak_analysis.py)**  
 
 This tool maintains a free table (TF) and an allocation table (TA) which
 represents the states of pointers allocated/freed during the execution.
