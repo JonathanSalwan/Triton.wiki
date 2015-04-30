@@ -8,7 +8,7 @@ Here are all methods and constants exported over the Python bindings.
 
 # Methods from the Triton module
 * **addCallback(function, [IDREF.CALLBACK](https://github.com/JonathanSalwan/Triton/wiki/IDREF-CALLBACK) type)**  
-Add a callback before or after each instruction executed. All code executed inside a callback function is executed during the instrumentation. The FINI flag add a callback at the end of the execution. The AFTER, BEFORE and BEFORE_IRPROC callbacks take an [Instruction](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) class as argument. The FINI callback takes any argument.
+Adds a callback before or after each instruction executed. All code executed inside a callback function is executed during the instrumentation. The FINI flag add a callback at the end of the execution. The AFTER, BEFORE and BEFORE_IRPROC callbacks take an [Instruction](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) class as argument. The FINI callback takes any argument.
 
 * **assignExprToSymVar(integer exprId, integer symVarId)**  
 Assigns a symbolic variable to an expression. Unlike convertExprToSymVar(), this function does not create a new symbolic variable. Returns true if the symbolic variable is assigned otherwise returns false.
@@ -21,6 +21,9 @@ Checks whether the memory page which contains this address has a write access pr
 
 * **convertExprToSymVar(integer exprId, integer symVarSize)**  
 Converts an expression to a new symbolic variable. SymVarSize must be 8, 4, 2 or 1. Unlike assignExprToSymVar(), this function create a new symbolic variable. Returns true if the symbolic variable is created otherwise returns false.
+
+* **disableSnapshot()**  
+Disables the snapshot engine. When you have done with the restoreSnapshot() function, you may use this function to improve performance. Then, the snapshot engine will be enable at the next takeSnapshot() call.
 
 * **getBacktrackedSymExpr(integer SEId)**  
 Returns the backtracked symbolic expression string from a symbolic expression id.
@@ -47,15 +50,15 @@ Returns a dictionary of statistics of the execution.
 Returns a [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement) class corresponding to the symbolic element ID.
 
 * **getSyscallArgument([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) std, integer argNum)**  
-Get the value of the argument of the system call to be executed in the current context.
+Gets the value of the argument of the system call to be executed in the current context.
 It is a user's responsibility to make sure that the current context and the current memory content represent the state of a system call before execution.
 
 * **getSyscallNumber([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) std)**  
-Get the number (ID) of the system call to be executed in the current context.
+Gets the number (ID) of the system call to be executed in the current context.
 It is a user's responsibility to make sure that the current context represents the state of a system call before execution.
 
 * **getSyscallReturn([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) std)**  
-Get the return value of the system call which has just returned with the current context.
+Gets the return value of the system call which has just returned with the current context.
 It is a user's responsibility to make sure that the current context represents the state of a system call after execution.
 
 * **isMemTainted(integer addr)**  
@@ -64,50 +67,59 @@ Returns true or false is the memory address is tainted. Mainly used inside a cal
 * **isRegTainted([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
 Returns true or false is the register is tainted. Mainly used inside a callback function to know if the current memory state is tainted. Outside a callback function, this function will always return false.
 
+* **isSnapshotEnable()**  
+Returns true if the snapshot engine is enable.
+
 * **opcodeToString([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE) opcode)**  
 Returns a string with the opcode of the instruction.
 
+* **restoreSnapshot()**  
+Restores the last snpahost taken. Check the takeSnapshot() function.
+
 * **runProgram()**  
-Start the binary instrumentation over Pin.
+Starts the binary instrumentation over Pin.
 
 * **saveTrace(string file)**  
-Save the symbolic trace in the specified file.
+Saves the symbolic trace in the specified file.
 
 * **setMemValue(integer addr, integer writeSize, integer value)**  
-Inject value directly in memory. The address must be a page with the WRITE flag and the writeSize must be a 8, 4, 2 or 1.
+Injects value directly in memory. The address must be a page with the WRITE flag and the writeSize must be a 8, 4, 2 or 1.
 
 * **setRegValue([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg, integer value)**  
-Inject value directly in the current context register.
+Injects value directly in the current context register.
 
 * **startAnalysisFromAddr(integer addr)**  
-Start the symbolic execution at a specific address.
+Starts the symbolic execution at a specific address.
 
 * **startAnalysisFromSymbol(string symbol)**  
-Start the symbolic execution at a specific symbol.
+Starts the symbolic execution at a specific symbol.
 
 * **stopAnalysisFromAddr(integer addr)**  
-Stop the symbolic execution at a specific address.
+Stops the symbolic execution at a specific address.
 
 * **syscallToString([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) std, [IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) sysNumber)**  
 Returns the syscall name as string from the syscall number.
 
 * **taintMem(integer addr)**  
-Taint the memory address.
+Taints the memory address.
 
 * **taintReg([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
-Taint the register.
+Taints the register.
 
 * **taintRegFromAddr(integer addr, [[IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg, ...])**  
-Taint registers when an address is executed.
+Taints registers when an address is executed.
+
+* **takeSnapshot()**  
+Creates a snaphost at this program point.
 
 * **untaintMem(integer addr)**  
-Untaint the memory address.
+Untaints the memory address.
 
 * **untaintReg([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
-Untaint the register.
+Untaints the register.
 
 * **untaintRegFromAddr(integer addr, [[IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg, ...])**  
-Untaint registers when an address is executed.
+Untaints registers when an address is executed.
 
 # Constants from the Triton module
 
