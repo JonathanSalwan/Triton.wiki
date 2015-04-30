@@ -4,11 +4,11 @@ Triton can only be used via its Python bindings over the Pin framework. All Trit
 
 # Table of contents
 
-* [Start/Stop analysis from a symbol](https://github.com/JonathanSalwan/Triton/wiki/Examples#startstop-analysis-from-a-symbol)
-* [Start/Stop analysis from addresses](https://github.com/JonathanSalwan/Triton/wiki/Examples#startstop-analysis-from-addresses)
-* [Taint/Untaint registers when an address is executed](https://github.com/JonathanSalwan/Triton/wiki/Examples#taintuntaint-registers-when-an-address-is-executed)
-* [Add callback before/after instruction processing]
-(https://github.com/JonathanSalwan/Triton/wiki/Examples#add-callback-beforeafter-instruction-processing)
+* [Start and Stop analysis from a symbol](https://github.com/JonathanSalwan/Triton/wiki/Examples#start-and-stop-analysis-from-a-symbol)
+* [Start and Stop analysis from addresses](https://github.com/JonathanSalwan/Triton/wiki/Examples#start-and-stop-analysis-from-addresses)
+* [Taint and Untaint registers when an address is executed](https://github.com/JonathanSalwan/Triton/wiki/Examples#taint-and-untaint-registers-when-an-address-is-executed)
+* [Add callback before and after instruction processing]
+(https://github.com/JonathanSalwan/Triton/wiki/Examples#add-callback-before-and-after-instruction-processing)
 * [Taint runtime memory](https://github.com/JonathanSalwan/Triton/wiki/Examples#taint-runtime-memory)
 * [Taint the argv arguments at the main function](https://github.com/JonathanSalwan/Triton/wiki/Examples#taint-the-argv-arguments-at-the-main-function)
 * [Display the symbolic expression trace inside a callback](https://github.com/JonathanSalwan/Triton/wiki/Examples#display-the-symbolic-expression-trace-inside-a-callback)
@@ -17,7 +17,7 @@ Triton can only be used via its Python bindings over the Pin framework. All Trit
 * [Syscall callback](https://github.com/JonathanSalwan/Triton/wiki/Examples#syscall-callback)
 * [Routine callback](https://github.com/JonathanSalwan/Triton/wiki/Examples#routine-callback)
 
-# Start/Stop analysis from a symbol
+# Start and Stop analysis from a symbol
 
 Start the symbolic analysis from the 'check' function and dump the trace and stats at the end of the execution. The symbolic execution stop when the 'check' function returns.
 
@@ -41,7 +41,7 @@ if __name__ == '__main__':
     triton.runProgram()
 ```
 
-# Start/Stop analysis from addresses
+# Start and Stop analysis from addresses
 
 Instead of use symbol like the previous one, we can start and stop the symbolic execution at specific addresses. 
 
@@ -66,7 +66,7 @@ if __name__ == '__main__':
     triton.runProgram()
 ```
 
-# Taint/Untaint registers when an address is executed
+# Taint and Untaint registers when an address is executed
 
 With the following tool, when the address 0x40058e is executed, the registers RAX, RBX is taitend and the register RCX is untainted.
 
@@ -96,7 +96,7 @@ if __name__ == '__main__':
     runProgram()
 ```
 
-# Add callback before/after instruction processing
+# Add callback before and after instruction processing
 
 We can add a callback which will be called before and/or after each instruction processing. The argument of the callback is the [Instruction](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) class.
 
