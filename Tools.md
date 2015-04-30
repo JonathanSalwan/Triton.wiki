@@ -6,7 +6,7 @@ As Triton is a framework, some tools can be developed using the Triton's API. Th
 
 ## Format string bug analysis
 
-**File**: `Triton/tools/format_string_bug_analysis.py`  
+**File: [Triton/tools/format_string_bug_analysis.py](https://github.com/JonathanSalwan/Triton/blob/master/tools/format_string_bug_analysis.py)**  
 
 This tool taints all arguments (`*argv[]`) and checks when a printf occurs if
 there is some tainted bytes in its first argument (RDI). If RDI points on a
@@ -38,7 +38,7 @@ $
 
 ## Use after free bug and memory leak analysis
 
-**File**: `Triton/tools/use_after_free_bug_and_memory_leak_analysis.py`  
+**File: Triton/tools/use_after_free_bug_and_memory_leak_analysis.py](https://github.com/JonathanSalwan/Triton/blob/master/tools/use_after_free_bug_and_memory_leak_analysis.py)**  
 
 This tool maintains a free table (TF) and an allocation table (TA) which
 represents the states of pointers allocated/freed during the execution.
@@ -72,7 +72,7 @@ Allocation table:
 
 ## Read/Write memory tracer
 
-**File**: `Triton/tools/memory_tracer.py`  
+**File: [Triton/tools/memory_tracer.py](https://github.com/JonathanSalwan/Triton/blob/master/tools/memory_tracer.py)**  
 
 This tool is used to trace all memory access. With this tool, you know
 which instruction read and write in memory, where it read/write,
