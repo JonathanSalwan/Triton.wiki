@@ -70,6 +70,9 @@ Returns true or false is the register is tainted. Mainly used inside a callback 
 * **isSnapshotEnable()**  
 Returns true if the snapshot engine is enable.
 
+* **memoryFromSymVar(integer symVarID)**  
+Returns the memory address corresponding to the symbolic variable ID.
+
 * **opcodeToString([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE) opcode)**  
 Returns a string with the opcode of the instruction.
 
@@ -96,6 +99,9 @@ Starts the symbolic execution at a specific symbol.
 
 * **stopAnalysisFromAddr(integer addr)**  
 Stops the symbolic execution at a specific address.
+
+* **symVarFromMemory(integer addr)**  
+Returns the symbolic variable ID corresponding to the address.
 
 * **syscallToString([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) std, [IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) sysNumber)**  
 Returns the syscall name as string from the syscall number.
