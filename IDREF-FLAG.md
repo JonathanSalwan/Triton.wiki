@@ -1,3 +1,6 @@
+* **IDREF.FLAG.RFLAGS**:  
+Reference to the register RFLAGS
+
 * **IDREF.FLAG.AF**:  
 Reference to the flag AF
 
