@@ -1,6 +1,6 @@
 ## Description
 
-As Triton is a framework, some tools can be developed using the Triton's API. The page describes the tools localized in the `Triton/tools` directory.
+As Triton is a framework, some tools can be developed using the Triton's API. This page describes all tools localized in the `Triton/tools` directory.
 
 
 
