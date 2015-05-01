@@ -170,6 +170,9 @@ This is an alias on the `(_ bv0 1)` smt2-lib expression.
 * **bvnot(string expr1)**  
 Returns the smt2-lib 'bvnot' syntax as string. `(bvnot expr1)`.
 
+* **bvor(string expr1, string expr2)**  
+Returns the smt2-lib 'bvor' syntax as string. `(bvor expr1 expr2)`.
+
 * **bvsub(string expr1, string expr2)**  
 Returns the smt2-lib 'bvsub' syntax as string. `(bvsub expr1 epxr2)`.
 
