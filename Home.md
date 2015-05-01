@@ -1,4 +1,4 @@
-<p align="center"><img src="http://shell-storm.org/files/triton_logo.png"/></p>
+<p align="center"><img src="http://shell-storm.org/files/triton_logo_1.png"/></p>
 
 **Triton** is a concolic execution framework based on Pin. It provides components like a [taint engine](https://github.com/JonathanSalwan/Triton/wiki/Taint-Engine), a [dynamic symbolic execution engine](https://github.com/JonathanSalwan/Triton/wiki/Symbolic-Engine), a [snapshot engine](https://github.com/JonathanSalwan/Triton/wiki/Snapshot-Engine), translation of x64 instruction into the [SMT2-LIB representation](https://github.com/JonathanSalwan/Triton/wiki/SMT2-LIB-Representation), a [Z3 interface](https://github.com/JonathanSalwan/Triton/wiki/Solver-Engine-Z3) to solve constraints and [Python bindings](https://github.com/JonathanSalwan/Triton/wiki/Python-Bindings).
 
