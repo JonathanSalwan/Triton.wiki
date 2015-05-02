@@ -164,8 +164,26 @@ Returns the smt2-lib 'bvadd' syntax as string. `(bvadd expr1 epxr2)`.
 * **bvand(string expr1, string expr2)**  
 Returns the smt2-lib 'bvand' syntax as string. `(bvand expr1 epxr2)`.
 
+* **bvashr(string expr1, string expr2)**  
+Returns the smt2-lib 'bvashr' syntax as string. signed (arithmetical) shift right. `(bvashr expr1 epxr2)`.
+
 * **bvfalse()**  
 This is an alias on the `(_ bv0 1)` smt2-lib expression.
+
+* **bvlshr(string expr1, string expr2)**  
+Returns the smt2-lib 'lshr' syntax as string. unsigned (logical) shift right. `(lshr expr1 epxr2)`.
+
+* **bvmul(string expr1, string expr2)**  
+Returns the smt2-lib 'bvmul' syntax as string. `(bvmul expr1 expr2)`.
+
+* **bvnand(string expr1, string expr2)**  
+Returns the smt2-lib 'bvnand' syntax as string. `(bvnand expr1 expr2)`.
+
+* **bvneg(string expr1)**  
+Returns the smt2-lib 'bvneg' syntax as string. `(bvneg expr1)`.
+
+* **bvnor(string expr1)**  
+Returns the smt2-lib 'bvnor' syntax as string. `(bvnor expr1)`.
 
 * **bvnot(string expr1)**  
 Returns the smt2-lib 'bvnot' syntax as string. `(bvnot expr1)`.
@@ -173,23 +191,32 @@ Returns the smt2-lib 'bvnot' syntax as string. `(bvnot expr1)`.
 * **bvor(string expr1, string expr2)**  
 Returns the smt2-lib 'bvor' syntax as string. `(bvor expr1 expr2)`.
 
-* **bvsub(string expr1, string expr2)**  
-Returns the smt2-lib 'bvsub' syntax as string. `(bvsub expr1 epxr2)`.
-
-* **bvtrue()**  
-This is an alias on the `(_ bv1 1)` smt2-lib expression.
-
 * **bvsge(string expr1, string expr2)**  
 Returns the smt2-lib 'bvsge' syntax as string. bvsge means signed greater or equal. `(bvsge expr1 epxr2)`.
 
 * **bvsgt(string expr1, string expr2)**  
 Returns the smt2-lib 'bvsgt' syntax as string. bvsgt means signed greater than. `(bvsgt expr1 epxr2)`.
 
+* **bvshl(string expr1, string expr2)**  
+Returns the smt2-lib 'bvshl' syntax as string. `(bvshl expr1 expr2)`.
+
 * **bvsle(string expr1, string expr2)**  
 Returns the smt2-lib 'bvsle' syntax as string. bvsle means signed less or equal. `(bvsle expr1 epxr2)`.
 
 * **bvslt(string expr1, string expr2)**  
 Returns the smt2-lib 'bvslt' syntax as string. bvslt means signed less than. `(bvslt expr1 epxr2)`.
+
+* **bvsmod(string expr1, string expr2)**  
+Returns the smt2-lib 'bvsmod' syntax as string. signed modulo. `(bvsmod expr1 expr2)`.
+
+* **bvsrem(string expr1, string expr2)**  
+Returns the smt2-lib 'bvsrem' syntax as string. signed reminder. `(bvsrem expr1 expr2)`.
+
+* **bvsub(string expr1, string expr2)**  
+Returns the smt2-lib 'bvsub' syntax as string. `(bvsub expr1 epxr2)`.
+
+* **bvtrue()**  
+This is an alias on the `(_ bv1 1)` smt2-lib expression.
 
 * **bvuge(string expr1, string expr2)**  
 Returns the smt2-lib 'bvuge' syntax as string. bvuge means unsigned greater or equal. `(bvuge expr1 epxr2)`.
@@ -202,6 +229,12 @@ Returns the smt2-lib 'bvule' syntax as string. bvule means unsigned less or equa
 
 * **bvult(string expr1, string expr2)**  
 Returns the smt2-lib 'bvult' syntax as string. bvult means unsigned less than. `(bvult expr1 epxr2)`.
+
+* **bvurem(string expr1, string expr2)**  
+Returns the smt2-lib 'bvurem' syntax as string. unsigned reminder. `(bvurem expr1 expr2)`.
+
+* **bvxnor(string expr1, string expr2)**  
+Returns the smt2-lib 'bvxnor' syntax as string. `(bvxnor expr1 expr2)`.
 
 * **bvxor(string expr1, string expr2)**  
 Returns the smt2-lib 'bvxor' syntax as string. `(bvxor expr1 epxr2)`.
