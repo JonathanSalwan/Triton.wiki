@@ -24,6 +24,9 @@ Expressions: #41 = (bvadd ((_ extract 63 0) #40) ((_ extract 63 0) #39))
 
 ### Attributes of the SymbolicElement class
 
+* **comment** (string)  
+The comment of the expression.  
+
 * **destination** (string)  
 The destination of the expression.  
 e.g: `#41` 
