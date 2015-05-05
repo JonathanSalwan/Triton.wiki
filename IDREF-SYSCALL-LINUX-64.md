@@ -1,3 +1,5 @@
+This list is not exhaustive. The list of syscalls depends of your Kernel version. So, this list is generated at the compile time by this [extract_syscall.py](https://github.com/JonathanSalwan/Triton/blob/master/scripts/extract_syscall.py) script. 
+
 * **IDREF.SYSCALL.LINUX_64.READ**
 * **IDREF.SYSCALL.LINUX_64.WRITE**
 * **IDREF.SYSCALL.LINUX_64.OPEN**
