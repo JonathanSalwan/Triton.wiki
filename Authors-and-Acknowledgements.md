@@ -2,4 +2,4 @@ The Triton project has started on January 2015 as MSc project at the **[Unversit
 
 ***
 
-<p align="center"><img src="http://shell-storm.org/files/quarkslab_logo_1.png"/>&nbsp;&nbsp;<img src="http://shell-storm.org/files/bordeaux.png"/></p>
+<p align="center"><img src="http://shell-storm.org/files/quarkslab_logo_1.png"/>&nbsp;&nbsp;<img src="http://shell-storm.org/files/bordeaux1.png"/></p>
