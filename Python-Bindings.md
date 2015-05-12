@@ -86,7 +86,7 @@ Starts the binary instrumentation over Pin.
 Saves the symbolic trace in the specified file.
 
 * **setMemValue(integer addr, integer writeSize, integer value)**  
-Injects value directly in memory. The address must be a page with the WRITE flag and the writeSize must be a 8, 4, 2 or 1.
+Injects value directly in memory. The address must be a page with the WRITE flag and the writeSize must be a 16, 8, 4, 2 or 1.
 
 * **setRegValue([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg, integer value)**  
 Injects value directly in the current context register.
