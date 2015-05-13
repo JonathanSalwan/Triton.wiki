@@ -49,50 +49,74 @@ Reference to the register R14
 * **IDREF.REG.R15**:  
 Reference to the register R15
 
+* **IDREF.REG.MM0**:  
+Reference to the MMX register MM0
+
+* **IDREF.REG.MM1**:  
+Reference to the MMX register MM1
+
+* **IDREF.REG.MM2**:  
+Reference to the MMX register MM2
+
+* **IDREF.REG.MM3**:  
+Reference to the MMX register MM3
+
+* **IDREF.REG.MM4**:  
+Reference to the MMX register MM4
+
+* **IDREF.REG.MM5**:  
+Reference to the MMX register MM5
+
+* **IDREF.REG.MM6**:  
+Reference to the MMX register MM6
+
+* **IDREF.REG.MM7**:  
+Reference to the MMX register MM7
+
 * **IDREF.REG.XMM0**:  
-Reference to the register XMM0
+Reference to the SSE register XMM0
 
 * **IDREF.REG.XMM1**:  
-Reference to the register XMM1
+Reference to the SSE register XMM1
 
 * **IDREF.REG.XMM2**:  
-Reference to the register XMM2
+Reference to the SSE register XMM2
 
 * **IDREF.REG.XMM3**:  
-Reference to the register XMM3
+Reference to the SSE register XMM3
 
 * **IDREF.REG.XMM4**:  
-Reference to the register XMM4
+Reference to the SSE register XMM4
 
 * **IDREF.REG.XMM5**:  
-Reference to the register XMM5
+Reference to the SSE register XMM5
 
 * **IDREF.REG.XMM6**:  
-Reference to the register XMM6
+Reference to the SSE register XMM6
 
 * **IDREF.REG.XMM7**:  
-Reference to the register XMM7
+Reference to the SSE register XMM7
 
 * **IDREF.REG.XMM8**:  
-Reference to the register XMM8
+Reference to the SSE register XMM8
 
 * **IDREF.REG.XMM9**:  
-Reference to the register XMM9
+Reference to the SSE register XMM9
 
 * **IDREF.REG.XMM10**:  
-Reference to the register XMM10
+Reference to the SSE register XMM10
 
 * **IDREF.REG.XMM11**:  
-Reference to the register XMM11
+Reference to the SSE register XMM11
 
 * **IDREF.REG.XMM12**:  
-Reference to the register XMM12
+Reference to the SSE register XMM12
 
 * **IDREF.REG.XMM13**:  
-Reference to the register XMM13
+Reference to the SSE register XMM13
 
 * **IDREF.REG.XMM14**:  
-Reference to the register XMM14
+Reference to the SSE register XMM14
 
 * **IDREF.REG.XMM15**:  
-Reference to the register XMM15
+Reference to the SSE register XMM15
