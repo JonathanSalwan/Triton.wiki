@@ -4,6 +4,8 @@
 
 Based on these components, **Triton** provides [runtime behavior analysis](https://github.com/JonathanSalwan/Triton/wiki/Runtime-Behavior-Analysis) for vulnerabilities research and can provide some reverse engineering assistance.
 
+<p align="center"><img src="http://shell-storm.org/files/triton_archi.svg"/></p>
+
 This wiki describes **Triton** under the hood.
 
 ### Quick start
