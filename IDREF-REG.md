@@ -25,6 +25,9 @@ Reference to the register RSP
 * **IDREF.REG.RIP**:  
 Reference to the register RIP
 
+* **IDREF.FLAG.RFLAGS**:  
+Reference to the register RFLAGS
+
 * **IDREF.REG.R8**:  
 Reference to the register R8
 
