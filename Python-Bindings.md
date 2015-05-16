@@ -37,6 +37,9 @@ Returns the current value of the target memory. The read size must be 16, 8, 4, 
 * **getModel(string expr)**  
 Returns a dictionary of models. The getModel() function takes an expression returned by the getBacktrackedSymExpr() function. Each item of the dictionary is symbolic variable model.
 
+* **getPathConstraints()**  
+Returns the list of Path Constraints (PC) as a list of symbolic expression ID. e.g: [3, 12, 33] where 3, 12 and 33 are the IDs of three symbolic expressions of branches.
+
 * **getRegSymbolicID([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
 Returns the register symbolic reference or UNSET if it is not yet set.
 
