@@ -28,6 +28,9 @@ Disables the snapshot engine. When you have done with the restoreSnapshot() func
 * **getBacktrackedSymExpr(integer SEId)**  
 Returns the backtracked symbolic expression string from a symbolic expression id.
 
+* **getFlagValue([IDREF.FLAG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-FLAG) flag)**  
+Returns the value of the specified flag.
+
 * **getMemSymbolicID(integer addr)**  
 Returns the memory symbolic reference or UNSET if it is not yet set.
 
