@@ -38,7 +38,7 @@ Returns the memory symbolic reference or UNSET if it is not yet set.
 Returns the current value of the target memory. The read size must be 16, 8, 4, 2 or 1.
 
 * **getMemoryFromSymVar(integer symVarID | string symVarName))**  
-Returns the memory address corresponding to the symbolic variable ID.
+Returns the memory address corresponding to the symbolic variable.
 
 * **getModel(string expr)**  
 Returns a dictionary of models. The getModel() function takes an expression returned by the getBacktrackedSymExpr() function. Each item of the dictionary is symbolic variable model.
