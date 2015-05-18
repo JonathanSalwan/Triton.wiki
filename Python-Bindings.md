@@ -37,7 +37,7 @@ Returns the memory symbolic reference or UNSET if it is not yet set.
 * **getMemValue(integer addr, integer readSize)**  
 Returns the current value of the target memory. The read size must be 16, 8, 4, 2 or 1.
 
-* **getMemoryFromSymVar(integer symVarID)**  
+* **getMemoryFromSymVar(integer symVarID | string symVarName))**  
 Returns the memory address corresponding to the symbolic variable ID.
 
 * **getModel(string expr)**  
@@ -61,7 +61,7 @@ Returns a [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_
 * **getSymVarFromMemory(integer addr)**  
 Returns the symbolic variable ID corresponding to the address.
 
-* **getSymVarSize(integer symVarId)**  
+* **getSymVarSize(integer symVarId | string symVarName)**  
 Returns the size of the symbolic variable.
 
 * **getSyscallArgument([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) std, integer argNum)**  
