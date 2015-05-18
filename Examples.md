@@ -14,6 +14,7 @@ Triton can only be used via its Python bindings over the Pin framework. All Trit
 * [Display the symbolic expression trace inside a callback](https://github.com/JonathanSalwan/Triton/wiki/Examples#display-the-symbolic-expression-trace-inside-a-callback)
 * [Display statistics at the end of the execution](https://github.com/JonathanSalwan/Triton/wiki/Examples#display-statistics-at-the-end-of-the-execution)
 * [Get a model of a symbolic expression](https://github.com/JonathanSalwan/Triton/wiki/Examples#get-a-model-of-a-symbolic-expression)
+* [Inject model in memory and use snapshot](https://github.com/JonathanSalwan/Triton/wiki/Examples#inject-model-in-memory-and-use-snapshot)
 * [Syscall callback](https://github.com/JonathanSalwan/Triton/wiki/Examples#syscall-callback)
 * [Routine callback](https://github.com/JonathanSalwan/Triton/wiki/Examples#routine-callback)
 
@@ -304,23 +305,30 @@ if __name__ == '__main__':
 # [+] Good password found!
 # Win
 # [+] Analysis done!
+
 from    triton import *
 import  smt2lib
+
 password = dict()
+
 # 0x40058b: movzx eax, byte ptr [rax]
 #
 # When the instruction located in 0x40058b is executed, 
 # we taint the memory that RAX holds.
 def cbeforeSymProc(instruction):
+
     if instruction.address == 0x40058b:
         rax = getRegValue(IDREF.REG.RAX)
         taintMem(rax)
         if rax in password:
             setMemValue(rax, 1, password[rax])
             print '[+] Inject the character \'%c\' in memory' %(chr(password[rax]))
+
     return
+
 # 0x4005ae: cmp ecx, eax
 def cafter(instruction):
+
     if instruction.address == 0x4005ae:
         zfId    = getRegSymbolicID(IDREF.FLAG.ZF)
         zfExpr  = getBacktrackedSymExpr(zfId)
@@ -329,10 +337,11 @@ def cafter(instruction):
         global password
         for k, v in models.items():
             password.update({getMemoryFromSymVar(k): v})
+
     return
 
-
 def cbefore(instruction):
+
     # Prologue of the function
     global snapshot
     if instruction.address == 0x40056d and isSnapshotEnable() == False:
@@ -355,10 +364,8 @@ def cbefore(instruction):
         return
     return
 
-
 def fini():
     print '[+] Analysis done!'
-
 
 if __name__ == '__main__':
 
