@@ -61,6 +61,9 @@ Returns a [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_
 * **getSymVarFromMemory(integer addr)**  
 Returns the symbolic variable ID corresponding to the address.
 
+* **getSymVarSize(integer symVarId)**  
+Returns the size of the symbolic variable.
+
 * **getSyscallArgument([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) std, integer argNum)**  
 Gets the value of the argument of the system call to be executed in the current context.
 It is a user's responsibility to make sure that the current context and the current memory content represent the state of a system call before execution.
