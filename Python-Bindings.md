@@ -37,6 +37,9 @@ Returns the memory symbolic reference or UNSET if it is not yet set.
 * **getMemValue(integer addr, integer readSize)**  
 Returns the current value of the target memory. The read size must be 16, 8, 4, 2 or 1.
 
+* **getMemoryFromSymVar(integer symVarID)**  
+Returns the memory address corresponding to the symbolic variable ID.
+
 * **getModel(string expr)**  
 Returns a dictionary of models. The getModel() function takes an expression returned by the getBacktrackedSymExpr() function. Each item of the dictionary is symbolic variable model.
 
@@ -54,6 +57,9 @@ Returns a dictionary of statistics of the execution.
 
 * **getSymExpr(integer SEId)**  
 Returns a [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement) class corresponding to the symbolic element ID.
+
+* **getSymVarFromMemory(integer addr)**  
+Returns the symbolic variable ID corresponding to the address.
 
 * **getSyscallArgument([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) std, integer argNum)**  
 Gets the value of the argument of the system call to be executed in the current context.
@@ -75,9 +81,6 @@ Returns true or false is the register is tainted. Mainly used inside a callback 
 
 * **isSnapshotEnable()**  
 Returns true if the snapshot engine is enable.
-
-* **memoryFromSymVar(integer symVarID)**  
-Returns the memory address corresponding to the symbolic variable ID.
 
 * **opcodeToString([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE) opcode)**  
 Returns a string with the opcode of the instruction.
@@ -105,9 +108,6 @@ Starts the symbolic execution at a specific symbol.
 
 * **stopAnalysisFromAddr(integer addr)**  
 Stops the symbolic execution at a specific address.
-
-* **symVarFromMemory(integer addr)**  
-Returns the symbolic variable ID corresponding to the address.
 
 * **syscallToString([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) std, [IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) sysNumber)**  
 Returns the syscall name as string from the syscall number.
