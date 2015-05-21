@@ -211,6 +211,10 @@ e.g: `(bvnot expr1)`.
 Returns the smt2-lib 'bvor' syntax as string.  
 e.g: `(bvor expr1 expr2)`.
 
+* **bvsdiv(string expr1, string expr2)**  
+Returns the smt2-lib 'bvsdiv' syntax as string. bvsdiv means signed division.  
+e.g: `(bvsdiv expr1 epxr2)`.
+
 * **bvsge(string expr1, string expr2)**  
 Returns the smt2-lib 'bvsge' syntax as string. bvsge means signed greater or equal.  
 e.g: `(bvsge expr1 epxr2)`.
@@ -245,6 +249,10 @@ e.g: `(bvsub expr1 epxr2)`.
 
 * **bvtrue()**  
 This is an alias on the `(_ bv1 1)` smt2-lib expression.
+
+* **bvudiv(string expr1, string expr2)**  
+Returns the smt2-lib 'bvudiv' syntax as string. bvudiv means unsigned division.  
+e.g: `(bvudiv expr1 epxr2)`.
 
 * **bvuge(string expr1, string expr2)**  
 Returns the smt2-lib 'bvuge' syntax as string. bvuge means unsigned greater or equal.  
