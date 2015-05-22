@@ -23,13 +23,13 @@ SMT Semantics Supported
 +--------------+----------------------------------------------------------------------------------+
 | AND          | Logical AND                                                                      |
 +--------------+----------------------------------------------------------------------------------+
-| ANDPD        | Bitwise Logical AND of Packed Double-Precision Floating-Point Values             |
-+--------------+----------------------------------------------------------------------------------+
-| ANDPS        | Bitwise Logical AND of Packed Single-Precision Floating-Point Values             |
-+--------------+----------------------------------------------------------------------------------+
 | ANDNPD       | Bitwise Logical AND NOT of Packed Double-Precision Floating-Point Values         |
 +--------------+----------------------------------------------------------------------------------+
 | ANDNPS       | Bitwise Logical AND NOT of Packed Single-Precision Floating-Point Values         |
++--------------+----------------------------------------------------------------------------------+
+| ANDPD        | Bitwise Logical AND of Packed Double-Precision Floating-Point Values             |
++--------------+----------------------------------------------------------------------------------+
+| ANDPS        | Bitwise Logical AND of Packed Single-Precision Floating-Point Values             |
 +--------------+----------------------------------------------------------------------------------+
 | CALL         | Call Procedure                                                                   |
 +--------------+----------------------------------------------------------------------------------+
