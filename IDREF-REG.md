@@ -52,30 +52,6 @@ Reference to the register R14
 * **IDREF.REG.R15**:  
 Reference to the register R15
 
-* **IDREF.REG.MM0**:  
-Reference to the MMX register MM0
-
-* **IDREF.REG.MM1**:  
-Reference to the MMX register MM1
-
-* **IDREF.REG.MM2**:  
-Reference to the MMX register MM2
-
-* **IDREF.REG.MM3**:  
-Reference to the MMX register MM3
-
-* **IDREF.REG.MM4**:  
-Reference to the MMX register MM4
-
-* **IDREF.REG.MM5**:  
-Reference to the MMX register MM5
-
-* **IDREF.REG.MM6**:  
-Reference to the MMX register MM6
-
-* **IDREF.REG.MM7**:  
-Reference to the MMX register MM7
-
 * **IDREF.REG.XMM0**:  
 Reference to the SSE register XMM0
 
