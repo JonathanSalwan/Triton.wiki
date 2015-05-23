@@ -164,6 +164,10 @@ Used by the taint engine and the symbolic engine to define a register/memory not
 
 # Methods from the smt2lib module
 
+* **concat(string expr1, string expr2)**  
+Returns the smt2-lib 'concat' syntax as string.  
+e.g: `(concat expr1 expr2)`.
+
 * **bv(integer value, integer size)**  
 Returns the smt2-lib 'bv' syntax as string.  
 e.g: `(_ bvValue size)`.
