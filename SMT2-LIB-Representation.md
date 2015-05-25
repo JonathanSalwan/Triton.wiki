@@ -1,1 +1,22 @@
 **Triton** doesn't uses an intermediate representation (IR) but converts directly instructions into **SMT-LIB v2.0**. The [SMT-LIB](http://smt-lib.org) is an international initiative aimed at facilitating research and development in Satisfiability Modulo Theories (SMT).
+
+Example:
+
+```
+Instruction:  add rax, rdx
+Expression:   #41 = (bvadd ((_ extract 63 0) #40) ((_ extract 63 0) #39))
+```
+
+As all expressions in Triton are on [SSA form](http://en.wikipedia.org/wiki/Static_single_assignment_form), the id **#41** is the new expression of the **RAX** register, the id **#40** is the previous expression of the **RAX** register and the id **#39** is the previous expression of the **RDX** register.
+
+An [Instruction](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) can contain several expressions ([SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement)). For example, the previous `add rax, rdx` instruction contains 7 expressions: 1 **ADD** semantics and 6 flags (**AF**, **CF**, **OF**, **PF**, **SF** and **ZF**) semantics where each flag is stored in a new [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement) class.
+
+```
+Instruction: add rax, rdx
+Expressions: #41 = (bvadd ((_ extract 63 0) #40) ((_ extract 63 0) #39))
+             #42 = (ite (= (_ bv16 64) (bvand (_ bv16 64) (bvxor #41 (bvxor ((_ extract 63 0) #40) ((_ extract 63 0) #39))))) (_ bv1 1) (_ bv0 1))
+             #43 = (ite (bvult #41 ((_ extract 63 0) #40)) (_ bv1 1) (_ bv0 1))
+             #44 = (ite (= ((_ extract 63 63) (bvand (bvxor ((_ extract 63 0) #40) (bvnot ((_ extract 63 0) #39))) (bvxor ((_ extract 63 0) #40) #41))) (_ bv1 1)) (_ bv1 1) (_ bv0 1))
+             #45 = (ite (= (parity_flag ((_ extract 7 0) #41)) (_ bv0 1)) (_ bv1 1) (_ bv0 1))
+             #46 = (ite (= ((_ extract 63 63) #41) (_ bv1 1)) (_ bv1 1) (_ bv0 1))
+             #47 = (ite (= #41 (_ bv0 64)) (_ bv1 1) (_ bv0 1))
