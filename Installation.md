@@ -19,5 +19,5 @@ To use **Triton** over a shortcut, you must execute `sudo make install`, then, a
 
 ```
 $ sudo make install
-$ triton <you_triton_script.py> <target binary> [target binary args]
+$ triton <your_triton_script.py> <target binary> [target binary args]
 ```
