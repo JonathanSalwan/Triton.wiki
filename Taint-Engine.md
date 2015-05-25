@@ -10,3 +10,5 @@ taintRegTable[ID_RDX] = !TAINTED
 ```
 
 According to the instruction semantics, this table is updated at each program point during the execution. Currently, Triton applies an over-approximation of the taint.
+
+About the part of memory tainted, **Triton** maintains a vector of address which represents all address tainted. According to the instruction semantics, this vector is updated at each program point during the execution.
