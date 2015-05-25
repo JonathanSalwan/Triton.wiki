@@ -1,1 +1,1 @@
-Triton doesn't uses an intermediate representation (IR) but converts directly instructions into SMT-LIB v2.0. The [SMT-LIB](http://smt-lib.org) is an international initiative aimed at facilitating research and development in Satisfiability Modulo Theories (SMT).
+**Triton** doesn't uses an intermediate representation (IR) but converts directly instructions into **SMT-LIB v2.0**. The [SMT-LIB](http://smt-lib.org) is an international initiative aimed at facilitating research and development in Satisfiability Modulo Theories (SMT).
