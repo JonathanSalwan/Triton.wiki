@@ -2,5 +2,11 @@ The taint engine is modeled as a table where each entry is the state representat
 
 Example:
 
+```
 taintRegTable[ID_RAX] = !TAINTED 
-taintRegTable[ID_RAX] = !TAINTED 
+taintRegTable[ID_RCX] = TAINTED 
+taintRegTable[ID_RDX] = !TAINTED
+...
+```
+
+According to the instruction semantics, this table is updated at each program point during the execution. Currently, Triton applies an over-approximation of the taint.
