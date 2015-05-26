@@ -135,7 +135,15 @@ SMT Semantics Supported
 +--------------+----------------------------------------------------------------------------------+
 | MOVHLPS      | Move Packed Single-Precision Floating-Point Values High to Low                   |
 +--------------+----------------------------------------------------------------------------------+
+| MOVHPD       | Move High Packed Double-Precision Floating-Point Values                          |
++--------------+----------------------------------------------------------------------------------+
+| MOVHPS       | Move High Packed Single-Precision Floating-Point Values                          |
++--------------+----------------------------------------------------------------------------------+
 | MOVLHPS      | Move Packed Single-Precision Floating-Point Values Low to High                   |
++--------------+----------------------------------------------------------------------------------+
+| MOVLPD       | Move Low Packed Double-Precision Floating-Point Values                           |
++--------------+----------------------------------------------------------------------------------+
+| MOVLPS       | Move Low Packed Single-Precision Floating-Point Values                           |
 +--------------+----------------------------------------------------------------------------------+
 | MOVSX        | Move with Sign-Extension                                                         |
 +--------------+----------------------------------------------------------------------------------+
