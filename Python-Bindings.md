@@ -19,6 +19,17 @@ Checks whether the memory page which contains this address has a read access pro
 * **checkWriteAccess(integer addr)**  
 Checks whether the memory page which contains this address has a write access protection. Returns true or false.
 
+* **concretizeMem(integer addr)**  
+Concretize a memory. The next assignment to this address will be over the concretization. 
+This method must be called before symbolic processing (into a BEFORE_SYMPROC callback).
+
+* **concretizeReg([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
+Concretize a register. The next assignment on this register will be over the concretization. 
+This method must be called before symbolic processing (into a BEFORE_SYMPROC callback).
+
+* **checkWriteAccess(integer addr)**  
+Checks whether the memory page which contains this address has a write access protection. Returns true or false.
+
 * **convertExprToSymVar(integer exprId, integer symVarSize)**  
 Converts an expression to a new symbolic variable. SymVarSize must be 16, 8, 4, 2 or 1. Unlike assignExprToSymVar(), this function create a new symbolic variable. Returns true if the symbolic variable is created otherwise returns false.
 
