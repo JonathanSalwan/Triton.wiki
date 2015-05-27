@@ -6,4 +6,4 @@
 
 As take a snapshot of the full memory is not really possible, **Triton** saves all bytes before modification of the memory (STORE access) in a list **ML** where each item is a tuple **(addr, byte)**. 
 
-When the snapshot must be restored, this is list is traversed reversely and all modifications is re-injected in memory **∀ (addr, byte) ∈ ML : *addr = byte**
+When the snapshot must be restored, this is list is traversed reversely and all modifications is re-injected in memory like this : **∀ (addr, byte) ∈ ML : *addr = byte**
