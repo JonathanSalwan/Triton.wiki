@@ -3,3 +3,5 @@
 **Example**: Imagine a trace with a **LOAD** value, this value is controllable by the user. Then, some operations are applied to this value and at the end the value is verified with a constant. At the compare instruction the formula of the operation applied to the value is built, by assigning a symbolic variable of the input value, it is possible to solve the formula (if it is satisfiable). So, it will be useful to directly inject the model returned by the solver in memory instead of re-run the program.
 
 <p align="center"><img src="http://shell-storm.org/files/triton_snapshot.svg"/></p>
+
+As take a snapshot of the full memory is not really possible, **Triton** saves all bytes before modification of the memory (STORE access) in a list **ML**. When the snapshot must be restored, this is list is traversed reversely and all modifications is re-injected in memory.
