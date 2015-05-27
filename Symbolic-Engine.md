@@ -34,4 +34,4 @@ Example:
 
 Based on this process, we know that **ebx = eax = 0**.
 
-There also exist an important point, if there is no previous symbolic reference of a register or part of memory when the instruction is processed, **Triton** builds the expression with the concretization of the value and assigns the expression to a new symbolic reference.
+There also exist an important point, if there is no previous symbolic reference of a register or part of memory when the instruction is processed, **Triton** builds the expression with the concretization of the value and assigns the expression to a new symbolic reference. This allow us to start the analysis anywhere.
