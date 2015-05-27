@@ -20,4 +20,4 @@ Example:
  3    | eax = φ3     |  add eax, 5  | {φ1 = 0, φ2 = φ1 + 1, φ3 = φ2 + 5}
 ```
 
-As registers, **Triton** maintains a symbolic states of part of memory. This is modeled by a correspondence of **⟨addr → φ<sub>x</sub>⟩** for each address where **addr ∈ ℕ** represents the address in memory of the reference and **φ<sub>x∈ℕ</sub>** represent the unique symbolic expression reference.
+As registers, **Triton** maintains a symbolic states of part of memory. This is modeled by a correspondence of **⟨addr → φ<sub>x</sub>⟩** for each address where **addr ∈ ℕ** represents the address of the memory and **φ<sub>x∈ℕ</sub>** represent the unique symbolic expression reference.
