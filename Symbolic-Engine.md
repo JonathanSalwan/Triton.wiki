@@ -25,7 +25,7 @@ As registers, **Triton** maintains a symbolic states of part of memory. This is 
 Example:
 ```
  Step |   Register   |  Memory  | Instruction | Set of Symbolic Expressions
-------+--------------+----------+-------------+------------------------------------
+------+--------------+----------+-------------+----------------------------
  1    | eax = φ1     | n/a      | mov eax, 0  | {φ1 = 0}
  2    | n/a          | sp = φ2  | push eax    | {φ1 = 0, φ2 = φ1}
  ...  | ...          | ...      | ...         | ...
