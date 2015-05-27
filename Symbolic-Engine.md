@@ -21,3 +21,13 @@ Example:
 ```
 
 As registers, **Triton** maintains a symbolic states of part of memory. This is modeled by a correspondence of **⟨addr → φ<sub>x</sub>⟩** for each address where **addr ∈ ℕ** represents the address of the memory and **φ<sub>x∈ℕ</sub>** represent the unique symbolic expression reference.
+
+Example:
+```
+ Step |   Register   |  Memory  | Instruction |    Set of symbolic expressions
+------+--------------+----------+-------------+------------------------------------
+ 1    | eax = φ1     | n/a      | mov eax, 0  | {φ1 = 0}
+ 2    | n/a          | sp = φ2  | push eax    | {φ1 = 0, φ2 = φ1}
+ ...  | ...          | ...      | ...         | ...
+ 10   | ebx = φ3     | n/a      | pop ebx     | {φ1 = 0, φ2 = φ1, φ3 = φ2}
+```
