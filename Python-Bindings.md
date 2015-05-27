@@ -242,10 +242,6 @@ e.g: `(bvsgt expr1 epxr2)`.
 Returns the smt2-lib 'bvshl' syntax as string.  
 e.g: `(bvshl expr1 expr2)`.
 
-* **bvshr(string expr1, string expr2)**  
-Returns the smt2-lib 'bvshr' syntax as string.  
-e.g: `(bvshr expr1 expr2)`.
-
 * **bvsle(string expr1, string expr2)**  
 Returns the smt2-lib 'bvsle' syntax as string. bvsle means signed less or equal.  
 e.g: `(bvsle expr1 epxr2)`.
