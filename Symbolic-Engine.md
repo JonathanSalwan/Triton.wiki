@@ -31,3 +31,5 @@ Example:
  ...  | ...          | ...      | ...         | ...
  10   | ebx = φ3     | n/a      | pop ebx     | {φ1 = 0, φ2 = φ1, φ3 = φ2}
 ```
+
+Based on this process and SSA, we know that ebx = eax = 0.
