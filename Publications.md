@@ -1,6 +1,6 @@
 * **Triton: Concolic Execution Framework**  
 SSTIC, Rennes, 2015, J.Salwan and F.Saudel. [[paper fr](http://shell-storm.org/talks/SSTIC2015_French_Paper_Triton_Framework_dexecution_Concolique_FSaudel_JSalwan.pdf)] [[detailed slide en](http://shell-storm.org/talks/SSTIC2015_detailed_version_Triton_Concolic_Execution_FrameWork_FSaudel_JSalwan.pdf)]  [[light slide fr](#)]  
-Abstract: _Triton is a concolic execution framework based on Pin. It provides components like a taint engine, a dynamic symbolic execution engine, a snapshot engine, translation of x64 instruction to SMT2, a Z3 interface to solve constraints and Python bindings. Based on these components, Triton offers so possibility to build tools for vulnerabilities research and can provide some reverse engineering assistance._
+Abstract: _Triton is a concolic execution framework based on Pin. It provides components like a taint engine, a dynamic symbolic execution engine, a snapshot engine, translation of x64 instruction into SMT2-LIB, a Z3 interface to solve constraints and Python bindings. Based on these components, Triton offers so possibility to build tools for vulnerabilities research and can provide some reverse engineering assistance._
 
 * **Dynamic Behavior Analysis Using Binary Instrumentation**  
 St'Hack, Bordeaux, 2015, J.Salwan. [[slide](http://shell-storm.org/talks/StHack2015_Dynamic_Behavior_Analysis_using_Binary_Instrumentation_Jonathan_Salwan.pdf)]  
