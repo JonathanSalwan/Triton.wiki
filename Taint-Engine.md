@@ -52,7 +52,7 @@ This state of register is setup like that due to arithmetic operations but may b
 
 In this case, it's not useful to know what bits are controllable by the user because they will probably change with another input value. So, in this case use a perfect-approximation or an under-approximation is not useful.
 
-What we want is -> What values can hold this register according to the input.
+What we want is: What values can hold this register according to the input.
 
 That's why Triton symbolic execution for precision and over-tainting approximation for low cost.
 
