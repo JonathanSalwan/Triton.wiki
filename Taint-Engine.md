@@ -12,7 +12,7 @@ There is three kinds of taint granularity but an infinite number of ways to impl
 
 ## Over-approximation
 
-With an over-approximation We lost precision and may provide lot of false positives. 
+With an over-approximation, we lost precision and may provide lot of false positives. 
 
 Example:
 
