@@ -38,7 +38,7 @@ In exploit development, what the user wants in reality is knowing if the registe
 
 Answer to this question only with the Taint analysis is pretty hard because all instructions have an influence on the value that can hold a register. (Path conditions, arithmetic operations, ...)
 
-So, our personal reflection about this is: **How can I can gain time without lost precision?**
+So, our personal reflection about this is: **How can we gain time without lost precision?**
 
 Symbolic execution offers us the possibility to answer at the question "what value can hold a register?" but applying a symbolic execution and ask a model at each program point to know if a register is controllable or not is pretty expensive.
 
