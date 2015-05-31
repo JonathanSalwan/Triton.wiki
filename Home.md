@@ -4,7 +4,7 @@
 
 <p align="center"><img src="http://shell-storm.org/files/triton_archi_3.svg"/></p>
 
-Based on these components, Triton offers the possibility to build tools for vulnerabilities research and can provide some reverse engineering assistance.
+Based on these components, **Triton** offers the possibility to build tools for vulnerabilities research and can provide some reverse engineering assistance.
 
 This wiki describes **Triton** under the hood.
 
