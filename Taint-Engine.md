@@ -22,7 +22,7 @@ mov al, byte ptr [user_input] ; RAX is tainted
 cmp ah, 0x99                  ; can I control this comparison ?
 ```
 
-If we ask to the taint engine if we can control the comparison, it will say YES because RAX is tagged has tainted but this is false. Actually, RAX[63..8] is not tainted but RAX[7..0] is.
+If we ask to the taint engine if we can control the comparison, it will say YES because RAX is tagged has tainted but this is false. Actually, `RAX[63..8]` is not tainted but `RAX[7..0]` is.
 
 The only advantages of an over-approximation are:
 
