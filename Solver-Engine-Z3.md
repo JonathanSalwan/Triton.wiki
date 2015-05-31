@@ -1,5 +1,5 @@
 # Description
-The Solver Engine is the interface between the SMT solver and Triton itself.
+The Solver Engine is the interface between the SMT solver and **Triton** itself.
 The requests are sent to the SMT solver as a SMT2-LIB string.
 This string looks like a manually crafted SMT2-LIB script.
 
@@ -33,12 +33,12 @@ This string looks like a manually crafted SMT2-LIB script.
 ```
 
 ## [Python API](https://github.com/JonathanSalwan/Triton/wiki/Python-Bindings)
-Triton's Python API define the `getModel` function to send a request and fetch a list of solution for each
+**Triton**'s Python API define the `getModel` function to send a request and fetch a list of solution for each
 variable of the formula.
 If the returned list is empty, it means that the SMT solver failed to find any solution.
 The reasons must be that there is either no solution for the formula (UNSAT) or the SMT
 solver reached its limit (UNKNOW). 
 
 ## Limits
-Currently, Triton handle only the [Z3 theorem prover](https://github.com/Z3Prover/z3) but
-any SMT solver that can parse SMT2-LIB script could be linked to Triton with little effort.
+Currently, **Triton** handle only the [Z3 theorem prover](https://github.com/Z3Prover/z3) but
+any SMT solver that can parse SMT2-LIB script could be linked to **Triton** with little effort.
