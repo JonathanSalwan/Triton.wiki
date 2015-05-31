@@ -34,7 +34,7 @@ Now, this method is destructive in a big program and totally useless for an anal
 
 An analyst wants precisions even if this is not all possibilities. Then, another important point is why an analyst may want to know if a register is tainted?
 
-In exploit development, what the user wants in reality is knowing if the register is controllable by himself and what values can hold this register?
+In exploit development, what the user wants in reality is knowing if the register is controllable by himself and know what values can hold this register.
 
 Answer to this question only with the Taint analysis is pretty hard because all instructions have an influence on the value that can hold a register. (Path conditions, arithmetic operations, ...)
 
@@ -50,11 +50,11 @@ Imagine this 16b register `[x-x-x---x-xx-x-x]` where 'x' are bits that the user 
 
 This state of register is setup like that due to arithmetic operations but may be something else with a different input value.
 
-In this case, it's not useful to know what bits are controllable by the user because they will probably change with another input value. So, in this case use a perfect-approximation or an under-approximation is not useful.
+In this case, it's not useful to know what bits are controllable by the user because they will probably change with another input value. So, in this case, use a perfect-approximation or an under-approximation is not useful.
 
-What we want is: What values can hold this register according to the input.
+What we want is: Know what values can hold this register according to the input.
 
-That's why Triton symbolic execution for precision and over-tainting approximation for low cost.
+That's why Triton uses symbolic execution for precision and over-tainting approximation for low cost.
 
 ## Engine
 
