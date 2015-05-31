@@ -10,7 +10,7 @@ There is three kinds of taint granularity but an infinite number of ways to impl
 
 **Triton** uses an over-approximation and we will describe why.
 
-## over-approximation
+## Over-approximation
 
 With an over-approximation We lost precision and may provide lot of false positives. 
 
