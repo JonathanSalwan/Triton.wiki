@@ -30,3 +30,7 @@ Example:
 .1: mov al, 0xff  -> #193 = (concat ((_ extract 63 8) #191) (_ bv255 8)) 
 .2: movsx eax, al -> #195 = ((_ zero_extend 32) ((_ sign_extend 24) ((_ extract 7 0) #193))) 
 ```
+
+On the line **1**, a new 64bit-vector is created with the concatenation of `rax[63..8]` and the concretization of the **0xff** value.
+
+On the line **2**, according to the AMD64 behavior, if a 32-bit register is written, the CPU clears the 32-bit MSB of the corresponding register. So, first we sign extend `al` to `eax`, then zero extend `eax` to `rax`.
