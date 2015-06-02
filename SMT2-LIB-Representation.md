@@ -21,3 +21,12 @@ Expressions: #41 = (bvadd ((_ extract 63 0) #40) ((_ extract 63 0) #39))
              #46 = (ite (= ((_ extract 63 63) #41) (_ bv1 1)) (_ bv1 1) (_ bv0 1))
              #47 = (ite (= #41 (_ bv0 64)) (_ bv1 1) (_ bv0 1))
 ```
+
+**Triton** deal with 64b registers (and 128b for SSE). It means that it uses the **concat** and **extract** functions when operations are performed on subregister.
+
+Example:
+
+```
+.1: mov al, 0xff  -> #193 = (concat ((_ extract 63 8) #191) (_ bv255 8)) 
+.2: movsx eax, al -> #195 = ((_ zero_extend 32) ((_ sign_extend 24) ((_ extract 7 0) #193))) 
+```
