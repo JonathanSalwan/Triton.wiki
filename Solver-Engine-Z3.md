@@ -37,7 +37,11 @@ This string looks like a manually crafted SMT2-LIB script.
 variable of the formula.
 If the returned list is empty, it means that the SMT solver failed to find any solution.
 The reasons must be that there is either no solution for the formula (UNSAT) or the SMT
-solver reached its limit (UNKNOW). 
+solver reached its limit (UNKNOW). Otherwise, a dictionary of model(s) is send to the user where each entry is a valid value of a symbolic variable.
+
+```python
+{SymVar_0: 97, SymVar_1: 123, SymVar_2: 90}
+```
 
 ## Limits
 Currently, **Triton** handle only the [Z3 theorem prover](https://github.com/Z3Prover/z3) but
