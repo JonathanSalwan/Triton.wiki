@@ -46,10 +46,10 @@ That's why Triton uses symbolic execution for precision and over-tainting approx
 
 ## Engine
 
-The taint engine is modeled as a table where each entry is the state representation of a register with **TAINTED** or **!TAINTED**.
+The taint engine is modeled as a table where each entry is the state representation of a register with **TAINTED** or **!TAINTED** flag.
 
 According to the instruction semantics, this table is updated at each program point during the execution.
 
-About the part of memory tainted, **Triton** maintains a vector of addresses which represents all addresses tainted. According to the instruction semantics (STORE, LOAD), this vector is updated at each program point during the execution.
+About the part of memory tainted, **Triton** maintains a vector of addresses which represents all tainted addresses. According to the instruction semantics (STORE, LOAD), this vector is updated at each program point during the execution.
 
 According to the [API](https://github.com/JonathanSalwan/Triton/wiki/Python-Bindings), an user is able to set and unset at each program point the taint's status of a register or part of memory.
