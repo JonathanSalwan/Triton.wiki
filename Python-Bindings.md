@@ -226,6 +226,14 @@ e.g: `(bvnot expr1)`.
 Returns the smt2-lib 'bvor' syntax as string.  
 e.g: `(bvor expr1 expr2)`.
 
+* **bvror(string displacement, string expr)**  
+Returns the smt2-lib 'rotate_right' syntax as string. The displacement must be a concretization constant.   
+e.g: `((_ rotate_right displacement) expr)`.
+
+* **bvrol(string displacement, string expr)**  
+Returns the smt2-lib 'rotate_left' syntax as string. The displacement must be a concretization constant.   
+e.g: `((_ rotate_left displacement) expr)`.
+
 * **bvsdiv(string expr1, string expr2)**  
 Returns the smt2-lib 'bvsdiv' syntax as string. bvsdiv means signed division.  
 e.g: `(bvsdiv expr1 epxr2)`.
