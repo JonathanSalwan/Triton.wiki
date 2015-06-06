@@ -1,3 +1,6 @@
+* **IDREF.REG.INVALID**:  
+Reference to the invalid register
+
 * **IDREF.REG.RAX**:  
 Reference to the register RAX
 
