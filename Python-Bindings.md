@@ -341,8 +341,8 @@ e.g: `(simplify expr1)`.
 Returns the smt2-lib 'assert' syntax as string.  
 e.g: `(assert expr1)`.
 
-* **sz(string expr1, integer sizeExt)**  
-Returns the smt2-lib 'sz' syntax as string.  
+* **sx(string expr1, integer sizeExt)**  
+Returns the smt2-lib 'sx' syntax as string.  
 e.g: `((_ sign_extend sizeExt) expr1)`.
 
 * **zx(string expr1, integer sizeExt)**  
