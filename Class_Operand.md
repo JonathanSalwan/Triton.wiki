@@ -1,13 +1,13 @@
 ### Attributes of the Operand class
 
 * **baseReg** ([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG))  
-If the instruction contains a Load Effective Address operand, this attribute contains the base register otherwise 0.
+If the instruction contains a Load Effective Address operand, this attribute contains the base register otherwise IDREF.REG.INVALID.
 
 * **displacement**  (integer)  
 If the instruction contains a Load Effective Address operand, this attribute contains the displacement otherwise 0.
 
 * **indexReg** ([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG))  
-If the instruction contains a Load Effective Address operand, this attribute contains the index register otherwise 0.
+If the instruction contains a Load Effective Address operand, this attribute contains the index register otherwise IDREF.REG.INVALID.
 
 * **memoryScale** (integer)  
 If the instruction contains a Load Effective Address operand, this attribute contains the memory scale otherwise 0.
