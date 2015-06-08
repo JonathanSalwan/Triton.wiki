@@ -73,7 +73,7 @@ Returns a [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_
 Returns the symbolic variable ID corresponding to the address.
 
 * **getSymVarSize(integer symVarId | string symVarName)**  
-Returns the size of the symbolic variable.
+Returns the size (in byte) of the symbolic variable.
 
 * **getSyscallArgument([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) std, integer argNum)**  
 Gets the value of the argument of the system call to be executed in the current context.
