@@ -22,7 +22,7 @@ Expressions: #41 = (bvadd ((_ extract 63 0) #40) ((_ extract 63 0) #39))
              #47 = (ite (= #41 (_ bv0 64)) (_ bv1 1) (_ bv0 1))
 ```
 
-**Triton** deal with 64b registers (and 128b for SSE). It means that it uses the **concat** and **extract** functions when operations are performed on subregister.
+**Triton** deals with 64-bits registers (and 128-bits for SSE). It means that it uses the **concat** and **extract** functions when operations are performed on subregister.
 
 Example:
 
