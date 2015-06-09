@@ -60,6 +60,9 @@ Returns a dictionary of statistics of the execution.
 * **getSymExpr(integer SEId)**  
 Returns a [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement) class corresponding to the symbolic element ID.
 
+* **getSymVar(integer SVId)**  
+Returns a [SymbolicVariable](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicVariable) class corresponding to the symbolic variable ID.
+
 * **getSymVarSize(integer symVarId | string symVarName)**  
 Returns the size (in byte) of the symbolic variable.
 
