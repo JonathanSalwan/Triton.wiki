@@ -48,9 +48,6 @@ Returns the memory symbolic reference or UNSET if it is not yet set.
 * **getMemValue(integer addr, integer readSize)**  
 Returns the current value of the target memory. The read size must be 16, 8, 4, 2 or 1.
 
-* **getMemoryFromSymVar(integer symVarID | string symVarName))**  
-Returns the memory address corresponding to the symbolic variable.
-
 * **getModel(string expr)**  
 Returns a dictionary of models. The getModel() function takes an expression returned by the getBacktrackedSymExpr() function. Each item of the dictionary is symbolic variable model.
 
@@ -68,9 +65,6 @@ Returns a dictionary of statistics of the execution.
 
 * **getSymExpr(integer SEId)**  
 Returns a [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement) class corresponding to the symbolic element ID.
-
-* **getSymVarFromMemory(integer addr)**  
-Returns the symbolic variable ID corresponding to the address.
 
 * **getSymVarSize(integer symVarId | string symVarName)**  
 Returns the size (in byte) of the symbolic variable.
