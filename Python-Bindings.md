@@ -28,7 +28,7 @@ This method must be called before symbolic processing (into a BEFORE_SYMPROC cal
 Checks whether the memory page which contains this address has a write access protection. Returns true or false.
 
 * **convertExprToSymVar(integer exprId, integer symVarSize)**  
-Converts an expression to a new symbolic variable. SymVarSize must be 16, 8, 4, 2 or 1. Returns true if the symbolic variable is created otherwise returns false.
+Converts an expression to a new symbolic variable. SymVarSize must be 16, 8, 4, 2 or 1. Returns the symbolic variable ID created or UNSET if it fails.
 
 * **disableSnapshot()**  
 Disables the snapshot engine. When you have done with the restoreSnapshot() function, you may use this function to improve performance. Then, the snapshot engine will be enable at the next takeSnapshot() call.
