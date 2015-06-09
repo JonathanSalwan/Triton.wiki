@@ -1,4 +1,4 @@
-### Attributes of the SymbolicVarialbe class
+### Attributes of the SymbolicVariable class
 
 * **id** (integer)  
 The id of the symbolic variable  
