@@ -10,9 +10,6 @@ Here are all methods and constants exported over the Python bindings.
 * **addCallback(function, [IDREF.CALLBACK](https://github.com/JonathanSalwan/Triton/wiki/IDREF-CALLBACK) type)**  
 Adds a callback before or after each instruction executed. All code executed inside a callback function is executed during the instrumentation.
 
-* **assignExprToSymVar(integer exprId, integer symVarId)**  
-Assigns a symbolic variable to an expression. Unlike convertExprToSymVar(), this function does not create a new symbolic variable. Returns true if the symbolic variable is assigned otherwise returns false.
-
 * **checkReadAccess(integer addr)**  
 Checks whether the memory page which contains this address has a read access protection. Returns true or false.
 
@@ -31,7 +28,7 @@ This method must be called before symbolic processing (into a BEFORE_SYMPROC cal
 Checks whether the memory page which contains this address has a write access protection. Returns true or false.
 
 * **convertExprToSymVar(integer exprId, integer symVarSize)**  
-Converts an expression to a new symbolic variable. SymVarSize must be 16, 8, 4, 2 or 1. Unlike assignExprToSymVar(), this function create a new symbolic variable. Returns true if the symbolic variable is created otherwise returns false.
+Converts an expression to a new symbolic variable. SymVarSize must be 16, 8, 4, 2 or 1. Returns true if the symbolic variable is created otherwise returns false.
 
 * **disableSnapshot()**  
 Disables the snapshot engine. When you have done with the restoreSnapshot() function, you may use this function to improve performance. Then, the snapshot engine will be enable at the next takeSnapshot() call.
