@@ -67,7 +67,7 @@ Returns a [SymbolicVariable](https://github.com/JonathanSalwan/Triton/wiki/Class
 Returns the size (in byte) of the symbolic variable.
 
 * **getSymVars()**  
-Returns all [SymbolicVariable](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicVariable) class in a list.
+Returns all [SymbolicVariable](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicVariable) classes in a list.
 
 * **getSyscallArgument([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) std, integer argNum)**  
 Gets the value of the argument of the system call to be executed in the current context.
