@@ -144,10 +144,10 @@ Untaints registers when an address is executed.
 # Constants from the Triton module
 
 * **[IDREF.CALLBACK](https://github.com/JonathanSalwan/Triton/wiki/IDREF-CALLBACK)**  
-Callback reference.
+Callback references.
 
 * **[IDREF.FLAG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-FLAG)**  
-Flags reference.
+Flags references.
 
 * **[IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE)**  
 Opcodes references.
@@ -159,10 +159,13 @@ Opcodes category references.
 Operand type references.
 
 * **[IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG)**  
-Registers reference.
+Registers references.
+
+* **[IDREF.SYMVAR](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYMVAR)**  
+Symbolic variable references.
 
 * **[IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL)**  
-Syscall reference.
+Syscall references.
 
 * **UNSET**  
 Used by the taint engine and the symbolic engine to define a register/memory not set.
