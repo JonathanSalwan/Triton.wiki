@@ -24,9 +24,6 @@ This method must be called before symbolic processing (into a BEFORE_SYMPROC cal
 Concretize a register. The next assignment on this register will be over the concretization. 
 This method must be called before symbolic processing (into a BEFORE_SYMPROC callback).
 
-* **checkWriteAccess(integer addr)**  
-Checks whether the memory page which contains this address has a write access protection. Returns true or false.
-
 * **convertExprToSymVar(integer exprId, integer symVarSize)**  
 Converts an expression to a new symbolic variable. SymVarSize must be 16, 8, 4, 2 or 1. Returns the symbolic variable ID created or UNSET if it fails.
 
