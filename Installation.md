@@ -20,10 +20,3 @@ $ make
 $ cd ..
 $ ./triton ./examples/callback_after.py ./samples/ir_test_suite/ir
 ```
-
-To use **Triton** over a shortcut, you must execute `sudo make install`, then, a shell script will be generated at `/usr/bin/triton`.
-
-```
-$ sudo make install
-$ triton <your_triton_script.py> <target binary> [target binary args]
-```
