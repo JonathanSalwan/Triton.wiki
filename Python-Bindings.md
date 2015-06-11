@@ -27,6 +27,12 @@ This method must be called before symbolic processing (into a BEFORE_SYMPROC cal
 * **convertExprToSymVar(integer exprId, integer symVarSize)**  
 Converts an expression to a new symbolic variable. SymVarSize must be 16, 8, 4, 2 or 1. Returns the symbolic variable ID created or UNSET if it fails.
 
+* **convertMemToSymVar(integer memAddr, integer symVarSize)**  
+Converts a memory address to a new symbolic variable. SymVarSize must be 16, 8, 4, 2 or 1. Returns the symbolic variable ID created or UNSET if it fails.
+
+* **convertRegToSymVar([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg, integer symVarSize)**  
+Converts a register to a new symbolic variable. SymVarSize must be 16, 8, 4, 2 or 1. Returns the symbolic variable ID created or UNSET if it fails.
+
 * **disableSnapshot()**  
 Disables the snapshot engine. When you have done with the restoreSnapshot() function, you may use this function to improve performance. Then, the snapshot engine will be enable at the next takeSnapshot() call.
 
