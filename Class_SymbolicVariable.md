@@ -1,9 +1,5 @@
 ### Attributes of the SymbolicVariable class
 
-* **concreteValue** (integer)  
-The concrete value of the symbolic variable  
-e.g: `12345`
-
 * **id** (integer)  
 The id of the symbolic variable  
 e.g: `2`
