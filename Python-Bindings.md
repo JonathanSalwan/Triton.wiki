@@ -149,6 +149,9 @@ Callback references.
 * **[IDREF.FLAG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-FLAG)**  
 Flags references.
 
+* **[IDREF.MISC](https://github.com/JonathanSalwan/Triton/wiki/IDREF-MISC)**  
+Miscellaneous references.
+
 * **[IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE)**  
 Opcodes references.
 
@@ -166,6 +169,9 @@ Symbolic variable references.
 
 * **[IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL)**  
 Syscall references.
+
+* **[IDREF.VERSION](https://github.com/JonathanSalwan/Triton/wiki/IDREF-VERSION)**  
+Version references.
 
 * **UNSET**  
 Used by the taint engine and the symbolic engine to define a register/memory not set.
