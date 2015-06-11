@@ -112,7 +112,7 @@ Saves the symbolic trace in the specified file.
 Injects value directly in memory. The address must be a page with the WRITE flag and the writeSize must be a 16, 8, 4, 2 or 1.
 
 * **setRegValue([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg, integer value)**  
-Injects value directly in the current context register.
+Injects value directly in the current context register. Note that this function have to execute a new context registers, so `RIP` will be modified and your callback stopped (check the [Pin API](https://software.intel.com/sites/landingpage/pintool/docs/71313/Pin/html/group__CONTEXT__API.html#g4e6408c641479c22918a888d95ca1930)). 
 
 * **startAnalysisFromAddr(integer addr)**  
 Starts the symbolic execution at a specific address.
