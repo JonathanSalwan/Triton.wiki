@@ -173,9 +173,6 @@ Syscall references.
 * **[IDREF.VERSION](https://github.com/JonathanSalwan/Triton/wiki/IDREF-VERSION)**  
 Version references.
 
-* **UNSET**  
-Used by the taint engine and the symbolic engine to define a register/memory not set.
-
 # Methods from the smt2lib module
 
 * **concat(string expr1, string expr2)**  
