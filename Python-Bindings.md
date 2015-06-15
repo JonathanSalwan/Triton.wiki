@@ -232,11 +232,11 @@ e.g: `(bvnot expr1)`.
 Returns the smt2-lib 'bvor' syntax as string.  
 e.g: `(bvor expr1 expr2)`.
 
-* **bvror(string displacement, string expr)**  
+* **bvror(string expr, string displacement)**  
 Returns the smt2-lib 'rotate_right' syntax as string. The displacement must be a concretization constant.   
 e.g: `((_ rotate_right displacement) expr)`.
 
-* **bvrol(string displacement, string expr)**  
+* **bvrol(string expr, string displacement)**  
 Returns the smt2-lib 'rotate_left' syntax as string. The displacement must be a concretization constant.   
 e.g: `((_ rotate_left displacement) expr)`.
 
