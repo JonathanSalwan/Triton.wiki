@@ -4,10 +4,13 @@
 * Z3 `4.3.1`
 * Python `2.7`
 * libboost
+* cmake `2.8`
 
 **Triton** is straightforward to install, download the Pin framework, go to the pintool directory, `git clone` the **Triton** project and use `cmake`.
 
 ## Linux
+
+On Linux, you must use a Kernel version `3.x` not `4.x`. 
 
 ```
 $ cd pin-2.14-71313-gcc.4.4.7-linux/source/tools/
