@@ -10,7 +10,7 @@
 
 ## Linux
 
-On Linux, you must use a Kernel version `3.x` not `4.x`. This is a well-known issue on the last version of Pin. We hope this bug will be fixed in the next Pin version.
+On Linux, you must use a Kernel version `3.x` not `4.x`. This is a well-known issue on the last version of Pin. We hope that this bug will be fixed in the next Pin version.
 
 ```
 $ cd pin-2.14-71313-gcc.4.4.7-linux/source/tools/
