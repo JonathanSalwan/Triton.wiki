@@ -3,7 +3,6 @@
 * Pin `2.14-71313`
 * Z3 `4.3.1`
 * Python `2.7`
-* cmake `2.8`
 * libboost
 
 
