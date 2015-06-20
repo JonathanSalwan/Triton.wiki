@@ -1,0 +1,41 @@
+* **IDREF.CPUSIZE.BYTE**:  
+Returns `1`.
+
+* **IDREF.CPUSIZE.BYTE_BIT**:  
+Returns `8`.
+
+* **IDREF.CPUSIZE.WORD**:  
+Returns `2`.
+
+* **IDREF.CPUSIZE.WORD_BIT**:  
+Returns `16`.
+
+* **IDREF.CPUSIZE.DWORD**:  
+Returns `4`.
+
+* **IDREF.CPUSIZE.DWORD_BIT**:  
+Returns `32`.
+
+* **IDREF.CPUSIZE.QWORD**:  
+Returns `8`.
+
+* **IDREF.CPUSIZE.QWORD_BIT**:  
+Returns `64`.
+
+* **IDREF.CPUSIZE.DQWORD**:  
+Returns `16`.
+
+* **IDREF.CPUSIZE.DQWORD_BIT**:  
+Returns `128`.
+
+* **IDREF.CPUSIZE.REG**:  
+Returns `IDREF.CPUSIZE.QWORD`.
+
+* **IDREF.CPUSIZE.REG_BIT**:  
+Returns `IDREF.CPUSIZE.QWORD_BIT`.
+
+* **IDREF.CPUSIZE.SSE_REG**:  
+Returns `IDREF.CPUSIZE.DQWORD`.
+
+* **IDREF.CPUSIZE.SSE_REG_BIT**:  
+Returns `IDREF.CPUSIZE.DQWORD_BIT`.
