@@ -152,6 +152,9 @@ Untaints registers when an address is executed.
 * **[IDREF.CALLBACK](https://github.com/JonathanSalwan/Triton/wiki/IDREF-CALLBACK)**  
 Callback references.
 
+* **[IDREF.CPUSIZE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-CPUSIZE)**  
+CPU size references.
+
 * **[IDREF.FLAG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-FLAG)**  
 Flags references.
 
