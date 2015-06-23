@@ -3,6 +3,13 @@
 As Triton is a framework, some tools can be developed using the Triton's API. This page describes all tools localized in the `Triton/tools` directory.
 
 
+# Table of contents
+
+* [Format string bug analysis](https://github.com/JonathanSalwan/Triton/wiki/Tools#format-string-bug-analysis)
+* [Use after free bug and memory leak analysis](https://github.com/JonathanSalwan/Triton/wiki/Tools#use-after-free-bug-and-memory-leak-analysis)
+* [Read/Write memory tracer](https://github.com/JonathanSalwan/Triton/wiki/Tools#readwrite-memory-tracer)
+* [Database generation](https://github.com/JonathanSalwan/Triton/wiki/Tools#database-generation)
+
 
 ## Format string bug analysis
 
