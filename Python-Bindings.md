@@ -132,6 +132,9 @@ Returns the syscall name as string from the syscall number.
 * **taintMem(integer addr)**  
 Taints the memory address.
 
+* **taintMemFromAddr(integer addr, [addr1, addr2, ...])**  
+Taints the memory address when an address is executed.
+
 * **taintReg([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
 Taints the register.
 
@@ -143,6 +146,9 @@ Creates a snaphost at this program point.
 
 * **untaintMem(integer addr)**  
 Untaints the memory address.
+
+* **untaintMemFromAddr(integer addr, [addr1, addr2, ...])**  
+Untaints the memory address when an address is executed.
 
 * **untaintReg([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
 Untaints the register.
