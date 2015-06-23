@@ -54,6 +54,9 @@ Returns a dictionary of models. The getModel() function takes an expression retu
 * **getPathConstraints()**  
 Returns the list of Path Constraints (PC) as a list of symbolic expression ID. e.g: [3, 12, 33] where 3, 12 and 33 are the IDs of three symbolic expressions of branches.
 
+* **getRegName([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
+Returns the register name.
+
 * **getRegSymbolicID([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
 Returns the register symbolic reference or UNSET if it is not yet set.
 
