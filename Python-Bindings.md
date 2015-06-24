@@ -63,6 +63,9 @@ Returns the register symbolic reference or UNSET if it is not yet set.
 * **getRegValue([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
 Returns the current value of the register.
 
+* **getRegs()**  
+Returns returns a dictionary of concrete value and symbolic expression for each flag and register.
+
 * **getStats()**  
 Returns a dictionary of statistics of the execution.
 
