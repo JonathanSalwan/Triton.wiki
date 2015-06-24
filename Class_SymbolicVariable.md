@@ -1,5 +1,9 @@
 ### Attributes of the SymbolicVariable class
 
+* **comment** (string)  
+The comment of the symbolic variable  
+e.g: `my awesome comment`
+
 * **id** (integer)  
 The id of the symbolic variable  
 e.g: `2`
