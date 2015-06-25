@@ -8,6 +8,6 @@ The **Triton** project has started on January 2015 as MSc project at the **[Unve
 
 We would like to thank these following contributors:
 
-* [Romain Thomas][https://github.com/romainthomas] - Features (4 commits)
+* [Romain Thomas](https://github.com/romainthomas) - Features (4 commits)
 * [Yan](https://github.com/zardus) - Cmake's fix (1 commit)
 * [Parker Thompson](https://github.com/mothran) - fixed warning from clang, testing (1 commit)
