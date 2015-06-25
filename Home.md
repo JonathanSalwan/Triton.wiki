@@ -26,7 +26,7 @@ This wiki describes **Triton** under the hood.
 
 ### Blog post
 
-* [Triton hunder the hood - First approach with the framework](http://blog.quarkslab.com/triton-under-the-hood.html)
+* [Triton under the hood - First approach with the framework](http://blog.quarkslab.com/triton-under-the-hood.html)
 
 ### Extra information
 
