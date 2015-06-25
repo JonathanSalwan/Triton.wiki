@@ -8,6 +8,6 @@ The **Triton** project has started on January 2015 as MSc project at the **[Unve
 
 We would like to thank these following contributors:
 
-* [Romain Thomas](https://github.com/romainthomas) - Features (4 commits)
-* [Yan](https://github.com/zardus) - Fix (1 commit)
-* [Parker Thompson](https://github.com/mothran) - Fix (1 commit)
+* [Romain Thomas](https://github.com/romainthomas) - Features _(4 commits)_
+* [Yan](https://github.com/zardus) - Fix _(1 commit)_
+* [Parker Thompson](https://github.com/mothran) - Fix _(1 commit)_
