@@ -8,7 +8,7 @@ def my_callback(instruction):
     print instruction.assembly
     print instruction.routine
 
-    for se in instruction.symbolicElements:
+    for se in instruction.symbolicExpressions:
         print se.expression
 
 if __name__ == '__main__':
@@ -43,7 +43,7 @@ Opcode category of the instruction.
 * **operands** (list of [Operand](https://github.com/JonathanSalwan/Triton/wiki/Class_Operand))  
 The list of operands.
 
-* **symbolicElements** (list of [SymbolicElement](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicElement))  
+* **symbolicExpressions** (list of [SymbolicExpression](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicExpression))  
 The list of the symbolic expression. This list represents the semantics of the instruction.
 
 * **routineName** (string)  
