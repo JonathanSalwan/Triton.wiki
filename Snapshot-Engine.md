@@ -8,7 +8,7 @@ As taking a snapshot of the full memory is not really possible, **Triton** saves
 
 When the snapshot must be restored, this list is traversed reversely and all modifications are re-injected in memory like this: 
 
-```ocmal
+```ocaml
 for addr, byte in ML:
     *addr = byte
 ```
