@@ -176,7 +176,7 @@ At each instruction executed, display its symbolic expressions.
 ```python
 def my_callback_after(instruction):
     print '%#x: %s' %(instruction.address, instruction.assembly)
-    for se in instruction.symbolicElements:
+    for se in instruction.symbolicExpressions:
         print '\t -> ', se.expression
     print
 
