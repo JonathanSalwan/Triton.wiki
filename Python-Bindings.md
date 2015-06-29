@@ -52,7 +52,7 @@ Returns the current value of the target memory. The read size must be 16, 8, 4, 
 Returns a dictionary of models. The getModel() function takes an expression returned by the getBacktrackedSymExpr() function. Each item of the dictionary is symbolic variable model.
 
 * **getModels(string expr, integer limit)**  
-Similar of the `getModel()` function but returns all possible models of an expression. The `limit` attribute is the limit of models returned. This attribute must be greater than 1.
+Similar to the `getModel()` function but returns all possible models of an expression. The `limit` attribute is the limit of models returned. This attribute must be greater than 1.
 
 * **getPathConstraints()**  
 Returns the list of Path Constraints (PC) as a list of symbolic expression ID. e.g: [3, 12, 33] where 3, 12 and 33 are the IDs of three symbolic expressions of branches.
