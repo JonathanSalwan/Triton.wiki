@@ -75,6 +75,9 @@ Returns a dictionary of statistics of the execution.
 * **getSymExpr(integer SEId)**  
 Returns a [SymbolicExpression](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicExpression) class corresponding to the symbolic expression ID.
 
+* **getSymExprs()**  
+Returns a list of [SymbolicExpression](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicExpression) class corresponding to all symbolic expressions.
+
 * **getSymVar(integer symVarId | string symVarName)**  
 Returns a [SymbolicVariable](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicVariable) class corresponding to the symbolic variable ID or the symbolic variable name.
 
