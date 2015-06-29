@@ -46,7 +46,7 @@ That's why Triton uses symbolic execution for precision and over-approximated ta
 
 ## Engine
 
-The taint engine is modeled as a table where each entry is the state representation of a register with **TAINTED** or **!TAINTED** flag.
+The taint engine is modeled as a table where each entry is the state representation of a register with the **TAINTED** or the **!TAINTED** flag.
 
 According to the instruction semantics, this table is updated at each program point during the execution.
 
