@@ -27,7 +27,7 @@ This method must be called before symbolic processing (into a BEFORE_SYMPROC cal
 * **convertExprToSymVar(integer exprId, integer symVarSize, string comment = "")**  
 Converts an expression to a new symbolic variable. SymVarSize must be 16, 8, 4, 2 or 1. Returns the symbolic variable ID created or UNSET if it fails. 
 
-* **convertMemToSymVar(integer memAddr, integer symVarSize, string comment ="")**  
+* **convertMemToSymVar(integer memAddr, integer symVarSize, string comment="")**  
 Converts a memory address to a new symbolic variable. SymVarSize must be 16, 8, 4, 2 or 1. Returns the symbolic variable ID created or UNSET if it fails.
 
 * **convertRegToSymVar([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg, integer symVarSize, string comment = "")**  
