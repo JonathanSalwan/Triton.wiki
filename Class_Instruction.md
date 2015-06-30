@@ -32,7 +32,7 @@ e.g: `0x400000`
 
 * **imageName** (string)  
 The image name of the instruction.  
-e.g: `libc.so`
+e.g: `your_binary_name` or `libc.so`
 
 * **isBranch** (bool)  
 Returns trus or false if the instruction is a branch.  
