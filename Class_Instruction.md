@@ -6,7 +6,7 @@ This class contains all information about an instruction. When a callback is set
 def my_callback(instruction):
     print instruction.address
     print instruction.assembly
-    print instruction.routine
+    print instruction.routineName
 
     for se in instruction.symbolicExpressions:
         print se.expression
@@ -26,6 +26,10 @@ e.g: `0x4005ab`
 The assembly of the instruction.  
 e.g: `movsx eax, al`
 
+* **baseAddress** (integer)  
+The base address where the binary is loaded in memory.  
+e.g: `0x400000`
+
 * **imageName** (string)  
 The image name of the instruction.  
 e.g: `libc.so`
@@ -33,6 +37,10 @@ e.g: `libc.so`
 * **isBranch** (bool)  
 Returns trus or false if the instruction is a branch.  
 This is an alias of `opcodeCategory == IDREF.OPCODE_CATEGORY.COND_BR`
+
+* **offset** (integer)  
+The offset of the instruction from the base address (`self.baseAddress`).  
+e.g: `0x4d6`
 
 * **opcode** ([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE))  
 Opcode of the instruction.
