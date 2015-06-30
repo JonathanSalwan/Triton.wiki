@@ -16,4 +16,4 @@ We would like to thank these following contributors:
 * [Romain Thomas](https://github.com/romainthomas) - Features _(4 commits)_
 * [Yan](https://github.com/zardus) - Fix _(1 commit)_
 * [Parker Thompson](https://github.com/mothran) - Fix _(1 commit)_
-* [Jinmo](https://github.com/Jinmo) - Typo _(1 commit)_
+* [Jinmo](https://github.com/Jinmo) - Fix _(1 commit)_
