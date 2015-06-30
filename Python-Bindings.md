@@ -25,13 +25,13 @@ Concretize a register. The next assignment on this register will be over the con
 This method must be called before symbolic processing (into a BEFORE_SYMPROC callback).
 
 * **convertExprToSymVar(integer exprId, integer varSize, string comment="")**  
-Converts an expression to a new symbolic variable. varSize must be 16, 8, 4, 2 or 1. Returns the symbolic variable ID created or UNSET if it fails. 
+Converts an expression to a new symbolic variable. varSize must be 16, 8, 4, 2 or 1. Returns the [SymbolicVariable](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicVariable) class or None if it fails. 
 
 * **convertMemToSymVar(integer memAddr, integer varSize, string comment="")**  
-Converts a memory address to a new symbolic variable. varSize must be 16, 8, 4, 2 or 1. Returns the symbolic variable ID created or UNSET if it fails.
+Converts a memory address to a new symbolic variable. varSize must be 16, 8, 4, 2 or 1. Returns the [SymbolicVariable](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicVariable) class or None if it fails.
 
 * **convertRegToSymVar([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg, integer varSize, string comment="")**  
-Converts a register to a new symbolic variable. varSize must be 16, 8, 4, 2 or 1. Returns the symbolic variable ID created or UNSET if it fails.
+Converts a register to a new symbolic variable. varSize must be 16, 8, 4, 2 or 1. Returns the [SymbolicVariable](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicVariable) class or None if it fails.
 
 * **disableSnapshot()**  
 Disables the snapshot engine. When you have done with the restoreSnapshot() function, you may use this function to improve performance. Then, the snapshot engine will be enable at the next takeSnapshot() call.
