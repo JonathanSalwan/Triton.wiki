@@ -17,7 +17,7 @@ Define a callback at the entry of a specified routine. This callback takes a Thr
 Define a callback at the exit of a specified routine. This callback takes a ThreadId as unique argument.
 
 * **IDREF.CALLBACK.SIGNALS**  
-Define a callback which be called when a signal occurs. This callback takes a ThreadId as first argument and the SignalId as second argument.
+Define a callback when a signal occurs. This callback takes a ThreadId as first argument and the SignalId as second argument.
 
 * **IDREF.CALLBACK.SYSCALL_ENTRY**  
 Define a callback before each syscall processing.
