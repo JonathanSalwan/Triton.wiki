@@ -40,7 +40,7 @@ This is an alias of `opcodeCategory == IDREF.OPCODE_CATEGORY.COND_BR`
 
 * **offset** (integer)  
 The offset of the instruction from the base address (`self.baseAddress`).  
-e.g: `0x4d6`
+e.g: `0x5ab`
 
 * **opcode** ([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE))  
 Opcode of the instruction.
