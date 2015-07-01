@@ -236,7 +236,7 @@ if __name__ == '__main__':
 import smt2lib
 from   triton import *
 
-# $ ../../../pin -t ./triton.so -script ./examples/get_model.py -- ./samples/crackmes/crackme_xor elite
+# $ ./triton ./examples/get_model.py ./samples/crackmes/crackme_xor elite
 # {'SymVar_0': "0x65, 'e'"}
 # {'SymVar_1': "0x6c, 'l'"}
 # {'SymVar_2': "0x69, 'i'"}
@@ -281,7 +281,7 @@ if __name__ == '__main__':
 # Inject model in memory and use snapshot
 
 ```python
-# $ ../../../pin -t ./triton.so -script ./examples/inject_model_with_snapshot.py -- ./samples/crackmes/crackme_xor a
+# $ ./triton ./examples/inject_model_with_snapshot.py ./samples/crackmes/crackme_xor a
 # [+] Take a snapshot at the prologue of the function
 # [+] Still not the good password. Restore snapshot.
 # [+] Inject the character 'e' in memory
@@ -421,7 +421,7 @@ if __name__ == '__main__':
 The result look like this:
 
 ```
-$ ../../../pin -t ./triton.so -script examples/callback_syscall.py  -- ./samples/crackmes/crackme_xor a
+$ ./triton ./examples/callback_syscall.py ./samples/crackmes/crackme_xor a
 -> Syscall Entry: fstat
 <- Syscall return 0
 -> Syscall Entry: mmap
@@ -461,7 +461,7 @@ if __name__ == '__main__':
 ```
 
 ```
-$ ../../../pin -t ./triton.so -script examples/callback_routine.py  -- ./samples/vulns/testSuite
+$ ./triton ./examples/callback_routine.py ./samples/vulns/testSuite
 -> malloc(0x20)
 <- 0x8fc010
 -> malloc(0x20)
