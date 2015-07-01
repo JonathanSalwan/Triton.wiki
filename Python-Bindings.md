@@ -129,11 +129,17 @@ Injects value directly in the current context register. Note that this function 
 * **startAnalysisFromAddr(integer addr)**  
 Starts the symbolic execution at a specific address.
 
+* **startAnalysisFromOffset(integer offset)**  
+Starts the symbolic execution at a specific offset in the binary.
+
 * **startAnalysisFromSymbol(string symbol)**  
 Starts the symbolic execution at a specific symbol.
 
 * **stopAnalysisFromAddr(integer addr)**  
 Stops the symbolic execution at a specific address.
+
+* **stopAnalysisFromOffset(integer offset)**  
+Stops the symbolic execution at a specific offset in the binary.
 
 * **syscallToString([IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) std, [IDREF.SYSCALL](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYSCALL) sysNumber)**  
 Returns the syscall name as string from the syscall number.
