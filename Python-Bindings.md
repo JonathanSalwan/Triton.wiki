@@ -338,10 +338,6 @@ e.g: `(bvxnor expr1 expr2)`.
 Returns the smt2-lib 'bvxor' syntax as string.  
 e.g: `(bvxor expr1 epxr2)`.
 
-* **display(string expr1)**  
-Returns the smt2-lib 'display' syntax as string.  
-e.g: `(display expr1)`.
-
 * **equal(string expr1, string expr2)**  
 Returns the smt2-lib 'equal' syntax as string.  
 e.g: `(= expr1 epxr2)`.
@@ -365,10 +361,6 @@ e.g: `((_ extract high low) expr1)`.
 * **ite(string expr1, string thenExpr, string elseExpr)**  
 Returns the smt2-lib 'ite' syntax as string.  
 e.g: `(ite expr1 thenExpr elseExpr)`.
-
-* **simplify(string expr1)**  
-Returns the smt2-lib 'simplify' syntax as string.  
-e.g: `(simplify expr1)`.
 
 * **smtAssert(string expr1)**  
 Returns the smt2-lib 'assert' syntax as string.  
