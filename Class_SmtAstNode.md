@@ -4,7 +4,7 @@ This class represents each node of the SMT's AST. Check this [page](https://gith
 
 ### Methods of the SmtAstNode class
 
-* **getchilds()** (lits of [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode))  
+* **getChilds()** (lits of [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode))  
 Returns the list of the childs.
 
 * **getKind()** ([IDREF.SMT_AST_NODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SMT_AST_NODE))  
