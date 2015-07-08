@@ -39,7 +39,9 @@ On the line **2**, according to the AMD64 behavior, if a 32-bit register is writ
 
 ### AST representation
 
-All symbolic expressions are built at runtime and an AST is available at each program point. For example, let assume this set of instructions:
+An Abstract Syntax Tree ([AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree)) is a representation of a grammar as tree. Triton use its own AST SMT representation for all symbolic expressions. 
+
+As all SMT expressions are built at runtime, an AST is available at each program point. For example, let assume this set of instructions:
 
 ```asm
 1. mov al, 1
@@ -57,7 +59,7 @@ At the line `5`, the AST of the `al` register look like this:
 
 This AST represent the semantics of the `al` register at the program point `5` from the program point `1`. Note that this AST has been simplified for a better comprehension. The real AST contains some `concat` and `extract` as mentioned in the previous chapter. 
 
-According the [API](https://github.com/JonathanSalwan/Triton/wiki/Python-Bindings) you can build your own AST or modify an AST given by **Triton** and perform some optimization and modification before sending it to the solver. Below is an example of AST construction.
+According the [API](https://github.com/JonathanSalwan/Triton/wiki/Python-Bindings) you can build your own AST or modify an AST given by **Triton** and perform some optimization and modification before sending it to the solver. Below is an example of an AST construction.
 
 ```python
 [IN]  node = bvadd(bv(1, 8), bvxor(bv(10, 8), bv(20, 8)))
