@@ -1,3 +1,5 @@
+### SMT representation
+
 **Triton** doesn't uses an intermediate representation (IR) but converts directly instructions into **SMT-LIB v2.0**. The [SMT-LIB](http://smt-lib.org) is an international initiative aimed at facilitating research and development in Satisfiability Modulo Theories (SMT).
 
 Example:
@@ -34,3 +36,5 @@ Example:
 On the line **1**, a new 64bit-vector is created with the concatenation of `rax[63..8]` and the concretization of the `0xff` value.
 
 On the line **2**, according to the AMD64 behavior, if a 32-bit register is written, the CPU clears the 32-bit MSB of the corresponding register. So, in this case, we apply a sign extension from `al` to `eax`, then a zero extension from `eax` to `rax`.
+
+### AST representation
