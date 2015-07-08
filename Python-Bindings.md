@@ -339,18 +339,6 @@ e.g: `(bvxor expr1 epxr2)`.
 Returns the smt2-lib 'equal' syntax as string.  
 e.g: `(= expr1 epxr2)`.
 
-* **extract(integer regSize)**  
-Returns the smt2-lib 'extract' syntax as string. regSize must be 1, 2, 4 or 8.  
-e.g with regSize = 1 -> `(_ extract 7 0)`.
-
-* **extract(integer regSize, string expr1)**  
-Returns the smt2-lib 'extract' syntax as string. regSize must be 1, 2, 4 or 8.  
-e.g with regSize = 1 -> `((_ extract 7 0) expr1)`.
-
-* **extract(integer high, integer low)**  
-Returns the smt2-lib 'extract' syntax as string.  
-e.g: `(_ extract high low)`.
-
 * **extract(integer high, integer low, string expr1)**  
 Returns the smt2-lib 'extract' syntax as string.  
 e.g: `((_ extract high low) expr1)`.
@@ -363,10 +351,10 @@ e.g: `(ite expr1 thenExpr elseExpr)`.
 Returns the smt2-lib 'assert' syntax as string.  
 e.g: `(assert expr1)`.
 
-* **sx(string expr1, integer sizeExt)**  
+* **sx(integer sizeExt, string expr1)**  
 Returns the smt2-lib 'sx' syntax as string.  
 e.g: `((_ sign_extend sizeExt) expr1)`.
 
-* **zx(string expr1, integer sizeExt)**  
+* **zx(integer sizeExt, string expr1)**  
 Returns the smt2-lib 'zx' syntax as string.  
 e.g: `((_ zero_extend sizeExt) expr1)`.
