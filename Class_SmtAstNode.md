@@ -1,6 +1,6 @@
 ### Description of the SmtAstNode class
 
-This class represents each node of the SMT's AST. Check this [page](https://github.com/JonathanSalwan/Triton/wiki/SMT2-LIB-Representation) for more information about SMT representation.
+This class represents each node of the [SMT](http://smtlib.cs.uiowa.edu/)'s [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree). Check this [page](https://github.com/JonathanSalwan/Triton/wiki/SMT2-LIB-Representation) for more information about SMT representation.
 
 ### Methods of the SmtAstNode class
 
