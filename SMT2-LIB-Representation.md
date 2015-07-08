@@ -39,7 +39,15 @@ On the line **2**, according to the AMD64 behavior, if a 32-bit register is writ
 
 ### AST representation
 
-All symbolic expressions are built at runtime and an AST is available at each program point. 
+All symbolic expressions are built at runtime and an AST is available at each program point. For example, let assume this set of instruction:
+
+```asm
+mov al, 1
+mov cl, 10
+mov dl, 20
+xor cl, dl
+add al, cl
+``` 
 
 <p align="center">
 <img src="http://shell-storm.org/files/smt_ast.svg"/>
