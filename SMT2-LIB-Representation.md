@@ -57,7 +57,7 @@ At the line `5`, the AST of the `al` register look like this:
 <img src="http://shell-storm.org/files/smt_ast.svg"/>
 </p>
 
-This AST represent the semantics of the `al` register at the program point `5` from the program point `1`. Note that this AST has been simplified for a better comprehension. The real AST contains some `concat` and `extract` as mentioned in the previous chapter. 
+This AST represents the semantics of the `al` register at the program point `5` from the program point `1`. Note that this AST has been simplified for a better comprehension. The real AST contains some `concat` and `extract` as mentioned in the previous chapter. 
 
 According the [API](https://github.com/JonathanSalwan/Triton/wiki/Python-Bindings) you can build your own AST or modify an AST given by **Triton** and perform some optimizations and modifications before sending it to the solver. Below is an example of an AST construction.
 
