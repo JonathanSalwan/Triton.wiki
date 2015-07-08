@@ -38,3 +38,7 @@ On the line **1**, a new 64bit-vector is created with the concatenation of `rax[
 On the line **2**, according to the AMD64 behavior, if a 32-bit register is written, the CPU clears the 32-bit MSB of the corresponding register. So, in this case, we apply a sign extension from `al` to `eax`, then a zero extension from `eax` to `rax`.
 
 ### AST representation
+
+<p align="center">
+![SMT AST](http://shell-storm.org/files/smt_ast.svg)
+</p>
