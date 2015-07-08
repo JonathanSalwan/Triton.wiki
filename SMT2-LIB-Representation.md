@@ -89,9 +89,7 @@ We have added a `REFERENCE` node which is a "terminate" node of a graph but cont
 <img src="http://shell-storm.org/files/smt_ast_ref.svg"/>
 </p>
 
-If you try to go through the full AST you will fail at the first `reference` node because a `reference` node does not contains child nodes. The only way to jump from a `reference` node to the targeted node is to use the function `getSymExpr(refId).ast` function.
-
-The function `getFullExpression(node)` builds the real AST. Example:
+If you try to go through the full AST you will fail at the first `reference` node because a `reference` node does not contains child nodes. The only way to jump from a `reference` node to the targeted node is to use the `getSymExpr(refId).ast` function. Then, the `getFullExpression(node)` function builds the real AST which can be then send to the solver. Example:
 
 ```python
 [IN]  zfId = getRegSymbolicID(IDREF.FLAG.ZF)
