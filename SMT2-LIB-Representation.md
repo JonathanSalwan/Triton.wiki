@@ -81,7 +81,7 @@ According the [API](https://github.com/JonathanSalwan/Triton/wiki/Python-Binding
 
 ### The SMT's AST slightly modified :)
 
-To manage easiest the subgraphs and to keep a link between registers/memory/instructions (read this [page](https://github.com/JonathanSalwan/Triton/wiki/Symbolic-Engine) about the links) and the SMT representation, we have been constraint to modify slightly the grammar of the SMT. Actually, only one kind of node has been added in the grammar. 
+To manage easiest the subgraphs and to keep a link between registers/memory/instructions and their SMT representations (read this [page](https://github.com/JonathanSalwan/Triton/wiki/Symbolic-Engine) about the links), we have been constraint to modify slightly the grammar of the SMT. Actually, only one kind of node has been added in the grammar. 
 
 We have added a `REFERENCE` node which is a "terminate" node of a graph but contains subgraphs. Below an example of one "partial" graph linked with two others subgraphs.
 
