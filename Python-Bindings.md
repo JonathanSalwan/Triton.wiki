@@ -206,151 +206,151 @@ Version references.
 # Methods from the smt2lib module
 
 * **bv(integer value, integer size)**  
-Returns the smt2-lib 'bv' syntax as string.  
+Returns the smt2-lib 'bv' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(_ bvValue size)`.
 
 * **bvadd([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvadd' syntax as string.  
+Returns the smt2-lib 'bvadd' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(bvadd expr1 epxr2)`.
 
 * **bvand([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvand' syntax as string.  
+Returns the smt2-lib 'bvand' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(bvand expr1 epxr2)`.
 
 * **bvashr([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvashr' syntax as string. signed (arithmetical) shift right.  
+Returns the smt2-lib 'bvashr' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode). signed (arithmetical) shift right.  
 e.g: `(bvashr expr1 epxr2)`.
 
 * **bvfalse()**  
 This is an alias on the `(_ bv0 1)` smt2-lib expression.
 
 * **bvlshr([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'lshr' syntax as string. unsigned (logical) shift right.  
+Returns the smt2-lib 'lshr' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode). unsigned (logical) shift right.  
 e.g: `(lshr expr1 epxr2)`.
 
 * **bvmul([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvmul' syntax as string.  
+Returns the smt2-lib 'bvmul' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(bvmul expr1 expr2)`.
 
 * **bvnand([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvnand' syntax as string.  
+Returns the smt2-lib 'bvnand' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(bvnand expr1 expr2)`.
 
 * **bvneg([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1)**  
-Returns the smt2-lib 'bvneg' syntax as string.  
+Returns the smt2-lib 'bvneg' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(bvneg expr1)`.
 
 * **bvnor([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1)**  
-Returns the smt2-lib 'bvnor' syntax as string.  
+Returns the smt2-lib 'bvnor' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(bvnor expr1)`.
 
 * **bvnot([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1)**  
-Returns the smt2-lib 'bvnot' syntax as string.  
+Returns the smt2-lib 'bvnot' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(bvnot expr1)`.
 
 * **bvor([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvor' syntax as string.  
+Returns the smt2-lib 'bvor' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(bvor expr1 expr2)`.
 
 * **bvror(integer displacement, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr)**  
-Returns the smt2-lib 'rotate_right' syntax as string. The displacement must be a concretization constant.   
+Returns the smt2-lib 'rotate_right' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode). The displacement must be a concretization constant.   
 e.g: `((_ rotate_right displacement) expr)`.
 
 * **bvrol(integer displacement, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr)**  
-Returns the smt2-lib 'rotate_left' syntax as string. The displacement must be a concretization constant.   
+Returns the smt2-lib 'rotate_left' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode). The displacement must be a concretization constant.   
 e.g: `((_ rotate_left displacement) expr)`.
 
 * **bvsdiv([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvsdiv' syntax as string. bvsdiv means signed division.  
+Returns the smt2-lib 'bvsdiv' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode). bvsdiv means signed division.  
 e.g: `(bvsdiv expr1 epxr2)`.
 
 * **bvsge([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvsge' syntax as string. bvsge means signed greater or equal.  
+Returns the smt2-lib 'bvsge' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode). bvsge means signed greater or equal.  
 e.g: `(bvsge expr1 epxr2)`.
 
 * **bvsgt([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvsgt' syntax as string. bvsgt means signed greater than.  
+Returns the smt2-lib 'bvsgt' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode). bvsgt means signed greater than.  
 e.g: `(bvsgt expr1 epxr2)`.
 
 * **bvshl([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvshl' syntax as string.  
+Returns the smt2-lib 'bvshl' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(bvshl expr1 expr2)`.
 
 * **bvsle([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvsle' syntax as string. bvsle means signed less or equal.  
+Returns the smt2-lib 'bvsle' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode). bvsle means signed less or equal.  
 e.g: `(bvsle expr1 epxr2)`.
 
 * **bvslt([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvslt' syntax as string. bvslt means signed less than.  
+Returns the smt2-lib 'bvslt' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode). bvslt means signed less than.  
 e.g: `(bvslt expr1 epxr2)`.
 
 * **bvsmod([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvsmod' syntax as string. signed modulo.  
+Returns the smt2-lib 'bvsmod' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode). signed modulo.  
 e.g: `(bvsmod expr1 expr2)`.
 
 * **bvsrem([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvsrem' syntax as string. signed reminder.  
+Returns the smt2-lib 'bvsrem' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode). signed reminder.  
 e.g: `(bvsrem expr1 expr2)`.
 
 * **bvsub([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvsub' syntax as string.  
+Returns the smt2-lib 'bvsub' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(bvsub expr1 epxr2)`.
 
 * **bvtrue()**  
 This is an alias on the `(_ bv1 1)` smt2-lib expression.
 
 * **bvudiv([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvudiv' syntax as string. bvudiv means unsigned division.  
+Returns the smt2-lib 'bvudiv' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode). bvudiv means unsigned division.  
 e.g: `(bvudiv expr1 epxr2)`.
 
 * **bvuge([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvuge' syntax as string. bvuge means unsigned greater or equal.  
+Returns the smt2-lib 'bvuge' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode). bvuge means unsigned greater or equal.  
 e.g: `(bvuge expr1 epxr2)`.
 
 * **bvugt([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvugt' syntax as string. bvugt means unsigned greater than.  
+Returns the smt2-lib 'bvugt' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode). bvugt means unsigned greater than.  
 e.g: `(bvugt expr1 epxr2)`.
 
 * **bvule([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvule' syntax as string. bvule means unsigned less or equal.  
+Returns the smt2-lib 'bvule' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode). bvule means unsigned less or equal.  
 e.g: `(bvule expr1 epxr2)`.
 
 * **bvult([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvult' syntax as string. bvult means unsigned less than.  
+Returns the smt2-lib 'bvult' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode). bvult means unsigned less than.  
 e.g: `(bvult expr1 epxr2)`.
 
 * **bvurem([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvurem' syntax as string. unsigned reminder.  
+Returns the smt2-lib 'bvurem' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode). unsigned reminder.  
 e.g: `(bvurem expr1 expr2)`.
 
 * **bvxnor([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvxnor' syntax as string.  
+Returns the smt2-lib 'bvxnor' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(bvxnor expr1 expr2)`.
 
 * **bvxor([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'bvxor' syntax as string.  
+Returns the smt2-lib 'bvxor' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(bvxor expr1 epxr2)`.
 
 * **equal([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
-Returns the smt2-lib 'equal' syntax as string.  
+Returns the smt2-lib 'equal' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(= expr1 epxr2)`.
 
 * **extract(integer high, integer low, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1)**  
-Returns the smt2-lib 'extract' syntax as string.  
+Returns the smt2-lib 'extract' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `((_ extract high low) expr1)`.
 
 * **ite([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) thenExpr, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) elseExpr)**  
-Returns the smt2-lib 'ite' syntax as string.  
+Returns the smt2-lib 'ite' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(ite expr1 thenExpr elseExpr)`.
 
 * **smtAssert([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1)**  
-Returns the smt2-lib 'assert' syntax as string.  
+Returns the smt2-lib 'assert' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(assert expr1)`.
 
 * **sx(integer sizeExt, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1)**  
-Returns the smt2-lib 'sx' syntax as string.  
+Returns the smt2-lib 'sx' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `((_ sign_extend sizeExt) expr1)`.
 
 * **zx(integer sizeExt, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1)**  
-Returns the smt2-lib 'zx' syntax as string.  
+Returns the smt2-lib 'zx' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `((_ zero_extend sizeExt) expr1)`.
