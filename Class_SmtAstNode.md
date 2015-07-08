@@ -13,3 +13,23 @@ e.g: `bvadd`
 
 * **value** (integer or string, it depends of the kind)  
 The value of the node. For example if the kind of the node is `decimal`, the value is an integer.
+
+### Examples
+
+```python
+[IN]  node = bvadd(bv(1, 8), bvxor(bv(10, 8), bv(20, 8)))
+[IN]  print type(node)
+[OUT] <type 'SmtAstNode'>
+
+[IN]  print node
+[OUT] (bvadd (_ bv1 8) (bvxor (_ bv10 8) (_ bv20 8)))
+
+[IN]  subchild = node.getChilds()[1].getChilds()[0]
+[IN]  print subchild
+[OUT] (_ bv10 8)
+
+[IN]  print subchild.getChilds()[0].getValue()
+[OUT] 10
+[IN]  print subchild.getChilds()[1].getValue()
+[OUT] 8
+```
