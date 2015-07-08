@@ -39,6 +39,26 @@ On the line **2**, according to the AMD64 behavior, if a 32-bit register is writ
 
 ### AST representation
 
+All symbolic expressions are built at runtime and an AST is available at each program point. 
+
 <p align="center">
 <img src="http://shell-storm.org/files/smt_ast.svg"/>
 </p>
+
+```python
+[IN]  node = bvadd(bv(1, 8), bvxor(bv(10, 8), bv(20, 8)))
+[IN]  print type(node)
+[OUT] <type 'SmtAstNode'>
+
+[IN]  print node
+[OUT] (bvadd (_ bv1 8) (bvxor (_ bv10 8) (_ bv20 8)))
+
+[IN]  subchild = node.getChilds()[1].getChilds()[0]
+[IN]  print subchild
+[OUT] (_ bv10 8)
+
+[IN]  print subchild.getChilds()[0].getValue()
+[OUT] 10
+[IN]  print subchild.getChilds()[1].getValue()
+[OUT] 8
+```
