@@ -25,22 +25,22 @@ Concretize a register. The next assignment on this register will be over the con
 This method must be called before symbolic processing (into a BEFORE_SYMPROC callback).
 
 * **convertExprToSymVar(integer exprId, integer varSize, string comment="")**  
-Converts an expression to a new symbolic variable. varSize must be 16, 8, 4, 2 or 1. Returns the [SymbolicVariable](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicVariable) class or None if it fails. 
+Converts an expression to a new symbolic variable. Returns the [SymbolicVariable](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicVariable) class or None if it fails. 
 
 * **convertMemToSymVar(integer memAddr, integer varSize, string comment="")**  
-Converts a memory address to a new symbolic variable. varSize must be 16, 8, 4, 2 or 1. Returns the [SymbolicVariable](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicVariable) class or None if it fails.
+Converts a memory address to a new symbolic variable. Returns the [SymbolicVariable](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicVariable) class or None if it fails.
 
 * **convertRegToSymVar([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg, integer varSize, string comment="")**  
-Converts a register to a new symbolic variable. varSize must be 16, 8, 4, 2 or 1. Returns the [SymbolicVariable](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicVariable) class or None if it fails.
+Converts a register to a new symbolic variable. Returns the [SymbolicVariable](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicVariable) class or None if it fails.
 
 * **disableSnapshot()**  
 Disables the snapshot engine. When you have done with the restoreSnapshot() function, you may use this function to improve performance. Then, the snapshot engine will be enable at the next takeSnapshot() call.
 
-* **getBacktrackedSymExpr(integer SEId)**  
-Returns the backtracked symbolic expression string from a symbolic expression id.
-
 * **getFlagValue([IDREF.FLAG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-FLAG) flag)**  
 Returns the value of the specified flag.
+
+* **getFullExpression([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) ast)**  
+Returns the full backtracked symbolic expression.
 
 * **getMemSymbolicID(integer addr)**  
 Returns the memory symbolic reference or UNSET if it is not yet set.
@@ -48,10 +48,10 @@ Returns the memory symbolic reference or UNSET if it is not yet set.
 * **getMemValue(integer addr, integer readSize)**  
 Returns the current value of the target memory. The read size must be 16, 8, 4, 2 or 1.
 
-* **getModel(string expr)**  
-Returns a dictionary of models. The getModel() function takes an expression returned by the getBacktrackedSymExpr() function. Each item of the dictionary is symbolic variable model.
+* **getModel([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) ast)**  
+Returns a dictionary of models. The getModel() function takes an AST returned by the getFullExpression() function. Each item of the dictionary is symbolic variable model.
 
-* **getModels(string expr, integer limit)**  
+* **getModels([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) ast, integer limit)**  
 Similar to the `getModel()` function but returns all possible models of an expression. The `limit` attribute is the limit of models returned. This attribute must be greater than 1.
 
 * **getPathConstraints()**  
@@ -116,9 +116,6 @@ Restores the last snpahost taken. Check the takeSnapshot() function.
 
 * **runProgram()**  
 Starts the binary instrumentation over Pin.
-
-* **saveTrace(string file)**  
-Saves the symbolic trace in the specified file.
 
 * **setMemValue(integer addr, integer writeSize, integer value)**  
 Injects value directly in memory. The address must be a page with the WRITE flag and the writeSize must be a 16, 8, 4, 2 or 1.
