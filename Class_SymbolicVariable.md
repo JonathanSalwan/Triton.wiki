@@ -24,4 +24,4 @@ e.g: `SymVar_2`
 
 * **size** (integer)  
 The size of the symbolic variable  
-e.g: `8`
+e.g: `64`
