@@ -240,9 +240,9 @@ e.g: `(bvnand expr1 expr2)`.
 Returns the smt2-lib 'bvneg' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(bvneg expr1)`.
 
-* **bvnor([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1)**  
+* **bvnor([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
 Returns the smt2-lib 'bvnor' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
-e.g: `(bvnor expr1)`.
+e.g: `(bvnor expr1 expr2)`.
 
 * **bvnot([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1)**  
 Returns the smt2-lib 'bvnot' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
