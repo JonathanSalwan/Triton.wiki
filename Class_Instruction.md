@@ -9,7 +9,7 @@ def my_callback(instruction):
     print instruction.routineName
 
     for se in instruction.symbolicExpressions:
-        print se.expression
+        print se.ast
 
 if __name__ == '__main__':
     addCallback(my_callback, IDREF.CALLBACK.AFTER)
