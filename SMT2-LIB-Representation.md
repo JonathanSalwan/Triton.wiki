@@ -81,10 +81,25 @@ According the [API](https://github.com/JonathanSalwan/Triton/wiki/Python-Binding
 
 ### The SMT's AST slightly modified :)
 
-To manage easiest the subgraphs and to keep a link between registers/memory/instructions and the SMT representation, we have been constraint to modify slightly the grammar of the SMT. Actually, only one kind of node has been added in the grammar. 
+To manage easiest the subgraphs and to keep a link between registers/memory/instructions (read this [page](https://github.com/JonathanSalwan/Triton/wiki/Symbolic-Engine) about the links) and the SMT representation, we have been constraint to modify slightly the grammar of the SMT. Actually, only one kind of node has been added in the grammar. 
 
 We have added a `REFERENCE` node which is a "terminate" node of a graph but contains subgraphs. Below an example of one "partial" graph linked with two others subgraphs.
 
 <p align="center">
 <img src="http://shell-storm.org/files/smt_ast_ref.svg"/>
 </p>
+
+If you try to go through the full AST you will fail at the first `reference` node because a `reference` node does not contains child nodes. The only way to jump from a `reference` node to the targeted node is to use the function `getSymExpr(refId).ast` function.
+
+The function `getFullExpression(node)` builds the real AST. Example:
+
+```python
+[IN]  zfId = getRegSymbolicID(IDREF.FLAG.ZF)
+[IN]  partialGraph = getSymExpr(zfId).ast
+[IN]  print partialGraph
+[OUT] (ite (= #89 (_ bv0 32)) (_ bv1 1) (_ bv0 1))
+
+[IN]  fullGraph = getFullExpression(partialGraph)
+[IN]  print fullGraph
+[OUT] (ite (= (bvsub ((_ extract 31 0) ((_ zero_extend 32) ((_ extract 31 0) ((_ zero_extend 32) (bvxor ((_ extract 31 0) ((_ zero_extend 32) (bvsub ((_ extract 31 0) ((_ zero_extend 32) ((_ sign_extend 24) ((_ extract 7 0) SymVar_0)))) (_ bv1 32)))) (_ bv85 32)))))) ((_ extract 31 0) ((_ zero_extend 32) ((_ sign_extend 24) ((_ extract 7 0) ((_ zero_extend 32) ((_ zero_extend 24) ((_ extract 7 0) (_ bv49 8))))))))) (_ bv0 32)) (_ bv1 1) (_ bv0 1))
+```
