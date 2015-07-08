@@ -14,6 +14,9 @@ e.g: `bvadd`
 * **getValue()** (integer or string, it depends of the kind)  
 Returns the value of the node. For example if the kind of the node is `decimal`, the value is an integer.
 
+* **setChild(integer index, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) node)  
+Sets a new node into a child position.
+
 ### Examples
 
 ```python
