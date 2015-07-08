@@ -40,5 +40,5 @@ On the line **2**, according to the AMD64 behavior, if a 32-bit register is writ
 ### AST representation
 
 <p align="center">
-![SMT AST](http://shell-storm.org/files/smt_ast.svg)
+<img src="http://shell-storm.org/files/smt_ast.svg"/>
 </p>
