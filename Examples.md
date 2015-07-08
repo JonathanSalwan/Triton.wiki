@@ -26,10 +26,9 @@ Start the symbolic analysis from the 'check' function and dump the trace and sta
 ```python
 import triton
 
-
 def fini():
-    triton.saveTrace('trace.log')
-
+    print 'Analysis done'
+    return
 
 if __name__ == '__main__':
 
@@ -50,19 +49,11 @@ Instead of use symbol like the previous one, we can start and stop the symbolic 
 ```python
 import triton
 
-
-def fini():
-    triton.saveTrace('trace.log')
-
-
 if __name__ == '__main__':
 
     # Start the symbolic analysis from the 0x40056d to 0x4005c9
     triton.startAnalysisFromAddr(0x40056d)
     triton.stopAnalysisFromAddr(0x4005c9)
-
-    # When the instruction is over, call the fini function
-    triton.addCallback(fini, triton.IDREF.CALLBACK.FINI)
 
     # Run the instrumentation - Never returns
     triton.runProgram()
@@ -75,11 +66,6 @@ With the following tool, when the address 0x40058e is executed, the registers RA
 ```python
 from triton import *
 
-
-def fini():
-    triton.saveTrace('trace.log')
-
-
 if __name__ == '__main__':
 
     # Start the symbolic analysis from the 'check' function
@@ -90,9 +76,6 @@ if __name__ == '__main__':
 
     # Untaint the RCX register when the address 0x40058e is executed
     untaintRegFromAddr(0x40058e, [IDREF.REG.RCX])
-
-    # When the instruction is over, call the fini function
-    addCallback(fini, IDREF.CALLBACK.FINI)
 
     # Run the instrumentation - Never returns
     runProgram()
@@ -178,7 +161,7 @@ At each instruction executed, display its symbolic expressions.
 def my_callback_after(instruction):
     print '%#x: %s' %(instruction.address, instruction.assembly)
     for se in instruction.symbolicExpressions:
-        print '\t -> ', se.expression
+        print '\t -> #%d = %s', se.id, se.ast
     print
 
 if __name__ == '__main__':
@@ -261,7 +244,7 @@ def cafter(instruction):
 
     if instruction.address == 0x4005ae:
         zfId = getRegSymbolicID(IDREF.FLAG.ZF)
-        zfExpr = getBacktrackedSymExpr(zfId)
+        zfExpr = getFullExpression(getSymExpr(zfId).ast)
         expr = smt2lib.smtAssert(smt2lib.equal(zfExpr, smt2lib.bvtrue())) # (assert (= zf True))
         print {k: "0x%x, '%c'" % (v, v) for k, v in getModel(expr).items()}
 
@@ -329,7 +312,7 @@ def cafter(instruction):
     # 0x4005ae: cmp ecx, eax
     if instruction.address == 0x4005ae:
         zfId    = getRegSymbolicID(IDREF.FLAG.ZF)
-        zfExpr  = getBacktrackedSymExpr(zfId)
+        zfExpr  = getFullExpression(getSymExpr(zfId).ast)
         expr    = smt2lib.smtAssert(smt2lib.equal(zfExpr, smt2lib.bvtrue())) # (assert (= zf True))
         models  = getModel(expr)
         global password
@@ -480,7 +463,7 @@ def signals(threadId, sig):
     for reg, data in regs.items():
         value = data['concreteValue']
         seid  = data['symbolicExpr']
-        print '%s:\t%#016x\t%s' %(getRegName(reg), value, (getSymExpr(seid).expression if seid != IDREF.MISC.UNSET else 'UNSET'))
+        print '%s:\t%#016x\t%s' %(getRegName(reg), value, (getSymExpr(seid).ast if seid != IDREF.MISC.UNSET else 'UNSET'))
     return
 
 if __name__ == '__main__':
