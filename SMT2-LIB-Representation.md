@@ -91,7 +91,7 @@ According the [API](https://github.com/JonathanSalwan/Triton/wiki/Python-Binding
 [OUT] (bvadd (_ bv1234 8) (bvxor (_ bv10 8) (_ bv20 8)))
 ```
 
-### The SMT's AST slightly modified :)
+### The SMT's grammar slightly modified :)
 
 To manage easiest the subgraphs and to keep a link between registers/memory/instructions and their SMT representations (read this [page](https://github.com/JonathanSalwan/Triton/wiki/Symbolic-Engine) about the links), we have been constraint to modify slightly the grammar of the SMT. Actually, only one kind of node has been added in the grammar. 
 
