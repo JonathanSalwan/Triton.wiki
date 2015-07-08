@@ -1,1 +1,1 @@
-© Triton - F.Saudel & J.Salwan - 2015
+© Triton - Sponsored by [Quarkslab](http://www.quarkslab.com) - 2015
