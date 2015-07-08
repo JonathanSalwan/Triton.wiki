@@ -39,19 +39,23 @@ On the line **2**, according to the AMD64 behavior, if a 32-bit register is writ
 
 ### AST representation
 
-All symbolic expressions are built at runtime and an AST is available at each program point. For example, let assume this set of instruction:
+All symbolic expressions are built at runtime and an AST is available at each program point. For example, let assume this set of instructions:
 
 ```asm
-mov al, 1
-mov cl, 10
-mov dl, 20
-xor cl, dl
-add al, cl
+1. mov al, 1
+2. mov cl, 10
+3. mov dl, 20
+4. xor cl, dl
+5. add al, cl
 ``` 
+
+At the line `5`, the AST of the `al` register look like this:
 
 <p align="center">
 <img src="http://shell-storm.org/files/smt_ast.svg"/>
 </p>
+
+Note that this AST has been simplified for a better comprehension. The real AST contains some `concat` and `extract` as mentioned in the previous chapter. According the [API](https://github.com/JonathanSalwan/Triton/wiki/Python-Bindings) you can build your own AST or modify an AST given by Triton and perform some optimization and modification before sending it to the solver. Below is an example of AST construction.
 
 ```python
 [IN]  node = bvadd(bv(1, 8), bvxor(bv(10, 8), bv(20, 8)))
