@@ -62,6 +62,8 @@ This AST represent the semantics of the `al` register at the program point `5` f
 According the [API](https://github.com/JonathanSalwan/Triton/wiki/Python-Bindings) you can build your own AST or modify an AST given by **Triton** and perform some optimizations and modifications before sending it to the solver. Below is an example of an AST construction.
 
 ```python
+# Node information
+
 [IN]  node = bvadd(bv(1, 8), bvxor(bv(10, 8), bv(20, 8)))
 [IN]  print type(node)
 [OUT] <type 'SmtAstNode'>
@@ -78,9 +80,12 @@ According the [API](https://github.com/JonathanSalwan/Triton/wiki/Python-Binding
 [IN]  print subchild.getChilds()[1].getValue()
 [OUT] 8
 
+# Node modification
+
 [IN]  node = bvadd(bv(1, 8), bvxor(bv(10, 8), bv(20, 8)))
 [IN]  print node
 [OUT] (bvadd (_ bv1 8) (bvxor (_ bv10 8) (_ bv20 8)))
+
 [IN]  node.setChild(0, bv(1234, 8))
 [OUT] (bvadd (_ bv1234 8) (bvxor (_ bv10 8) (_ bv20 8)))
 [IN]  print node
