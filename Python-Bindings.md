@@ -331,6 +331,9 @@ e.g: `(bvxnor expr1 expr2)`.
 Returns the smt2-lib 'bvxor' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(bvxor expr1 epxr2)`.
 
+* **compound([[SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr ...])**  
+Returns the compound node as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).
+
 * **equal([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
 Returns the smt2-lib 'equal' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(= expr1 epxr2)`.
@@ -347,6 +350,9 @@ e.g: `(ite expr1 thenExpr elseExpr)`.
 Returns the smt2-lib 'assert' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(assert expr1)`.
 
+* **string(string s)** 
+Returns a 'string' node as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).
+ 
 * **sx(integer sizeExt, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1)**  
 Returns the smt2-lib 'sx' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `((_ sign_extend sizeExt) expr1)`.
