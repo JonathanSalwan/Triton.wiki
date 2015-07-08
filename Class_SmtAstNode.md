@@ -12,4 +12,4 @@ The kind of the node.
 e.g: `bvadd`
 
 * **value** (integer or string, it depends of the kind)  
-The value of the node. For example if the kind of the node is `decimal` the value is an integer.
+The value of the node. For example if the kind of the node is `decimal`, the value is an integer.
