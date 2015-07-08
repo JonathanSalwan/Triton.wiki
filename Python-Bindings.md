@@ -350,7 +350,7 @@ e.g: `(ite expr1 thenExpr elseExpr)`.
 Returns the smt2-lib 'assert' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(assert expr1)`.
 
-* **string(string s)** 
+* **string(string s)**  
 Returns a 'string' node as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).
  
 * **sx(integer sizeExt, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1)**  
