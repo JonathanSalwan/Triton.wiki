@@ -87,8 +87,8 @@ According the [API](https://github.com/JonathanSalwan/Triton/wiki/Python-Binding
 [OUT] (bvadd (_ bv1 8) (bvxor (_ bv10 8) (_ bv20 8)))
 
 [IN]  node.setChild(0, bv(1234, 8))
-[OUT] (bvadd (_ bv1234 8) (bvxor (_ bv10 8) (_ bv20 8)))
 [IN]  print node
+[OUT] (bvadd (_ bv1234 8) (bvxor (_ bv10 8) (_ bv20 8)))
 ```
 
 ### The SMT's AST slightly modified :)
