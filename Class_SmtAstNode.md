@@ -4,6 +4,12 @@ This class represents each node of the SMT's AST.
 
 ### Attributes of the SmtAstNode class
 
-* childs (lits of [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode))
-* kind ([IDREF.SMT_AST_NODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SMT_AST_NODE))
-* value (integer or string, it depends of the kind)
+* **childs** (lits of [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode))  
+The list of the childs.
+
+* **kind** ([IDREF.SMT_AST_NODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SMT_AST_NODE))  
+The kind of the node.  
+e.g: `bvadd`
+
+* **value** (integer or string, it depends of the kind)  
+The value of the node. For example of the kind nodes is `decimal` the value is an integer.
