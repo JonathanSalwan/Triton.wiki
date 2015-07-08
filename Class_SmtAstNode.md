@@ -20,6 +20,8 @@ Sets a new node into a child position.
 ### Examples
 
 ```python
+# Node information
+
 [IN]  node = bvadd(bv(1, 8), bvxor(bv(10, 8), bv(20, 8)))
 [IN]  print type(node)
 [OUT] <type 'SmtAstNode'>
@@ -35,4 +37,14 @@ Sets a new node into a child position.
 [OUT] 10
 [IN]  print subchild.getChilds()[1].getValue()
 [OUT] 8
+
+# Node modification
+
+[IN]  node = bvadd(bv(1, 8), bvxor(bv(10, 8), bv(20, 8)))
+[IN]  print node
+[OUT] (bvadd (_ bv1 8) (bvxor (_ bv10 8) (_ bv20 8)))
+
+[IN]  node.setChild(0, bv(1234, 8))
+[IN]  print node
+[OUT] (bvadd (_ bv1234 8) (bvxor (_ bv10 8) (_ bv20 8)))
 ```
