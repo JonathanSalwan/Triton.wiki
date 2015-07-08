@@ -39,7 +39,7 @@ On the line **2**, according to the AMD64 behavior, if a 32-bit register is writ
 
 ### AST representation
 
-An Abstract Syntax Tree ([AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree)) is a representation of a grammar as tree. Triton use its own AST SMT representation for all symbolic expressions. 
+An abstract syntax tree ([AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree)) is a representation of a grammar as tree. **Triton** uses its own a SMT AST representation for all symbolic expressions.
 
 As all SMT expressions are built at runtime, an AST is available at each program point. For example, let assume this set of instructions:
 
@@ -78,3 +78,6 @@ According the [API](https://github.com/JonathanSalwan/Triton/wiki/Python-Binding
 [IN]  print subchild.getChilds()[1].getValue()
 [OUT] 8
 ```
+
+### The SMT's AST slightly modified :)
+
