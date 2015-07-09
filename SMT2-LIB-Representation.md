@@ -93,7 +93,7 @@ According the [API](https://github.com/JonathanSalwan/Triton/wiki/Python-Binding
 
 ### The SMT's grammar slightly modified :)
 
-To manage easiest the subgraphs and to keep the SSA-form of registers and memory, we have been constraint to modify slightly the grammar of the SMT. Actually, only one kind of node has been added in the grammar. 
+To manage easiest the subgraphs and to keep the SSA form of registers and memory, we have been constraint to modify slightly the grammar of the SMT. Actually, only one kind of node has been added in the grammar. 
 
 We have added a `REFERENCE` node which is a "terminate" node of a graph but contains a reference to a subgraph. Below an example of one "partial" graph linked with two others subgraphs.
 
