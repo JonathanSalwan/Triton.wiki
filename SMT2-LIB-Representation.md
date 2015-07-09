@@ -11,7 +11,7 @@ Expression:   #41 = (bvadd ((_ extract 63 0) #40) ((_ extract 63 0) #39))
 
 As all expressions in **Triton** are on [SSA form](http://en.wikipedia.org/wiki/Static_single_assignment_form), the id **#41** is the new expression of the **RAX** register, the id **#40** is the previous expression of the **RAX** register and the id **#39** is the previous expression of the **RDX** register.
 
-An [Instruction](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) can contain several expressions ([SymbolicExpression](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicExpression)). For example, the previous `add rax, rdx` instruction contains 7 expressions: 1 **ADD** semantics and 6 flags (**AF**, **CF**, **OF**, **PF**, **SF** and **ZF**) semantics where each flag is stored in a new [SymbolicExpression](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicExpression) class.
+An [Instruction](https://github.com/JonathanSalwan/Triton/wiki/Class_Instruction) may contain several expressions ([SymbolicExpression](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicExpression)). For example, the previous `add rax, rdx` instruction contains 7 expressions: 1 **ADD** semantics and 6 flags (**AF**, **CF**, **OF**, **PF**, **SF** and **ZF**) semantics where each flag is stored in a new [SymbolicExpression](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicExpression) class.
 
 ```
 Instruction: add rax, rdx
