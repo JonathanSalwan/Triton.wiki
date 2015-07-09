@@ -59,7 +59,7 @@ At the line `5`, the AST of the `al` register looks like this:
 
 This AST represents the semantics of the `al` register at the program point `5` from the program point `1`. Note that this AST has been simplified for a better comprehension. The real AST contains some `concat` and `extract` as mentioned in the previous chapter. 
 
-According the [API](https://github.com/JonathanSalwan/Triton/wiki/Python-Bindings) you can build your own AST or modify an AST given by **Triton** and perform some modifications and simplifications before sending it to the solver. Below is an example of an AST construction.
+According to the [API](https://github.com/JonathanSalwan/Triton/wiki/Python-Bindings) you can build your own AST or modify an AST given by **Triton** and perform some modifications and simplifications before sending it to the solver. Below is an example of an AST construction.
 
 ```python
 # Node information
