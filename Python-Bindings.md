@@ -194,6 +194,9 @@ Operand type references.
 * **[IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG)**  
 Registers references.
 
+* **[IDREF.SMT_AST_NODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SMT_AST_NODE)**  
+SMT node references.
+
 * **[IDREF.SYMVAR](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYMVAR)**  
 Symbolic variable references.
 
