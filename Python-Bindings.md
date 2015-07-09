@@ -345,9 +345,9 @@ e.g: `(= expr1 epxr2)`.
 Returns the smt2-lib 'extract' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `((_ extract high low) expr1)`.
 
-* **ite([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) thenExpr, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) elseExpr)**  
+* **ite([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) ifExpr, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) thenExpr, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) elseExpr)**  
 Returns the smt2-lib 'ite' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
-e.g: `(ite expr1 thenExpr elseExpr)`.
+e.g: `(ite ifExpr thenExpr elseExpr)`.
 
 * **smtAssert([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1)**  
 Returns the smt2-lib 'assert' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
