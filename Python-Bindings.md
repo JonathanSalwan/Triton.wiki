@@ -112,7 +112,7 @@ Returns true if the snapshot engine is enable.
 Returns a string with the opcode of the instruction.
 
 * **restoreSnapshot()**  
-Restores the last snpahost taken. Check the takeSnapshot() function.
+Restores the last snpahost taken. Check the takeSnapshot() function. Note that this function have to execute a new context registers, so `RIP` will be modified and your callback stopped (check the [Pin API](https://software.intel.com/sites/landingpage/pintool/docs/71313/Pin/html/group__CONTEXT__API.html#g4e6408c641479c22918a888d95ca1930)). 
 
 * **runProgram()**  
 Starts the binary instrumentation over Pin.
@@ -121,7 +121,7 @@ Starts the binary instrumentation over Pin.
 Injects value directly in memory. The address must be a page with the WRITE flag and the writeSize must be a 16, 8, 4, 2 or 1.
 
 * **setRegValue([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg, integer value)**  
-Injects value directly in the current context register. Note that this function have to execute a new context registers, so `RIP` will be modified and your callback stopped (check the [Pin API](https://software.intel.com/sites/landingpage/pintool/docs/71313/Pin/html/group__CONTEXT__API.html#g4e6408c641479c22918a888d95ca1930)). 
+Injects value directly in the current context register.
 
 * **startAnalysisFromAddr(integer addr)**  
 Starts the symbolic execution at a specific address.
