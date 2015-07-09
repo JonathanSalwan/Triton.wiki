@@ -51,7 +51,7 @@ As all SMT expressions are built at runtime, an AST is available at each program
 5. add al, cl
 ``` 
 
-At the line `5`, the AST of the `al` register look like this:
+At the line `5`, the AST of the `al` register looks like this:
 
 <p align="center">
 <img src="http://shell-storm.org/files/smt_ast.svg"/>
