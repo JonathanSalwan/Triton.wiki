@@ -11,16 +11,16 @@ Check this [page](https://github.com/JonathanSalwan/Triton/wiki/SMT2-LIB-Represe
 
 ### Attributes of the SymbolicExpression class
 
-* **ast** ([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode))  
-The full expression as AST.  
+* **geAst()**  
+Return the SMT expression as AST.  
 e.g: `(bvadd ((_ extract 63 0) #40) ((_ extract 63 0) #39))`
 
-* **comment** (string)  
-The comment of the expression.  
+* **getComment()**  
+The comment of the expression as string.
 
-* **id** (integer)  
-The id of the expression. It is basically the source.  
+* **getId()**  
+The id of the expression as integer.  
 e.g: `41`
 
-* **isTainted** (bool)  
+* **isTainted()**  
 Returns true or false if the expression is tainted.
