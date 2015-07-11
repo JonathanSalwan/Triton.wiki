@@ -9,7 +9,7 @@ Returns the list of the childs as [SmtAstNode](https://github.com/JonathanSalwan
 
 * **getKind()**  
 Returns the kind of the node as [IDREF.SMT_AST_NODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SMT_AST_NODE).  
-e.g: `bvadd`
+e.g: `IDREF.SMT_AST_NODE.BVADD`
 
 * **getValue()**  
 Returns the value of the node as integer or string (it depends of the kind). For example if the kind of the node is `decimal`, the value is an integer.
