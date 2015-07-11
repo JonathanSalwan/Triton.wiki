@@ -11,7 +11,7 @@ Check this [page](https://github.com/JonathanSalwan/Triton/wiki/SMT2-LIB-Represe
 
 ### Attributes of the SymbolicExpression class
 
-* **geAst()**  
+* **getAst()**  
 Return the SMT expression as AST.  
 e.g: `(bvadd ((_ extract 63 0) #40) ((_ extract 63 0) #39))`
 
