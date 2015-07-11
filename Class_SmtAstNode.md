@@ -4,7 +4,7 @@ This class represents each node of the [SMT](http://smtlib.cs.uiowa.edu/)'s [AST
 
 ### Methods of the SmtAstNode class
 
-* **getChilds()** 
+* **getChilds()**  
 Returns the list of the childs as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).
 
 * **getKind()**  
