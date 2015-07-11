@@ -16,10 +16,10 @@ Return the SMT expression as AST.
 e.g: `(bvadd ((_ extract 63 0) #40) ((_ extract 63 0) #39))`
 
 * **getComment()**  
-The comment of the expression as string.
+Returns the comment of the expression as string.
 
 * **getId()**  
-The id of the expression as integer.  
+Returns the id of the expression as integer.  
 e.g: `41`
 
 * **isTainted()**  
