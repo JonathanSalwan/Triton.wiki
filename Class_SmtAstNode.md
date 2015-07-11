@@ -8,7 +8,7 @@ This class represents each node of the [SMT](http://smtlib.cs.uiowa.edu/)'s [AST
 Returns the list of the childs as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).
 
 * **getKind()**  
-Returns the kind of the node as ([IDREF.SMT_AST_NODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SMT_AST_NODE).  
+Returns the kind of the node as [IDREF.SMT_AST_NODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SMT_AST_NODE).  
 e.g: `bvadd`
 
 * **getValue()**  
