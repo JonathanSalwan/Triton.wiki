@@ -161,7 +161,7 @@ At each instruction executed, display its symbolic expressions.
 def my_callback_after(instruction):
     print '%#x: %s' %(instruction.address, instruction.assembly)
     for se in instruction.symbolicExpressions:
-        print '\t -> #%d = %s', se.id, se.ast
+        print '\t -> #%d = %s', se.getId(), se.getAst()
     print
 
 if __name__ == '__main__':
@@ -244,7 +244,7 @@ def cafter(instruction):
 
     if instruction.address == 0x4005ae:
         zfId = getRegSymbolicID(IDREF.FLAG.ZF)
-        zfExpr = getFullExpression(getSymExpr(zfId).ast)
+        zfExpr = getFullExpression(getSymExpr(zfId).getAst())
         expr = smt2lib.smtAssert(smt2lib.equal(zfExpr, smt2lib.bvtrue())) # (assert (= zf True))
         print {k: "0x%x, '%c'" % (v, v) for k, v in getModel(expr).items()}
 
@@ -312,7 +312,7 @@ def cafter(instruction):
     # 0x4005ae: cmp ecx, eax
     if instruction.address == 0x4005ae:
         zfId    = getRegSymbolicID(IDREF.FLAG.ZF)
-        zfExpr  = getFullExpression(getSymExpr(zfId).ast)
+        zfExpr  = getFullExpression(getSymExpr(zfId).getAst())
         expr    = smt2lib.smtAssert(smt2lib.equal(zfExpr, smt2lib.bvtrue())) # (assert (= zf True))
         models  = getModel(expr)
         global password
@@ -463,7 +463,7 @@ def signals(threadId, sig):
     for reg, data in regs.items():
         value = data['concreteValue']
         seid  = data['symbolicExpr']
-        print '%s:\t%#016x\t%s' %(getRegName(reg), value, (getSymExpr(seid).ast if seid != IDREF.MISC.UNSET else 'UNSET'))
+        print '%s:\t%#016x\t%s' %(getRegName(reg), value, (getSymExpr(seid).getAst() if seid != IDREF.MISC.UNSET else 'UNSET'))
     return
 
 if __name__ == '__main__':
