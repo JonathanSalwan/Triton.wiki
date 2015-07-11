@@ -15,7 +15,7 @@ e.g: `IDREF.SMT_AST_NODE.BVADD`
 Returns the value of the node as integer or string (it depends of the kind). For example if the kind of the node is `decimal`, the value is an integer.
 
 * **setChild(integer index, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) node)**  
-Sets a new node into a child position.
+Replaces a child node.
 
 ### Examples
 
