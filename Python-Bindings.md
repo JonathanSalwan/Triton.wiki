@@ -105,8 +105,8 @@ Returns true or false is the memory address is tainted. Mainly used inside a cal
 * **isRegTainted([IDREF.REG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-REG) reg)**  
 Returns true or false is the register is tainted. Mainly used inside a callback function to know if the current memory state is tainted. Outside a callback function, this function will always return false.
 
-* **isSnapshotEnable()**  
-Returns true if the snapshot engine is enable.
+* **isSnapshotEnabled()**  
+Returns true if the snapshot engine is enabled.
 
 * **opcodeToString([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE) opcode)**  
 Returns a string with the opcode of the instruction.
