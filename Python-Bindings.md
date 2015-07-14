@@ -16,6 +16,12 @@ Checks whether the memory page which contains this address has a read access pro
 * **checkWriteAccess(integer addr)**  
 Checks whether the memory page which contains this address has a write access protection. Returns true or false.
 
+* **concretizeAllMem()**  
+Concretize all memory. This method must be called before symbolic processing (into a BEFORE_SYMPROC callback).
+
+* **concretizeAllreg()**  
+Concretize all registers. This method must be called before symbolic processing (into a BEFORE_SYMPROC callback).
+
 * **concretizeMem(integer addr)**  
 Concretize a memory. The next assignment to this address will be over the concretization. 
 This method must be called before symbolic processing (into a BEFORE_SYMPROC callback).
