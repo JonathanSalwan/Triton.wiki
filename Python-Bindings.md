@@ -105,6 +105,9 @@ It is a user's responsibility to make sure that the current context represents t
 Gets the return value of the system call which has just returned with the current context.
 It is a user's responsibility to make sure that the current context represents the state of a system call after execution.
 
+* **getTaintedExpressions()**  
+Returns a list which contains all tainted symbolic expressions.
+
 * **isMemTainted(integer addr)**  
 Returns true or false is the memory address is tainted. Mainly used inside a callback function to know if the current register state is tainted. Outside a callback function, this function will always return false.
 
