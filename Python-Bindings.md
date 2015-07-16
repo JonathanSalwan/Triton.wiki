@@ -42,6 +42,9 @@ Converts a register to a new symbolic variable. Returns the [SymbolicVariable](h
 * **disableSnapshot()**  
 Disables the snapshot engine. When you have done with the restoreSnapshot() function, you may use this function to improve performance. Then, the snapshot engine will be enable at the next takeSnapshot() call.
 
+* **evaluateAST([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) ast)**
+Convert the SMT to a Z3 expression and evaluate it.
+
 * **getFlagValue([IDREF.FLAG](https://github.com/JonathanSalwan/Triton/wiki/IDREF-FLAG) flag)**  
 Returns the value of the specified flag.
 
