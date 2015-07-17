@@ -4,6 +4,7 @@
 * Z3 `4.4.0`
 * Python `2.7`
 * libboost_filesystem
+* boost `1.58`
 * cmake
 
 
