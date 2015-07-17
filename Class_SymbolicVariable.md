@@ -12,7 +12,7 @@ e.g: `2`
 Returns the kind of the symbolic variable as [IDREF.SYMVAR](https://github.com/JonathanSalwan/Triton/wiki/IDREF-SYMVAR).  
 e.g: `IDREF.SYMVAR.REG`
 
-* **getKindValue()** 
+* **getKindValue()**  
 Returns the kind value of the symbolic variable  
 e.g1: if kind == IDREF.SYMVAR.REG then kindValue == `IDREF.REG`  
 e.g2: if kind == IDREF.SYMVAR.MEM then kindValue == `memory address`  
