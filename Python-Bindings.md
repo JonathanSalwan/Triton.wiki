@@ -349,6 +349,10 @@ e.g: `(bvxor expr1 epxr2)`.
 * **compound([[SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr ...])**  
 Returns the compound node as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).
 
+* **distinct([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
+Returns the smt2-lib 'distinct' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
+e.g: `(distinct expr1 epxr2)`.
+
 * **equal([SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr2)**  
 Returns the smt2-lib 'equal' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `(= expr1 epxr2)`.
