@@ -372,6 +372,9 @@ Returns a 'string' node as [SmtAstNode](https://github.com/JonathanSalwan/Triton
 Returns the smt2-lib 'sx' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `((_ sign_extend sizeExt) expr1)`.
 
+* **variable(string s)**  
+Returns a 'variable' node as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).
+
 * **zx(integer sizeExt, [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode) expr1)**  
 Returns the smt2-lib 'zx' syntax as [SmtAstNode](https://github.com/JonathanSalwan/Triton/wiki/Class_SmtAstNode).  
 e.g: `((_ zero_extend sizeExt) expr1)`.
