@@ -19,7 +19,7 @@ Checks whether the memory page which contains this address has a write access pr
 * **concretizeAllMem()**  
 Concretize all memory. This method must be called before symbolic processing (into a BEFORE_SYMPROC callback).
 
-* **concretizeAllreg()**  
+* **concretizeAllReg()**  
 Concretize all registers. This method must be called before symbolic processing (into a BEFORE_SYMPROC callback).
 
 * **concretizeMem(integer addr)**  
