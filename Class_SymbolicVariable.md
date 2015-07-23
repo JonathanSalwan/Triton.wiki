@@ -4,7 +4,7 @@
 Returns the comment of the symbolic variable as string.  
 e.g: `my awesome comment`
 
-* **getConcreteValue()**
+* **getConcreteValue()**  
 Returns the concrete value as integer.
 
 * **getId()**  
