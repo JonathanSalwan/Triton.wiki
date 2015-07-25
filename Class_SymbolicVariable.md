@@ -28,3 +28,7 @@ e.g: `SymVar_2`
 * **getSize()**  
 Returns the size of the symbolic variable as integer.  
 e.g: `64`
+
+* **hasConcreteValue()**  
+Returns true of false if the variable contains a concrete value.  
+e.g: `true`
