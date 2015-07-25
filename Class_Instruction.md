@@ -38,7 +38,7 @@ e.g: `your_binary_name`, `libc.so`, ...
 Returns the offset of the instruction from the base address (`self.baseAddress`).  
 e.g: `0x5ab`
 
-* **getOpcode()** ([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE))  
+* **getOpcode()**  
 Returns the opcode of the instruction as ([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE)).
 
 * **getOpcodeCategory()**  
