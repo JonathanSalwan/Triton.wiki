@@ -58,7 +58,7 @@ e.g: `main`
 Returns the section name of the instruction as string.  
 e.g: `.text`
 
-* **getThreadId()**
+* **getThreadId()**  
 Returns the thread id of the instruction as integer.
 
 * **isBranch**  
