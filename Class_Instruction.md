@@ -4,11 +4,11 @@ This class contains all information about an instruction. When a callback is set
 
 ```python
 def my_callback(instruction):
-    print instruction.address
-    print instruction.assembly
-    print instruction.routineName
+    print instruction.getAddress()
+    print instruction.getDisassembly()
+    print instruction.getRoutineName()
 
-    for se in instruction.symbolicExpressions:
+    for se in instruction.getSymbolicExpressions():
         print se.getAst()
 
 if __name__ == '__main__':
@@ -18,49 +18,49 @@ if __name__ == '__main__':
 
 ### Attributes of the Instruction class
 
-* **address** (integer)  
-Address of the instruction in memory.  
+* **getAddress()**  
+Returns the address of the instruction in memory as integer.  
 e.g: `0x4005ab`
 
-* **assembly** (string)  
-The assembly of the instruction.  
+* **getDisassembly()**  
+Returns the disassembly of the instruction as string.  
 e.g: `movsx eax, al`
 
-* **baseAddress** (integer)  
-The base address where the binary is loaded in memory.  
+* **getBaseAddress()**  
+Returns the base address as integer where the binary is loaded in memory.  
 e.g: `0x400000`
 
-* **imageName** (string)  
-The image name of the instruction.  
+* **getImageName()**  
+Returns the image name of the instruction as string.  
 e.g: `your_binary_name`, `libc.so`, ...
 
-* **isBranch** (bool)  
-Returns trus or false if the instruction is a branch.  
-This is an alias of `opcodeCategory == IDREF.OPCODE_CATEGORY.COND_BR`
-
-* **offset** (integer)  
-The offset of the instruction from the base address (`self.baseAddress`).  
+* **getOffset()**  
+Returns the offset of the instruction from the base address (`self.baseAddress`).  
 e.g: `0x5ab`
 
-* **opcode** ([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE))  
-Opcode of the instruction.
+* **getOpcode()** ([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE))  
+Returns the opcode of the instruction as ([IDREF.OPCODE](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE)).
 
-* **opcodeCategory** ([IDREF.OPCODE_CATEGORY](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE_CATEGORY))  
-Opcode category of the instruction.
+* **getOpcodeCategory()**  
+Returns the opcode category of the instruction as ([IDREF.OPCODE_CATEGORY](https://github.com/JonathanSalwan/Triton/wiki/IDREF-OPCODE_CATEGORY)).
 
-* **operands** (list of [Operand](https://github.com/JonathanSalwan/Triton/wiki/Class_Operand))  
-The list of operands.
+* **getOperands()**  
+Returns the list of operands as (list of [Operand](https://github.com/JonathanSalwan/Triton/wiki/Class_Operand)).
 
-* **symbolicExpressions** (list of [SymbolicExpression](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicExpression))  
-The list of the symbolic expression. This list represents the semantics of the instruction.
+* **getSymbolicExpressions()**  
+The list of the symbolic expression as (list of [SymbolicExpression](https://github.com/JonathanSalwan/Triton/wiki/Class_SymbolicExpression)). This list represents the semantics of the instruction.
 
-* **routineName** (string)  
-The routine name of the instruction.  
+* **getRoutineName()**  
+Returns the routine name of the instruction as string.  
 e.g: `main`
 
-* **sectionName** (string)  
-The section name of the instruction.  
+* **getSectionName()**  
+Returns the section name of the instruction as string.  
 e.g: `.text`
 
-* **threadId** (integer)  
-The thread id of the instruction.
+* **getThreadId()**
+Returns the thread id of the instruction as integer.
+
+* **isBranch**  
+Returns true or false if the instruction is a branch.  
+This is an alias of `getOpcodeCategory() == IDREF.OPCODE_CATEGORY.COND_BR`
