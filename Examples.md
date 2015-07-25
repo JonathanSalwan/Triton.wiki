@@ -89,9 +89,9 @@ We can add a callback which will be called before and/or after each instruction 
 # A callback must be a function with one argument. 
 # This argument is a class and contains all information
 def my_callback_before(instruction):
-    print 'TID (%d) %#x %s' %(instruction.threadId, 
-                              instruction.address, 
-                              instruction.assembly)
+    print 'TID (%d) %#x %s' %(instruction.getThreadId(), 
+                              instruction.getAddress(), 
+                              instruction.getDisassembly())
 
 if __name__ == '__main__':
 
@@ -117,7 +117,7 @@ Taint memory at runtime.
 # When the instruction located in 0x40058b is executed, 
 # we taint the memory that RAX holds.
 def cbeforeSymProc(instruction):
-    if instruction.address == 0x40058b:
+    if instruction.getAddress() == 0x40058b:
         rax = getRegValue(IDREF.REG.RAX)
         taintMem(rax)
 
@@ -159,8 +159,8 @@ At each instruction executed, display its symbolic expressions.
 
 ```python
 def my_callback_after(instruction):
-    print '%#x: %s' %(instruction.address, instruction.assembly)
-    for se in instruction.symbolicExpressions:
+    print '%#x: %s' %(instruction.getAddress(), instruction.getDisassembly())
+    for se in instruction.getSymbolicExpressions():
         print '\t -> #%d = %s', se.getId(), se.getAst()
     print
 
@@ -234,7 +234,7 @@ from   triton import *
 # we taint the memory that RAX holds.
 def cbeforeSymProc(instruction):
 
-    if instruction.address == 0x40058b:
+    if instruction.getAddress() == 0x40058b:
         rax = getRegValue(IDREF.REG.RAX)
         taintMem(rax)
 
@@ -242,7 +242,7 @@ def cbeforeSymProc(instruction):
 # 0x4005ae: cmp ecx, eax
 def cafter(instruction):
 
-    if instruction.address == 0x4005ae:
+    if instruction.getAddress() == 0x4005ae:
         zfId = getRegSymbolicID(IDREF.FLAG.ZF)
         zfExpr = getFullExpression(getSymExpr(zfId).getAst())
         expr = smt2lib.smtAssert(smt2lib.equal(zfExpr, smt2lib.bvtrue())) # (assert (= zf True))
@@ -298,7 +298,7 @@ symVarMem = None
 
 def csym(instruction):
     # 0x40058b: movzx eax, byte ptr [rax]
-    if instruction.address == 0x40058b:
+    if instruction.getAddress() == 0x40058b:
         global symVarMem
         symVarMem = getRegValue(IDREF.REG.RAX)
     return
@@ -306,11 +306,11 @@ def csym(instruction):
 def cafter(instruction):
 
     # 0x40058b: movzx eax, byte ptr [rax]
-    if instruction.address == 0x40058b:
+    if instruction.getAddress() == 0x40058b:
         convertRegToSymVar(IDREF.REG.RAX, 4)
 
     # 0x4005ae: cmp ecx, eax
-    if instruction.address == 0x4005ae:
+    if instruction.getAddress() == 0x4005ae:
         zfId    = getRegSymbolicID(IDREF.FLAG.ZF)
         zfExpr  = getFullExpression(getSymExpr(zfId).getAst())
         expr    = smt2lib.smtAssert(smt2lib.equal(zfExpr, smt2lib.bvtrue())) # (assert (= zf True))
@@ -325,20 +325,20 @@ def cbefore(instruction):
 
     # Prologue of the function
     global snapshot
-    if instruction.address == 0x40056d and isSnapshotEnabled() == False:
+    if instruction.getAddress() == 0x40056d and isSnapshotEnabled() == False:
         takeSnapshot()
         print '[+] Take a snapshot at the prologue of the function'
         return
 
     # 0x40058b: movzx eax, byte ptr [rax]
-    if instruction.address == 0x40058b:
+    if instruction.getAddress() == 0x40058b:
         rax = getRegValue(IDREF.REG.RAX)
         if rax in password:
             setMemValue(rax, 1, password[rax])
             print '[+] Inject the character \'%c\' in memory' %(chr(password[rax]))
 
     # Epilogue of the function
-    if instruction.address == 0x4005c8:
+    if instruction.getAddress() == 0x4005c8:
         rax = getRegValue(IDREF.REG.RAX)
         # The function returns 0 if the password is valid
         # So, we restore the snapshot until this function
