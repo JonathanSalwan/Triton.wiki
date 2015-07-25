@@ -61,6 +61,6 @@ e.g: `.text`
 * **getThreadId()**  
 Returns the thread id of the instruction as integer.
 
-* **isBranch**  
+* **isBranch()**  
 Returns true or false if the instruction is a branch.  
 This is an alias of `getOpcodeCategory() == IDREF.OPCODE_CATEGORY.COND_BR`
