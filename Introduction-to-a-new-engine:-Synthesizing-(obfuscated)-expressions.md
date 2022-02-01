@@ -1,3 +1,5 @@
+# Introduction
+
 Software are getting more and more protected against reverse engineering. Several software protections exist [1]. In the past we already attacked some of these protections with Triton using symbolic and taint analysis [2, 3, 4, 5, 6]. Some software protections (like Mixed Boolean-Arithmetic expression: MBA [7]) transform simple operation into a more complicated one by mixing arithmetic operators (e.g: `ADD`, `SUB`, `MUL`) with bit-wise operators (e.g: `AND`, `OR`, `XOR`, `ROL`). For example:
 
 * `x + y == (x | y) + y - (~x & y)`
