@@ -1,1 +1,1 @@
-© Triton - Sponsored by [Quarkslab](http://www.quarkslab.com) - 2015
+© Triton: A dynamic binary analysis framework
