@@ -1,5 +1,3 @@
-# Introduction
-
 Software are getting more and more protected against reverse engineering. Several software protections exist [1]. In the past we already attacked some of these protections with Triton using symbolic and taint analysis [2, 3, 4, 5, 6]. Some software protections (like Mixed Boolean-Arithmetic expression: MBA [7]) transform simple operation into a more complicated one by mixing arithmetic operators (e.g: `ADD`, `SUB`, `MUL`) with bit-wise operators (e.g: `AND`, `OR`, `XOR`, `ROL`). For example:
 
 * `x + y == (x | y) + y - (~x & y)`
@@ -433,10 +431,11 @@ It provides the following result:
 
 # Conclusion
 
-We introduced a new engine which aims to synthesize expressions. It currently do constant synthesizing and two variables with one operator synthesizing. ~~Synthesis is applied on root node and we do not yet go through the DAG to synthesize children branches. We let this job for the future. However, you can applied synthesis during the execution which synthesizes nodes at the construction which is pretty similar than going through the DAG when the full expression is built~~ (**edit**: we do analyze children nodes now). In the future, oracle table may grow to support multiple operators and variables.
+We introduced a new engine which aims to synthesize expressions. It currently do constant synthesizing and two variables with one operator synthesizing. We do analyze children nodes now. In the future, oracle table may grow to support multiple operators and variables.
 
 # Bibliography
 
+```
 [01] Surreptitious Software: Obfuscation, Watermarking, and Tamperproofing for Software Protection (book)
 [02] https://github.com/JonathanSalwan/Tigress_protection
 [03] http://shell-storm.org/talks/DIMVA2018-deobfuscation-salwan-bardin-potet.pdf
@@ -447,3 +446,4 @@ We introduced a new engine which aims to synthesize expressions. It currently do
 [08] https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/blazytko
 [09] https://github.com/mrphrazer/msynth
 [10] https://www.ndss-symposium.org/wp-content/uploads/2020/04/bar2020-23009.pdf
+```
