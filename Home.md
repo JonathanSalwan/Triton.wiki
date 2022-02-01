@@ -1,3 +1,3 @@
 ## Microblogging
 
-* [Synthesizing (obfuscated) expressions](#1074)
+* Synthesizing (obfuscated) expressions: (#1074)
