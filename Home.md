@@ -1,13 +1,11 @@
-## Microblogging, use cases and examples
-
-### Deobfuscation
+## Deobfuscation
 
 * `2022, Fev 01` [From an obfuscated function to a synthesized LLVM IR](https://github.com/JonathanSalwan/Triton/issues/1078)
 * `2022, Jan 24` [Synthesizing (obfuscated) expressions](https://github.com/JonathanSalwan/Triton/issues/1074)
 * `2019, Aug 14` [IDA+Triton plugin in order to extract opaque predicates](https://github.com/JonathanSalwan/X-Tunnel-Opaque-Predicates)
 * `2016, Oct 28` [Breaking Tigress protections using symbolic execution, taint analysis and LLVM](https://github.com/JonathanSalwan/Tigress_protection)
 
-### CTF solution
+## CTF solution
 
 * `2021, Jul 27` [Nuit du Hack CTF Quals 2016: Matriochka - Step 3](https://github.com/JonathanSalwan/Triton/blob/master/src/examples/python/ctf-writeups/Nuit_du_Hack_CTF_Quals_2016_Matriochka_Step_3/solve.py)
 * `2020, May 03` [AlexCTF 2017: catalyst system](https://github.com/JonathanSalwan/Triton/blob/master/src/examples/python/ctf-writeups/alexctf-2017-re3-catalyst-system/solve.py)
