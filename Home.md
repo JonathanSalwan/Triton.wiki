@@ -1,4 +1,4 @@
-## Microblogging, use-cases and examples
+## Microblogging, use cases and examples
 
 ### Deobfuscation
 
