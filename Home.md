@@ -12,4 +12,4 @@ automate reverse engineering, perform software verification or just emulate code
 
 ## Microblogging
 
-* [Synthesizing-(obfuscated)-expressions](Synthesizing (obfuscated) expressions)
+* [Synthesizing (obfuscated) expressions](Synthesizing-(obfuscated)-expressions)
