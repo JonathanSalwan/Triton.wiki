@@ -8,7 +8,8 @@ automate reverse engineering, perform software verification or just emulate code
 
 <p align="center">
     <img src="http://triton.quarkslab.com/files/triton_v09_architecture.svg" width="80%"/></br>
-    <img src="http://triton.quarkslab.com/files/triton_multi_os.png"/>
 </p>
 
 ## Microblogging
+
+* [Synthesizing-(obfuscated)-expressions](Synthesizing (obfuscated) expressions)
