@@ -4,6 +4,7 @@
 
 * `2022, Fev 01` [From an obfuscated function to a synthesized LLVM IR](https://github.com/JonathanSalwan/Triton/issues/1078)
 * `2022, Jan 24` [Synthesizing (obfuscated) expressions](https://github.com/JonathanSalwan/Triton/issues/1074)
+* `2019, Aug 14` [IDA+Triton plugin in order to extract opaque predicates](https://github.com/JonathanSalwan/X-Tunnel-Opaque-Predicates)
 * `2016, Oct 28` [Breaking Tigress protections using symbolic execution, taint analysis and LLVM](https://github.com/JonathanSalwan/Tigress_protection)
 
 ### CTF solution
