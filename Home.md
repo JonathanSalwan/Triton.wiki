@@ -1,6 +1,6 @@
 ## Deobfuscation
 
-* `2022, May 26` [Dead Code Elimination](https://github.com/JonathanSalwan/Triton/issues/1130)
+* `2022, May 26` [Dead Store Elimination](https://github.com/JonathanSalwan/Triton/issues/1130)
 * `2022, Fev 14` [VMProtect Devirtualization](https://github.com/JonathanSalwan/VMProtect-devirtualization)
 * `2022, Fev 01` [From an obfuscated function to a synthesized LLVM IR](https://github.com/JonathanSalwan/Triton/issues/1078)
 * `2022, Jan 24` [Synthesizing (obfuscated) expressions](https://github.com/JonathanSalwan/Triton/issues/1074)
