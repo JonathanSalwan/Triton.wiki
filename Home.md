@@ -7,6 +7,10 @@
 * `2019, Aug 14` [IDA+Triton plugin in order to extract opaque predicates](https://github.com/JonathanSalwan/X-Tunnel-Opaque-Predicates)
 * `2016, Oct 28` [Breaking Tigress protections using symbolic execution, taint analysis and LLVM](https://github.com/JonathanSalwan/Tigress_protection)
 
+## Fuzzing
+
+* `2022, Oct 21` [Bootstraping code coverage on top of the Triton library](https://github.com/JonathanSalwan/ttexplore)
+
 ## CTF solution
 
 * `2002, Jun 05` [Hack.lu 2021 OLLVM (Virtual Machine) challenge](https://github.com/JonathanSalwan/Triton/blob/master/src/examples/python/ctf-writeups/hacklu-2021-ollvm/solve.py) 
